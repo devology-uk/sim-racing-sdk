@@ -5,6 +5,8 @@ namespace SimRacingSdk.Lmu.DataManager.Cars;
 
 public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarInfo>
 {
+    private const char AliasSeparator = ';';
+
     [ObservableProperty]
     private string category = string.Empty;
 
@@ -45,6 +47,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string resultCarType = string.Empty;
 
     [ObservableProperty]
+    private string resultCarTypeAliases = string.Empty;
+
+    [ObservableProperty]
     private string transmission = string.Empty;
 
     [ObservableProperty]
@@ -71,6 +76,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.PowerBhp = car?.PowerBhp ?? 0;
         this.PowerKw = car?.PowerKw ?? 0;
         this.ResultCarType = car?.ResultCarType ?? string.Empty;
+        this.ResultCarTypeAliases = string.Join(AliasSeparator + " ", car?.ResultCarTypeAliases ?? []);
         this.Transmission = car?.Transmission ?? string.Empty;
         this.WeightKg = car?.WeightKg ?? 0;
         this.WidthMm = car?.WidthMm ?? 0;
@@ -99,10 +105,18 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             PowerBhp = this.PowerBhp,
             PowerKw = this.PowerKw,
             ResultCarType = this.ResultCarType,
+            ResultCarTypeAliases = this.SplitResultCarTypeAliases(),
             Transmission = this.Transmission,
             WeightKg = this.WeightKg,
             WidthMm = this.WidthMm,
             Year = this.Year
         };
+    }
+
+    private string[] SplitResultCarTypeAliases()
+    {
+        return this.ResultCarTypeAliases.Split(
+            AliasSeparator,
+            StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
     }
 }

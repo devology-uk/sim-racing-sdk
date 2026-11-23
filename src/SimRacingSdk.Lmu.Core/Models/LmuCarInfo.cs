@@ -19,6 +19,8 @@ public record LmuCarInfo
     public int PowerBhp { get; init; }
     public int PowerKw { get; init; }
     public string ResultCarType { get; init; }
+    // Other CarTypes result files report for the same car (each season pack writes its own).
+    public string[] ResultCarTypeAliases { get; init; } = [];
     public string Transmission { get; init; }
     public int WeightKg { get; init; }
     public int WidthMm { get; init; }

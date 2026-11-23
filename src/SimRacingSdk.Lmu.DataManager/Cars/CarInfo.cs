@@ -35,6 +35,10 @@ public record CarInfo : ICatalogEntity
     // The CarType a result file reports - doesn't always match DisplayName.
     public required string ResultCarType { get; init; }
 
+    // Other CarTypes result files report for the same car: each season pack (WEC 2023, 2026...)
+    // writes its own string, typos included.
+    public string[] ResultCarTypeAliases { get; init; } = [];
+
     public required string Transmission { get; init; }
     public required int WeightKg { get; init; }
     public required int WidthMm { get; init; }

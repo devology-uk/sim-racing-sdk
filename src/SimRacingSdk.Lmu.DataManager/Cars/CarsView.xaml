@@ -112,6 +112,7 @@
                             <RowDefinition Height="Auto" />
                             <RowDefinition Height="Auto" />
                             <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
                         </Grid.RowDefinitions>
 
                         <Label Grid.Row="0"
@@ -227,6 +228,15 @@
                         <TextBox Grid.Row="5"
                                  Grid.Column="5"
                                  Text="{Binding HeightMm, UpdateSourceTrigger=LostFocus}" />
+
+                        <Label Grid.Row="6"
+                               Grid.Column="0"
+                               Content="Other Car Types" />
+                        <TextBox Grid.Row="6"
+                                 Grid.Column="1"
+                                 Grid.ColumnSpan="5"
+                                 Text="{Binding ResultCarTypeAliases, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="Other CarTypes result files report for this car (each season pack writes its own), separated by ;" />
                     </Grid>
 
                     <Separator Margin="0,15,0,15" />

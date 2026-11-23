@@ -48,6 +48,7 @@ public class LmuCarProviderGenerator : ICatalogGenerator<CarInfo>
                + $"PowerBhp = {car.PowerBhp}, "
                + $"PowerKw = {car.PowerKw}, "
                + $"ResultCarType = {Text(car.ResultCarType)}, "
+               + $"ResultCarTypeAliases = {TextArray(car.ResultCarTypeAliases)}, "
                + $"Transmission = {Text(car.Transmission)}, "
                + $"WeightKg = {car.WeightKg}, "
                + $"WidthMm = {car.WidthMm}, "
@@ -74,7 +75,8 @@ public class LmuCarProviderGenerator : ICatalogGenerator<CarInfo>
                    LmuCarInfo? FindBySharedMemoryVehicleModel(string vehicleModel);
 
                    /// <summary>
-                   ///     Sadly in some cases the CarType field in LMU result files does not match the Display Name
+                   ///     Sadly in some cases the CarType field in LMU result files does not match the Display Name,
+                   ///     and each season pack writes its own string, so aliases are matched too.
                    /// </summary>
                    LmuCarInfo? GetCarInfoByResultCarType(string carType);
 
@@ -115,6 +117,8 @@ public class LmuCarProviderGenerator : ICatalogGenerator<CarInfo>
                    public int PowerBhp { get; init; }
                    public int PowerKw { get; init; }
                    public string ResultCarType { get; init; }
+                   // Other CarTypes result files report for the same car (each season pack writes its own).
+                   public string[] ResultCarTypeAliases { get; init; } = [];
                    public string Transmission { get; init; }
                    public int WeightKg { get; init; }
                    public int WidthMm { get; init; }
@@ -177,8 +181,14 @@ public class LmuCarProviderGenerator : ICatalogGenerator<CarInfo>
 
                      public LmuCarInfo? GetCarInfoByResultCarType(string carType)
                      {
-                         return this.cars.FirstOrDefault(
-                             car => car.ResultCarType.Equals(carType, StringComparison.InvariantCultureIgnoreCase));
+                         return this.cars.FirstOrDefault(car => ReportsResultCarType(car, carType));
+                     }
+
+                     private static bool ReportsResultCarType(LmuCarInfo car, string carType)
+                     {
+                         return car.ResultCarType.Equals(carType, StringComparison.InvariantCultureIgnoreCase)
+                                || car.ResultCarTypeAliases.Any(
+                                    alias => alias.Equals(carType, StringComparison.InvariantCultureIgnoreCase));
                      }
 
                      public IReadOnlyCollection<LmuCarInfo> GetCarInfos()

@@ -14,7 +14,8 @@ public interface ILmuCarInfoProvider
     LmuCarInfo? FindBySharedMemoryVehicleModel(string vehicleModel);
 
     /// <summary>
-    ///     Sadly in some cases the CarType field in LMU result files does not match the Display Name
+    ///     Sadly in some cases the CarType field in LMU result files does not match the Display Name,
+    ///     and each season pack writes its own string, so aliases are matched too.
     /// </summary>
     LmuCarInfo? GetCarInfoByResultCarType(string carType);
 
