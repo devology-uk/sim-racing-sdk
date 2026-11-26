@@ -12,6 +12,9 @@
   "PowerBhp": 670,
   "PowerKw": 520,
   "ResultCarType": "Glickenhaus SCG007",
+  "ResultCarTypeAliases": [
+    "Glickenhaus SGC007"
+  ],
   "Transmission": "7 Speed Sequential",
   "WeightKg": 1030,
   "WidthMm": 2000,

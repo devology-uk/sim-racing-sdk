@@ -12,6 +12,9 @@
   "PowerBhp": 670,
   "PowerKw": 520,
   "ResultCarType": "Cadillac V-Series.R",
+  "ResultCarTypeAliases": [
+    "Cadillac V-lmdh"
+  ],
   "Transmission": "7 Speed Sequential",
   "WeightKg": 1046,
   "WidthMm": 2000,

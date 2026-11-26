@@ -1,0 +1,303 @@
+{
+  "CarName": "AMG-Mercedes CLK DTM",
+  "Validated": true,
+  "CarGameId": 7169,
+  "Controls": [
+    {
+      "Control": "BrakeBias",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 0,
+      "Step": 0.5
+    },
+    {
+      "Control": "BrakePressure",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 80,
+      "Step": 1
+    },
+    {
+      "Control": "FrontTyreCompound",
+      "Availability": "Fixed",
+      "Options": [
+        "Soft"
+      ]
+    },
+    {
+      "Control": "RearTyreCompound",
+      "Availability": "Fixed",
+      "Options": [
+        "Soft"
+      ]
+    },
+    {
+      "Control": "FrontAntiRollBar",
+      "Availability": "Adjustable",
+      "Max": 110.2,
+      "Min": 29.2,
+      "Step": 0.9
+    },
+    {
+      "Control": "FrontToeIn",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": -5,
+      "Step": 1
+    },
+    {
+      "Control": "FrontDownforce",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontSpringRate",
+      "Availability": "Adjustable",
+      "Max": 150,
+      "Min": 105,
+      "Step": 2.5
+    },
+    {
+      "Control": "FrontTyrePressure",
+      "Availability": "Adjustable",
+      "Max": 250,
+      "Min": 140,
+      "Step": 1
+    },
+    {
+      "Control": "FrontRideHeight",
+      "Availability": "Adjustable",
+      "Max": 7,
+      "Min": 6,
+      "Step": 0.1
+    },
+    {
+      "Control": "FrontCamber",
+      "Availability": "Adjustable",
+      "Max": 0,
+      "Min": -5,
+      "Step": 0.1
+    },
+    {
+      "Control": "FrontSlowBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontSlowRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontFastBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontFastRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontThirdSpringRate",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringSlowBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringSlowRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringFastBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringFastRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearAntiRollBar",
+      "Availability": "Adjustable",
+      "Max": 50.5,
+      "Min": 14.5,
+      "Step": 0.4
+    },
+    {
+      "Control": "RearToeIn",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": -5,
+      "Step": 1
+    },
+    {
+      "Control": "RearWingAngle",
+      "Availability": "Adjustable",
+      "Max": 25,
+      "Min": 15,
+      "Step": 1
+    },
+    {
+      "Control": "RearSpringRate",
+      "Availability": "Adjustable",
+      "Max": 104.5,
+      "Min": 77,
+      "Step": 2.5
+    },
+    {
+      "Control": "RearTyrePressure",
+      "Availability": "Adjustable",
+      "Max": 250,
+      "Min": 140,
+      "Step": 1
+    },
+    {
+      "Control": "RearRideHeight",
+      "Availability": "Adjustable",
+      "Max": 9,
+      "Min": 6,
+      "Step": 0.1
+    },
+    {
+      "Control": "RearCamber",
+      "Availability": "Adjustable",
+      "Max": 0,
+      "Min": -5,
+      "Step": 0.1
+    },
+    {
+      "Control": "RearSlowBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearSlowRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearFastBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearFastRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearThirdSpringRate",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringSlowBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringSlowRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringFastBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringFastRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "AbsFront",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "AbsRear",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "TractionControlCut",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "TractionControlSlip",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "TractionControlLateral",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RevLimit",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "EngineBrakingReduction",
+      "Availability": "Adjustable",
+      "Max": 20,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "EngineMap",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "GearRatios",
+      "Availability": "Fixed",
+      "GearCount": 6,
+      "Options": [
+        "12:33",
+        "14:28",
+        "17:27",
+        "20:27",
+        "22:26",
+        "22:23"
+      ]
+    },
+    {
+      "Control": "FinalGear",
+      "Availability": "Adjustable",
+      "Options": [
+        "1.22",
+        "1.13",
+        "1.05",
+        "1.00",
+        "0.96",
+        "0.92",
+        "0.88",
+        "0.78"
+      ]
+    },
+    {
+      "Control": "DifferentialPower",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "DifferentialCoast",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "DifferentialPreload",
+      "Availability": "Adjustable",
+      "Max": 200,
+      "Min": 0,
+      "Step": 5
+    }
+  ]
+}

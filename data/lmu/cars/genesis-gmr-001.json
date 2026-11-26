@@ -12,6 +12,9 @@
   "PowerBhp": 690,
   "PowerKw": 0,
   "ResultCarType": "Genesis GMR001",
+  "ResultCarTypeAliases": [
+    "Genesis GMR-001"
+  ],
   "Transmission": "7 Speed Sequential",
   "WeightKg": 1030,
   "WidthMm": 2000,

@@ -12,6 +12,9 @@
   "PowerBhp": 670,
   "PowerKw": 500,
   "ResultCarType": "Toyota GR010",
+  "ResultCarTypeAliases": [
+    "Toyota TR010"
+  ],
   "Transmission": "7 Speed Sequential",
   "WeightKg": 1062,
   "WidthMm": 2000,

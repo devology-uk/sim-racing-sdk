@@ -12,6 +12,9 @@
   "PowerBhp": 670,
   "PowerKw": 520,
   "ResultCarType": "Vanwall Vandervell 680",
+  "ResultCarTypeAliases": [
+    "Vanwall 680"
+  ],
   "Transmission": "6 Speed Sequential",
   "WeightKg": 1030,
   "WidthMm": 2000,
