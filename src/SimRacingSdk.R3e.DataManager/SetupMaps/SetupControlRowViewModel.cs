@@ -180,15 +180,45 @@ public partial class SetupControlRowViewModel : ObservableObject
             return $"{this.Name}'s '{badPair}' isn't a tooth pair like 18:34";
         }
 
-        var repeatedPair = pairs.GroupBy(pair => pair).FirstOrDefault(group => group.Count() > 1)?.Key;
-        if(repeatedPair is not null)
+        var risingPair = RisingPairProblem(pairs);
+        if(risingPair is not null)
         {
-            return $"{this.Name} lists '{repeatedPair}' more than once";
+            return $"{this.Name}'s {risingPair}";
         }
 
         return pairs.Count > 0 && pairs.Count < gearCount
             ? $"{this.Name} lists {pairs.Count} tooth pairs for {gearCount} gears"
             : null;
+    }
+
+    // Equal neighbours are allowed: some cars genuinely list the same pair twice.
+    private static string? RisingPairProblem(IReadOnlyList<string> pairs)
+    {
+        for(var index = 1; index < pairs.Count; index++)
+        {
+            var previousRatio = RatioOf(pairs[index - 1]);
+            var ratio = RatioOf(pairs[index]);
+            if(ratio > previousRatio)
+            {
+                return $"'{pairs[index]}' ({FormatRatio(ratio)}) is a higher ratio than '{pairs[index - 1]}' ({FormatRatio(previousRatio)}) before it; "
+                       + "pairs must run from the highest ratio down";
+            }
+        }
+
+        return null;
+    }
+
+    private static double RatioOf(string pair)
+    {
+        var teeth = pair.Split(':');
+        var driving = double.Parse(teeth[0], CultureInfo.InvariantCulture);
+        var driven = double.Parse(teeth[1], CultureInfo.InvariantCulture);
+        return driving > 0 ? driven / driving : double.PositiveInfinity;
+    }
+
+    private static string FormatRatio(double ratio)
+    {
+        return ratio.ToString("0.000", CultureInfo.InvariantCulture);
     }
 
     private bool IsRangeBlank()

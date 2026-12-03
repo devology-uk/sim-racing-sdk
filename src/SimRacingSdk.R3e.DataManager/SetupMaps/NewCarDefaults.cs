@@ -6,7 +6,8 @@ namespace SimRacingSdk.R3e.DataManager.SetupMaps;
 
 // What a car nobody has mapped yet starts with: the controls every car seen so far (NSU TTS, Tatuus F4,
 // BMW M4 GT3 DTM, DMD P20) could adjust are Adjustable, the rest of the common screen is Fixed, and the
-// sections only some cars have (third spring, electronics, engine map, power/coast diff) are Not Fitted.
+// sections only some cars have (brake migration, third spring, electronics, motor generator unit, engine map,
+// power/coast diff) are Not Fitted.
 // Mapping a car is then mostly flipping the few rows that differ.
 public static class NewCarDefaults
 {

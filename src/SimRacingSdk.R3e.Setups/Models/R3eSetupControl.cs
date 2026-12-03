@@ -6,6 +6,7 @@ namespace SimRacingSdk.R3e.Setups.Models;
 public enum R3eSetupControl
 {
     BrakeBias,
+    BrakeMigration,
     BrakePressure,
     FrontTyreCompound,
     RearTyreCompound,
@@ -49,6 +50,13 @@ public enum R3eSetupControl
     TractionControlCut,
     TractionControlSlip,
     TractionControlLateral,
+    ActiveMotorGeneratorPreset,
+    Regeneration1,
+    Regeneration2,
+    Regeneration3,
+    Discharge1,
+    Discharge2,
+    Discharge3,
 
     RevLimit,
     EngineBrakingReduction,

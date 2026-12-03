@@ -10,6 +10,7 @@ namespace SimRacingSdk.R3e.DataManager.SetupMaps;
 // Every car shows the same fixed rows; only their availability, ranges and options change from car to car.
 public partial class SetupMapEditorViewModel : ObservableObject
 {
+    private readonly DamperMaxFollower damperMaxFollower;
     private readonly List<SetupControlRowViewModel> rows;
 
     // The map as it was loaded or last saved, so switching cars only writes a file when something changed -
@@ -30,6 +31,7 @@ public partial class SetupMapEditorViewModel : ObservableObject
         this.rows = R3eSetupControls.All.Select(definition => new SetupControlRowViewModel(definition)).ToList();
         this.Rows = CollectionViewSource.GetDefaultView(this.rows);
         this.Rows.GroupDescriptions.Add(new PropertyGroupDescription(nameof(SetupControlRowViewModel.Tab)));
+        this.damperMaxFollower = new DamperMaxFollower(this.rows);
     }
 
     public int CarGameId { get; private set; }
@@ -40,24 +42,17 @@ public partial class SetupMapEditorViewModel : ObservableObject
     // no map gets them as part of its defaults, so only looking at it still writes no file.
     public void LoadSaved(CarInfo car, CapturedSetupMap? savedMap)
     {
-        if(savedMap is null)
-        {
-            this.Load(car, NewCarDefaults.For(car), false);
-            this.FillCommonRanges();
-            this.MarkSaved();
-            return;
-        }
-
-        this.Load(car, savedMap, savedMap.Validated);
-        this.MarkSaved();
-        this.FillCommonRanges();
+        this.damperMaxFollower.WhilePaused(() => this.LoadSavedRows(car, savedMap));
     }
 
     // Left unsaved and unvalidated: the source car's rows are a starting point to check against the game.
     public void LoadCopy(CarInfo car, CapturedSetupMap sourceMap)
     {
-        this.Load(car, sourceMap, false);
-        this.FillCommonRanges();
+        this.damperMaxFollower.WhilePaused(() =>
+        {
+            this.Load(car, sourceMap, false);
+            this.FillCommonRanges();
+        });
     }
 
     public void MarkSaved()
@@ -68,11 +63,7 @@ public partial class SetupMapEditorViewModel : ObservableObject
     // Puts back an earlier state of the same car without counting it as saved.
     public void Restore(CapturedSetupMap snapshot)
     {
-        this.Validated = snapshot.Validated;
-        foreach(var row in this.rows)
-        {
-            row.LoadFrom(snapshot.SettingFor(row.Definition.Control));
-        }
+        this.damperMaxFollower.WhilePaused(() => this.RestoreRows(snapshot));
     }
 
     public SetupControlRowViewModel RowFor(R3eSetupControl control)
@@ -94,6 +85,30 @@ public partial class SetupMapEditorViewModel : ObservableObject
             Validated = this.Validated,
             Controls = this.rows.Select(row => row.ToSetting()).ToList()
         };
+    }
+
+    private void LoadSavedRows(CarInfo car, CapturedSetupMap? savedMap)
+    {
+        if(savedMap is null)
+        {
+            this.Load(car, NewCarDefaults.For(car), false);
+            this.FillCommonRanges();
+            this.MarkSaved();
+            return;
+        }
+
+        this.Load(car, savedMap, savedMap.Validated);
+        this.MarkSaved();
+        this.FillCommonRanges();
+    }
+
+    private void RestoreRows(CapturedSetupMap snapshot)
+    {
+        this.Validated = snapshot.Validated;
+        foreach(var row in this.rows)
+        {
+            row.LoadFrom(snapshot.SettingFor(row.Definition.Control));
+        }
     }
 
     private void FillCommonRanges()

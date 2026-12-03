@@ -42,6 +42,7 @@ public static class R3eSetupControls
     {
         const string section = "General";
         yield return Number(R3eSetupControl.BrakeBias, R3eSetupTab.General, section, "Brake Bias", Percent);
+        yield return Number(R3eSetupControl.BrakeMigration, R3eSetupTab.General, section, "Brake Migration", Percent);
         yield return Number(R3eSetupControl.BrakePressure, R3eSetupTab.General, section, "Brake Pressure", Percent);
         yield return Choice(R3eSetupControl.FrontTyreCompound, R3eSetupTab.General, section, "Front Tyre Compound");
         yield return Choice(R3eSetupControl.RearTyreCompound, R3eSetupTab.General, section, "Rear Tyre Compound");
@@ -97,6 +98,17 @@ public static class R3eSetupControls
         yield return LevelTable(R3eSetupControl.TractionControlCut, "Traction Control", "TC Cut", Percent);
         yield return LevelTable(R3eSetupControl.TractionControlSlip, "Traction Control", "TC Slip", Multiplier);
         yield return LevelTable(R3eSetupControl.TractionControlLateral, "Traction Control", "TC Lateral", Multiplier);
+
+        // The active preset picks one Regeneration/Discharge pair below it (Auto, #1, #2, #3).
+        const string motorGeneratorUnit = "Motor Generator Unit";
+        const R3eSetupTab tab = R3eSetupTab.Electronics;
+        yield return Choice(R3eSetupControl.ActiveMotorGeneratorPreset, tab, motorGeneratorUnit, "Active Preset");
+        yield return Number(R3eSetupControl.Regeneration1, tab, motorGeneratorUnit, "Regeneration #1", Percent);
+        yield return Number(R3eSetupControl.Regeneration2, tab, motorGeneratorUnit, "Regeneration #2", Percent);
+        yield return Number(R3eSetupControl.Regeneration3, tab, motorGeneratorUnit, "Regeneration #3", Percent);
+        yield return Number(R3eSetupControl.Discharge1, tab, motorGeneratorUnit, "Discharge #1", Percent);
+        yield return Number(R3eSetupControl.Discharge2, tab, motorGeneratorUnit, "Discharge #2", Percent);
+        yield return Number(R3eSetupControl.Discharge3, tab, motorGeneratorUnit, "Discharge #3", Percent);
     }
 
     private static IEnumerable<R3eSetupControlDefinition> Driveline()

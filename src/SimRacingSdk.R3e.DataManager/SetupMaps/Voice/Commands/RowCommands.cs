@@ -100,11 +100,6 @@ public record AddGearPairCommand(VoiceTarget Target, int DrivingTeeth, int Drive
         }
 
         var pair = $"{this.DrivingTeeth}:{this.DrivenTeeth}";
-        if(row.Options.Contains(pair))
-        {
-            return $"{this.DrivingTeeth} to {this.DrivenTeeth} is already listed.";
-        }
-
         var previousRatio = row.Options.Select(RatioOf).LastOrDefault();
         row.SetOptions([..row.Options, pair]);
         return this.Reply(row, previousRatio);
