@@ -2,6 +2,7 @@ using System.IO;
 using SimRacingSdk.DataManager.Shared;
 using SimRacingSdk.DataManager.Shared.Catalog;
 using SimRacingSdk.DataManager.Shared.Generation;
+using SimRacingSdk.DataManager.Shared.RealTracks;
 using SimRacingSdk.DataManager.Shared.Storage;
 using static SimRacingSdk.DataManager.Shared.Generation.CSharpLiteral;
 
@@ -39,8 +40,9 @@ public class AceTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                                                              + $"Corners = {layout.Corners}, "
                                                              + $"LengthMeters = {layout.LengthMeters}, "
                                                              + $"MaxPitSlot = {layout.MaxPitSlot}, "
-                                                             + $"Name = {Text(layout.Name)} "
-                                                             + "}");
+                                                             + $"Name = {Text(layout.Name)}"
+                                                             + RealLayoutLink.Assignment(layout.RealLayoutId)
+                                                             + " }");
 
         return "        new() { "
                + $"Continent = {Text(track.Continent)}, "
@@ -87,6 +89,9 @@ public class AceTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                    public int LengthMeters { get; init; }
                    public int MaxPitSlot { get; init; }
                    public string Name { get; init; }
+
+                   // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+                   public string RealLayoutId { get; init; }
                }
 
                """;

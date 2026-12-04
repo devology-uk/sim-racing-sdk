@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace SimRacingSdk.Ace.DataManager.Tracks;
 
 public record TrackLayoutInfo
@@ -9,4 +11,8 @@ public record TrackLayoutInfo
     public required int MaxPitSlot { get; init; }
 
     public required string Name { get; init; }
+
+    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? RealLayoutId { get; init; }
 }

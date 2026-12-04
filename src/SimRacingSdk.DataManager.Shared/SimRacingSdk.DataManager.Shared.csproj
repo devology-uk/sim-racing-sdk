@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SimRacingSdk.LogViewer\SimRacingSdk.LogViewer.csproj" />
+    <ProjectReference Include="..\SimRacingSdk.Tracks.Core\SimRacingSdk.Tracks.Core.csproj" />
     <ProjectReference Include="..\SimRacingSdk.Wpf.Shared\SimRacingSdk.Wpf.Shared.csproj" />
   </ItemGroup>
 

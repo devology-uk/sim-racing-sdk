@@ -2,6 +2,7 @@ using System.Globalization;
 using System.IO;
 using SimRacingSdk.DataManager.Shared.Catalog;
 using SimRacingSdk.DataManager.Shared.Generation;
+using SimRacingSdk.DataManager.Shared.RealTracks;
 using SimRacingSdk.DataManager.Shared.Storage;
 
 namespace SimRacingSdk.Pmr.DataManager.Tracks;
@@ -46,8 +47,9 @@ public class PmrTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                                                              + $"GridSize = {layout.GridSlots}, "
                                                              + $"LengthMeters = {CsNumber(layout.LengthMeters)}, "
                                                              + $"Name = {CsString(layout.Name)}, "
-                                                             + $"Turns = {layout.Turns} "
-                                                             + "}");
+                                                             + $"Turns = {layout.Turns}"
+                                                             + RealLayoutLink.Assignment(layout.RealLayoutId)
+                                                             + " }");
 
         return "        new() { "
                + $"AltitudeMetersAmsl = {CsNumber(track.AltitudeMeters)}, "
@@ -95,6 +97,9 @@ public class PmrTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                    public double LengthMeters { get; init; }
                    public string Name { get; init; }
                    public int Turns { get; init; }
+
+                   // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+                   public string RealLayoutId { get; init; }
                }
 
                """;

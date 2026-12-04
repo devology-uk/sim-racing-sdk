@@ -17,6 +17,11 @@ public record TrackLayoutInfo
     public required int LengthM { get; init; }
     public required int MaxGridSize { get; init; }
     public required string Name { get; init; }
+
+    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? RealLayoutId { get; init; }
+
     public required string TrackType { get; init; }
 
     [JsonIgnore]

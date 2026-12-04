@@ -16,6 +16,9 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     [ObservableProperty]
     private string name = string.Empty;
 
+    [ObservableProperty]
+    private string? realLayoutId;
+
     public static TrackLayoutEditorViewModel From(TrackLayoutInfo layout)
     {
         return new TrackLayoutEditorViewModel
@@ -23,7 +26,8 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             GameId = layout.GameId,
             GridSize = layout.GridSize,
             LengthKm = layout.LengthKm,
-            Name = layout.Name
+            Name = layout.Name,
+            RealLayoutId = layout.RealLayoutId
         };
     }
 
@@ -34,7 +38,8 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             GameId = this.GameId,
             GridSize = this.GridSize,
             LengthKm = this.LengthKm,
-            Name = this.Name
+            Name = this.Name,
+            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId
         };
     }
 }

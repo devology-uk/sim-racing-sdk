@@ -17,6 +17,9 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     [ObservableProperty]
     private string rawTrackNames = string.Empty;
 
+    [ObservableProperty]
+    private string? realLayoutId;
+
     public static TrackLayoutEditorViewModel From(TrackLayoutInfo layout)
     {
         return new TrackLayoutEditorViewModel
@@ -24,7 +27,8 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             Corners = layout.Corners,
             LengthM = layout.LengthM,
             Name = layout.Name,
-            RawTrackNames = string.Join(Environment.NewLine, layout.RawTrackNames)
+            RawTrackNames = string.Join(Environment.NewLine, layout.RawTrackNames),
+            RealLayoutId = layout.RealLayoutId
         };
     }
 
@@ -37,7 +41,8 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             Name = this.Name,
             RawTrackNames = this.RawTrackNames.Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
                 .Distinct(StringComparer.InvariantCultureIgnoreCase)
-                .ToList()
+                .ToList(),
+            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId
         };
     }
 }

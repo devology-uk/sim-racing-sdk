@@ -1,0 +1,293 @@
+<UserControl x:Class="SimRacingSdk.Tracks.DataManager.Tracks.TracksView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:SimRacingSdk.Tracks.DataManager.Tracks"
+             xmlns:controls="clr-namespace:SimRacingSdk.DataManager.Shared.Controls;assembly=SimRacingSdk.DataManager.Shared"
+             mc:Ignorable="d"
+             d:DataContext="{d:DesignInstance local:TracksViewModel}">
+    <UserControl.Resources>
+        <ResourceDictionary Source="pack://application:,,,/SimRacingSdk.DataManager.Shared;component/Themes/EditorForm.xaml" />
+    </UserControl.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="180" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0"
+                    Grid.ColumnSpan="2"
+                    Orientation="Horizontal"
+                    Margin="0,0,0,10">
+            <RadioButton Content="By Country"
+                         GroupName="TrackBrowseMode"
+                         VerticalAlignment="Center"
+                         Margin="0,0,15,0"
+                         IsChecked="{Binding BrowseMode, Converter={StaticResource EnumToBooleanConverter}, ConverterParameter=ByGroup}" />
+            <RadioButton Content="All Tracks"
+                         GroupName="TrackBrowseMode"
+                         VerticalAlignment="Center"
+                         IsChecked="{Binding BrowseMode, Converter={StaticResource EnumToBooleanConverter}, ConverterParameter=All}" />
+        </StackPanel>
+
+        <ListBox Grid.Row="1"
+                 Grid.Column="0"
+                 ItemsSource="{Binding Groups}"
+                 SelectedItem="{Binding SelectedGroup, Mode=TwoWay}"
+                 Visibility="{Binding IsByGroupMode, Converter={StaticResource BooleanToVisibilityConverter}}" />
+
+        <Grid Grid.Row="1"
+              Grid.Column="1"
+              Margin="10,0,0,0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="180" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <DataGrid Grid.Row="0"
+                      ItemsSource="{Binding Items}"
+                      SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                      controls:ScrollSelectedIntoView.IsEnabled="True"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Name"
+                                        Binding="{Binding Name}" />
+                    <DataGridTextColumn Header="Country"
+                                        Binding="{Binding Country}" />
+                    <DataGridTextColumn Header="Country Code"
+                                        Binding="{Binding CountryCode}" />
+                    <DataGridTextColumn Header="Layouts"
+                                        Binding="{Binding Layouts.Count}" />
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <GroupBox Grid.Row="1"
+                      Header="Track Details"
+                      Margin="0,10,0,0">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Grid.Row="0"
+                                Orientation="Horizontal"
+                                Margin="0,10,0,15">
+                        <Button Content="New Track"
+                                Command="{Binding NewCommand}"
+                                Padding="10,4"
+                                Margin="0,0,10,0" />
+                        <Button Content="Save Track"
+                                Command="{Binding SaveCommand}"
+                                Padding="10,4"
+                                Margin="0,0,15,0" />
+                        <TextBlock Text="{Binding SaveStatusMessage}"
+                                   VerticalAlignment="Center" />
+                    </StackPanel>
+
+                    <Grid Grid.Row="1"
+                          DataContext="{Binding Editor}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="260" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="180" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="100" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Grid.Column="0"
+                               Content="Name" />
+                        <TextBox Grid.Column="1"
+                                 Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="The circuit's real name, e.g. Circuit de Spa-Francorchamps" />
+                        <Label Grid.Column="2"
+                               Content="Country" />
+                        <ComboBox Grid.Column="3"
+                                  IsEditable="True"
+                                  ItemsSource="{Binding DataContext.Groups, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                  Text="{Binding Country, UpdateSourceTrigger=PropertyChanged}"
+                                  ToolTip="Pick an existing country or type a new one" />
+                        <Label Grid.Column="4"
+                               Content="Country Code" />
+                        <TextBox Grid.Column="5"
+                                 Text="{Binding CountryCode, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="ISO 3166-1 alpha-3, e.g. BEL - matches the flag image file names" />
+                    </Grid>
+
+                    <Separator Grid.Row="2"
+                               Margin="0,10,0,10" />
+
+                    <Label Grid.Row="3"
+                           Content="Layouts" />
+                    <Grid Grid.Row="4"
+                          DataContext="{Binding Editor.Layouts}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="220" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid Grid.Column="0">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <ListBox Grid.Row="0"
+                                     ItemsSource="{Binding Items}"
+                                     SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                                     DisplayMemberPath="Name" />
+                            <StackPanel Grid.Row="1"
+                                        Orientation="Horizontal"
+                                        Margin="0,8,0,0">
+                                <Button Content="Add Layout"
+                                        Command="{Binding AddCommand}"
+                                        Padding="10,4"
+                                        Margin="0,0,10,0" />
+                                <Button Content="Remove Layout"
+                                        Command="{Binding RemoveCommand}"
+                                        Padding="10,4" />
+                            </StackPanel>
+                        </Grid>
+
+                        <Grid Grid.Column="1"
+                              Margin="15,0,0,0"
+                              DataContext="{Binding SelectedItem}">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <Grid Grid.Row="0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="220" />
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="220" />
+                                </Grid.ColumnDefinitions>
+
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <Label Grid.Row="0"
+                                       Grid.Column="0"
+                                       Content="Layout Name" />
+                                <TextBox Grid.Row="0"
+                                         Grid.Column="1"
+                                         Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"
+                                         ToolTip="e.g. Grand Prix, Nordschleife, Historic" />
+                                <Label Grid.Row="0"
+                                       Grid.Column="2"
+                                       Content="Id" />
+                                <TextBox Grid.Row="0"
+                                         Grid.Column="3"
+                                         Text="{Binding Id, UpdateSourceTrigger=PropertyChanged}"
+                                         ToolTip="Leave empty on a new layout: it's made from the track and layout names on save. Games link to it, so don't change it once set" />
+
+                                <Label Grid.Row="1"
+                                       Grid.Column="0"
+                                       Content="Era" />
+                                <TextBox Grid.Row="1"
+                                         Grid.Column="1"
+                                         Text="{Binding Era, UpdateSourceTrigger=PropertyChanged}"
+                                         ToolTip="The years the layout was raced, e.g. 2022- or 1983-2001" />
+                                <Label Grid.Row="1"
+                                       Grid.Column="2"
+                                       Content="Length (m)" />
+                                <TextBox Grid.Row="1"
+                                         Grid.Column="3"
+                                         Text="{Binding LengthMeters, UpdateSourceTrigger=LostFocus}" />
+
+                                <Label Grid.Row="2"
+                                       Grid.Column="0"
+                                       Content="Numbering Source" />
+                                <TextBox Grid.Row="2"
+                                         Grid.Column="1"
+                                         Grid.ColumnSpan="3"
+                                         Text="{Binding NumberingSource, UpdateSourceTrigger=PropertyChanged}"
+                                         ToolTip="Where the corner numbers came from, e.g. Official circuit map" />
+                            </Grid>
+
+                            <Label Grid.Row="1"
+                                   Content="Corners (in lap order from the start/finish line)"
+                                   Margin="0,10,0,0" />
+                            <DataGrid Grid.Row="2"
+                                      ItemsSource="{Binding Corners.Items}"
+                                      SelectedItem="{Binding Corners.SelectedItem, Mode=TwoWay}"
+                                      AutoGenerateColumns="False"
+                                      CanUserAddRows="False"
+                                      CanUserDeleteRows="False"
+                                      CanUserSortColumns="False"
+                                      MinHeight="100">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Number"
+                                                        Width="80"
+                                                        Binding="{Binding Number, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="Name"
+                                                        Width="260"
+                                                        Binding="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridComboBoxColumn Header="Direction"
+                                                            Width="100"
+                                                            ItemsSource="{x:Static local:CornerEditorViewModel.Directions}"
+                                                            SelectedItemBinding="{Binding Direction, UpdateSourceTrigger=PropertyChanged}" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="3"
+                                        Orientation="Horizontal"
+                                        Margin="0,8,0,0">
+                                <Button Content="Insert Corner Below"
+                                        Command="{Binding InsertCornerBelowCommand}"
+                                        Padding="10,4"
+                                        Margin="0,0,10,0" />
+                                <Button Content="Remove Corner"
+                                        Command="{Binding Corners.RemoveCommand}"
+                                        Padding="10,4"
+                                        Margin="0,0,10,0" />
+                                <Button Content="Move Up"
+                                        Command="{Binding MoveCornerUpCommand}"
+                                        Padding="10,4"
+                                        Margin="0,0,10,0" />
+                                <Button Content="Move Down"
+                                        Command="{Binding MoveCornerDownCommand}"
+                                        Padding="10,4" />
+                            </StackPanel>
+                        </Grid>
+                    </Grid>
+
+                    <Separator Grid.Row="5"
+                               Margin="0,10,0,10" />
+
+                    <StackPanel Grid.Row="6"
+                                Orientation="Horizontal">
+                        <Button Content="Generate Core Provider"
+                                Command="{Binding GenerateCoreProviderCommand}"
+                                Padding="10,4"
+                                Margin="0,0,15,0"
+                                ToolTip="Regenerates SimRacingSdk.Tracks.Core's models, interface and provider from every track saved here" />
+                        <TextBlock Text="{Binding GenerateStatusMessage}"
+                                   VerticalAlignment="Center"
+                                   TextWrapping="Wrap" />
+                    </StackPanel>
+                </Grid>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</UserControl>

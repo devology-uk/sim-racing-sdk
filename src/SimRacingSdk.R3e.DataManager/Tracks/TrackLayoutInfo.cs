@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace SimRacingSdk.R3e.DataManager.Tracks;
 
 public record TrackLayoutInfo
@@ -10,4 +12,8 @@ public record TrackLayoutInfo
 
     // Copied from the game's layout tile, which shows it in km; null until captured.
     public double? LengthKm { get; init; }
+
+    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? RealLayoutId { get; init; }
 }

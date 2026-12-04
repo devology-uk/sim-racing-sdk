@@ -16,6 +16,9 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     [ObservableProperty]
     private string name = string.Empty;
 
+    [ObservableProperty]
+    private string? realLayoutId;
+
     public static TrackLayoutEditorViewModel From(TrackLayoutInfo layout)
     {
         return new TrackLayoutEditorViewModel
@@ -23,7 +26,8 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             Corners = layout.Corners,
             LengthMeters = layout.LengthMeters,
             MaxPitSlot = layout.MaxPitSlot,
-            Name = layout.Name
+            Name = layout.Name,
+            RealLayoutId = layout.RealLayoutId
         };
     }
 
@@ -34,7 +38,8 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             Corners = this.Corners,
             LengthMeters = this.LengthMeters,
             MaxPitSlot = this.MaxPitSlot,
-            Name = this.Name
+            Name = this.Name,
+            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId
         };
     }
 }

@@ -5,6 +5,7 @@
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:local="clr-namespace:SimRacingSdk.Pmr.DataManager.Tracks"
              xmlns:controls="clr-namespace:SimRacingSdk.DataManager.Shared.Controls;assembly=SimRacingSdk.DataManager.Shared"
+             xmlns:realTracks="clr-namespace:SimRacingSdk.DataManager.Shared.RealTracks;assembly=SimRacingSdk.DataManager.Shared"
              mc:Ignorable="d"
              d:DataContext="{d:DesignInstance local:TracksViewModel}">
     <UserControl.Resources>
@@ -263,6 +264,18 @@
                                      Text="{Binding LengthMeters, UpdateSourceTrigger=LostFocus}" />
                         </Grid>
                     </Grid>
+
+                    <StackPanel Orientation="Horizontal"
+                                Margin="235,10,0,0"
+                                DataContext="{Binding Editor.Layouts.SelectedItem}">
+                        <Label Content="Real Layout" />
+                        <ComboBox Width="420"
+                                  ItemsSource="{x:Static realTracks:RealLayoutChoices.All}"
+                                  DisplayMemberPath="Description"
+                                  SelectedValuePath="Id"
+                                  SelectedValue="{Binding RealLayoutId}"
+                                  ToolTip="The real circuit layout this is, for its corner numbers and names. Blank when not linked. New real layouts appear after Generate Core Provider in the Tracks Data Manager and a rebuild" />
+                    </StackPanel>
 
                     <Separator Margin="0,15,0,15" />
 

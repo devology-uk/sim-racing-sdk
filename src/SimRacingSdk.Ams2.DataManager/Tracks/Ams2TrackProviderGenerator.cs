@@ -68,6 +68,11 @@ public class Ams2TrackProviderGenerator : ICatalogGenerator<TrackInfo>
         assignments.Add($"LengthM = {layout.LengthM}");
         assignments.Add($"MaxGridSize = {layout.MaxGridSize}");
         assignments.Add($"Name = {Text(layout.Name)}");
+        if(layout.RealLayoutId is not null)
+        {
+            assignments.Add($"RealLayoutId = {Text(layout.RealLayoutId)}");
+        }
+
         assignments.Add($"TrackType = {Text(layout.TrackType)}");
 
         return $"new() {{ {string.Join(", ", assignments)} }}";
@@ -110,6 +115,10 @@ public class Ams2TrackProviderGenerator : ICatalogGenerator<TrackInfo>
                    public int LengthM { get; init; }
                    public int MaxGridSize { get; init; }
                    public string Name { get; init; }
+
+                   // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+                   public string RealLayoutId { get; init; }
+
                    public string TrackType { get; init; }
 
                    // The track variation AMS2's shared memory reports.
