@@ -1,0 +1,151 @@
+{
+  "Country": "Belgium",
+  "CountryCode": "BEL",
+  "Layouts": [
+    {
+      "Corners": [
+        {
+          "Direction": "Right",
+          "Name": "La Source",
+          "Number": "1"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Eau Rouge",
+          "Number": "2"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Raidillon",
+          "Number": "3"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Raidillon",
+          "Number": "4"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Les Combes",
+          "Number": "5"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Les Combes",
+          "Number": "6"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Malmédy",
+          "Number": "7"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Bruxelles",
+          "Number": "8"
+        },
+        {
+          "Direction": "Left",
+          "Name": null,
+          "Number": "9"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Pouhon",
+          "Number": "10"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Pouhon",
+          "Number": "11"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Les Fagnes",
+          "Number": "12"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Les Fagnes",
+          "Number": "13"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Campus",
+          "Number": "14"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Stavelot",
+          "Number": "15"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Courbe Paul Frère",
+          "Number": "16"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Blanchimont",
+          "Number": "17"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Bus Stop",
+          "Number": "18"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Bus Stop",
+          "Number": "19"
+        }
+      ],
+      "Era": "2007-",
+      "Id": "circuit-de-spa-francorchamps-grand-prix",
+      "LengthMeters": 7004,
+      "Name": "Grand Prix",
+      "NumberingSource": "F1 circuit map numbering (19 turns) - draft, unverified"
+    },
+    {
+      "Corners": [],
+      "Era": "2004-2006",
+      "Id": "circuit-de-spa-francorchamps-grand-prix-2005",
+      "LengthMeters": 6976,
+      "Name": "Grand Prix 2005",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "1995-2003",
+      "Id": "circuit-de-spa-francorchamps-grand-prix-1995",
+      "LengthMeters": 6968,
+      "Name": "Grand Prix 1995",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "1981-1993",
+      "Id": "circuit-de-spa-francorchamps-grand-prix-1993",
+      "LengthMeters": 6940,
+      "Name": "Grand Prix 1993",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "2022-",
+      "Id": "circuit-de-spa-francorchamps-moto",
+      "LengthMeters": 6985,
+      "Name": "Moto",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-spa-francorchamps-old-circuit-1970",
+      "LengthMeters": 14100,
+      "Name": "Old Circuit 1970",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit de Spa-Francorchamps"
+}

@@ -1,0 +1,23 @@
+{
+  "Country": "Thailand",
+  "CountryCode": "THA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "chang-international-circuit-full",
+      "LengthMeters": 4539,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "chang-international-circuit-d-circuit",
+      "LengthMeters": 3107,
+      "Name": "D Circuit",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Chang International Circuit"
+}

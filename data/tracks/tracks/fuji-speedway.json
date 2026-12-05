@@ -1,0 +1,55 @@
+{
+  "Country": "Japan",
+  "CountryCode": "JPN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2005-",
+      "Id": "fuji-speedway-grand-prix",
+      "LengthMeters": 4563,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fuji-speedway-grand-prix-short",
+      "LengthMeters": 0,
+      "Name": "Grand Prix Short",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fuji-speedway-1966-full",
+      "LengthMeters": 5945,
+      "Name": "1966 Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fuji-speedway-1966-short",
+      "LengthMeters": 4281,
+      "Name": "1966 Short",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fuji-speedway-1966-full-reverse",
+      "LengthMeters": 5945,
+      "Name": "1966 Full Reverse",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fuji-speedway-1966-short-reverse",
+      "LengthMeters": 4281,
+      "Name": "1966 Short Reverse",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Fuji Speedway"
+}

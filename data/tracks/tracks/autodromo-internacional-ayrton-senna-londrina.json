@@ -1,0 +1,23 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-ayrton-senna-londrina-long",
+      "LengthMeters": 3140,
+      "Name": "Long",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-ayrton-senna-londrina-short",
+      "LengthMeters": 3020,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional Ayrton Senna (Londrina)"
+}

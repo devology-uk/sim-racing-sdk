@@ -1,0 +1,15 @@
+{
+  "Country": "Sweden",
+  "CountryCode": "SWE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "falkenbergs-motorbana-grand-prix",
+      "LengthMeters": 1843,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Falkenbergs Motorbana"
+}

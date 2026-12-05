@@ -1,0 +1,15 @@
+{
+  "Country": "Slovakia",
+  "CountryCode": "SVK",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "slovakia-ring-grand-prix",
+      "LengthMeters": 5922,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Slovakia Ring"
+}

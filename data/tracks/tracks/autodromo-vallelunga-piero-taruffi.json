@@ -1,0 +1,39 @@
+{
+  "Country": "Italy",
+  "CountryCode": "ITA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-vallelunga-piero-taruffi-international",
+      "LengthMeters": 4085,
+      "Name": "International",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-vallelunga-piero-taruffi-classic",
+      "LengthMeters": 3226,
+      "Name": "Classic",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-vallelunga-piero-taruffi-chicane",
+      "LengthMeters": 3213,
+      "Name": "Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-vallelunga-piero-taruffi-short",
+      "LengthMeters": 1684,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autodromo Vallelunga Piero Taruffi"
+}

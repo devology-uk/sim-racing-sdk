@@ -1,0 +1,130 @@
+{
+  "Country": "Japan",
+  "CountryCode": "JPN",
+  "Layouts": [
+    {
+      "Corners": [
+        {
+          "Direction": "Right",
+          "Name": "First Curve",
+          "Number": "1"
+        },
+        {
+          "Direction": "Right",
+          "Name": "First Curve",
+          "Number": "2"
+        },
+        {
+          "Direction": "Left",
+          "Name": "S Curves",
+          "Number": "3"
+        },
+        {
+          "Direction": "Right",
+          "Name": "S Curves",
+          "Number": "4"
+        },
+        {
+          "Direction": "Left",
+          "Name": "S Curves",
+          "Number": "5"
+        },
+        {
+          "Direction": "Right",
+          "Name": "S Curves",
+          "Number": "6"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Dunlop Curve",
+          "Number": "7"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Degner Curve",
+          "Number": "8"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Degner Curve",
+          "Number": "9"
+        },
+        {
+          "Direction": "Right",
+          "Name": null,
+          "Number": "10"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Hairpin",
+          "Number": "11"
+        },
+        {
+          "Direction": "Right",
+          "Name": "200R",
+          "Number": "12"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Spoon Curve",
+          "Number": "13"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Spoon Curve",
+          "Number": "14"
+        },
+        {
+          "Direction": "Left",
+          "Name": "130R",
+          "Number": "15"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Casio Triangle",
+          "Number": "16"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Casio Triangle",
+          "Number": "17"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Final Curve",
+          "Number": "18"
+        }
+      ],
+      "Era": "2003-",
+      "Id": "suzuka-international-racing-course-grand-prix",
+      "LengthMeters": 5807,
+      "Name": "Grand Prix",
+      "NumberingSource": "F1 circuit map numbering (18 turns) - draft, unverified"
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "suzuka-international-racing-course-east",
+      "LengthMeters": 2243,
+      "Name": "East",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "suzuka-international-racing-course-west",
+      "LengthMeters": 3466,
+      "Name": "West",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "suzuka-international-racing-course-grand-prix-classic",
+      "LengthMeters": 5820,
+      "Name": "Grand Prix Classic",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Suzuka International Racing Course"
+}

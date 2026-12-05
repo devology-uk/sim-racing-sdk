@@ -1,0 +1,15 @@
+{
+  "Country": "France",
+  "CountryCode": "FRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-charade-grand-prix",
+      "LengthMeters": 4050,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit de Charade"
+}

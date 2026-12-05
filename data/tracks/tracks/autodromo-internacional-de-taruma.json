@@ -1,0 +1,23 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-de-taruma-internacional",
+      "LengthMeters": 3010,
+      "Name": "Internacional",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-de-taruma-chicane",
+      "LengthMeters": 3070,
+      "Name": "Chicane",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional de Tarumã"
+}

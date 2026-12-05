@@ -1,0 +1,31 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "indianapolis-motor-speedway-road-course",
+      "LengthMeters": 3925,
+      "Name": "Road Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "indianapolis-motor-speedway-grand-prix-2012",
+      "LengthMeters": 4078,
+      "Name": "Grand Prix 2012",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "indianapolis-motor-speedway-moto-2012",
+      "LengthMeters": 4218,
+      "Name": "Moto 2012",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Indianapolis Motor Speedway"
+}

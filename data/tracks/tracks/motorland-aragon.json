@@ -1,0 +1,55 @@
+{
+  "Country": "Spain",
+  "CountryCode": "ESP",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorland-aragon-grand-prix",
+      "LengthMeters": 5344,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorland-aragon-motorcycle-grand-prix",
+      "LengthMeters": 5078,
+      "Name": "Motorcycle Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorland-aragon-national",
+      "LengthMeters": 2646,
+      "Name": "National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorland-aragon-motorcycle-national",
+      "LengthMeters": 2379,
+      "Name": "Motorcycle National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorland-aragon-fast",
+      "LengthMeters": 4862,
+      "Name": "Fast",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorland-aragon-wtcr",
+      "LengthMeters": 5627,
+      "Name": "WTCR",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "MotorLand Aragón"
+}

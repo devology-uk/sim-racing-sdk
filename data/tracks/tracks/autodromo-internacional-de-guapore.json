@@ -1,0 +1,15 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-de-guapore-full",
+      "LengthMeters": 3080,
+      "Name": "Full",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional de Guaporé"
+}

@@ -1,0 +1,39 @@
+{
+  "Country": "France",
+  "CountryCode": "FRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-armagnac-grand-prix",
+      "LengthMeters": 3636,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-armagnac-moto",
+      "LengthMeters": 3625,
+      "Name": "Moto",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-armagnac-club",
+      "LengthMeters": 1862,
+      "Name": "Club",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-armagnac-caupenne",
+      "LengthMeters": 1576,
+      "Name": "Caupenne",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit Paul Armagnac"
+}

@@ -1,0 +1,39 @@
+{
+  "Country": "Bahrain",
+  "CountryCode": "BHR",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bahrain-international-circuit-grand-prix",
+      "LengthMeters": 5412,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bahrain-international-circuit-endurance",
+      "LengthMeters": 6299,
+      "Name": "Endurance",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bahrain-international-circuit-outer",
+      "LengthMeters": 3543,
+      "Name": "Outer",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bahrain-international-circuit-paddock",
+      "LengthMeters": 3705,
+      "Name": "Paddock",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Bahrain International Circuit"
+}

@@ -1,0 +1,31 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "lime-rock-park-road-course",
+      "LengthMeters": 2462,
+      "Name": "Road Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "lime-rock-park-chicanes",
+      "LengthMeters": 2419,
+      "Name": "Chicanes",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "lime-rock-park-sports-car",
+      "LengthMeters": 2372,
+      "Name": "Sports Car",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Lime Rock Park"
+}

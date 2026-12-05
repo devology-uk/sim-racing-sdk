@@ -1,0 +1,23 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-nelson-piquet-brasilia-full",
+      "LengthMeters": 5470,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-nelson-piquet-brasilia-outer",
+      "LengthMeters": 2910,
+      "Name": "Outer",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional Nelson Piquet (Brasília)"
+}

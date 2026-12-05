@@ -1,0 +1,23 @@
+{
+  "Country": "Australia",
+  "CountryCode": "AUS",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "adelaide-street-circuit-supercars",
+      "LengthMeters": 3210,
+      "Name": "Supercars",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "adelaide-street-circuit-grand-prix-1985",
+      "LengthMeters": 3780,
+      "Name": "Grand Prix 1985",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Adelaide Street Circuit"
+}

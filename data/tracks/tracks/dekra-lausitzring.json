@@ -1,0 +1,47 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dekra-lausitzring-grand-prix-course",
+      "LengthMeters": 4345,
+      "Name": "Grand Prix Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dekra-lausitzring-dtm-grand-prix-course",
+      "LengthMeters": 4413,
+      "Name": "DTM Grand Prix Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dekra-lausitzring-short-course",
+      "LengthMeters": 3410,
+      "Name": "Short Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dekra-lausitzring-dtm-short-course",
+      "LengthMeters": 3478,
+      "Name": "DTM Short Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dekra-lausitzring-grand-prix-course-oval-t1",
+      "LengthMeters": 4534,
+      "Name": "Grand Prix Course Oval T1",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "DEKRA Lausitzring"
+}

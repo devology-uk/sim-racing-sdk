@@ -1,0 +1,23 @@
+{
+  "Country": "Ecuador",
+  "CountryCode": "ECU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-de-yahuarcocha-full",
+      "LengthMeters": 4300,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-de-yahuarcocha-reverse",
+      "LengthMeters": 4300,
+      "Name": "Reverse",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional de Yahuarcocha"
+}

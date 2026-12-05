@@ -1,0 +1,39 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "watkins-glen-international-grand-prix-with-inner-loop",
+      "LengthMeters": 5552,
+      "Name": "Grand Prix with Inner Loop",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "watkins-glen-international-grand-prix",
+      "LengthMeters": 5435,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "watkins-glen-international-short-with-inner-loop",
+      "LengthMeters": 3943,
+      "Name": "Short with Inner Loop",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "watkins-glen-international-short",
+      "LengthMeters": 3907,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Watkins Glen International"
+}

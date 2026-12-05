@@ -1,0 +1,15 @@
+{
+  "Country": "China",
+  "CountryCode": "CHN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "zhuhai-international-circuit-grand-prix",
+      "LengthMeters": 4319,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Zhuhai International Circuit"
+}

@@ -1,0 +1,63 @@
+{
+  "Country": "Argentina",
+  "CountryCode": "ARG",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-6-s",
+      "LengthMeters": 4310,
+      "Name": "No. 6 S",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-6",
+      "LengthMeters": 4250,
+      "Name": "No. 6",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-7",
+      "LengthMeters": 2600,
+      "Name": "No. 7",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-8",
+      "LengthMeters": 3320,
+      "Name": "No. 8",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-9",
+      "LengthMeters": 3330,
+      "Name": "No. 9",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-12",
+      "LengthMeters": 5650,
+      "Name": "No. 12",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-y-juan-galvez-no-15",
+      "LengthMeters": 5940,
+      "Name": "No. 15",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Oscar y Juan Gálvez"
+}

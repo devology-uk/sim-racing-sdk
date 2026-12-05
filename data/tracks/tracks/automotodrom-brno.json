@@ -1,0 +1,15 @@
+{
+  "Country": "Czech Republic",
+  "CountryCode": "CZE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "automotodrom-brno-grand-prix",
+      "LengthMeters": 5403,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Automotodrom Brno"
+}

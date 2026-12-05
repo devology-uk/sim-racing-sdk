@@ -1,0 +1,63 @@
+{
+  "Country": "France",
+  "CountryCode": "FRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-1a",
+      "LengthMeters": 5752,
+      "Name": "1A",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-1a-v2",
+      "LengthMeters": 0,
+      "Name": "1A-V2",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-1a-v2-short",
+      "LengthMeters": 5227,
+      "Name": "1A-V2 Short",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-1c-v2",
+      "LengthMeters": 5842,
+      "Name": "1C-V2",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-2a-short",
+      "LengthMeters": 3523,
+      "Name": "2A Short",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-3a",
+      "LengthMeters": 3793,
+      "Name": "3A",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-paul-ricard-3c",
+      "LengthMeters": 3841,
+      "Name": "3C",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit Paul Ricard"
+}

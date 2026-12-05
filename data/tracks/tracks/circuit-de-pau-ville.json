@@ -1,0 +1,15 @@
+{
+  "Country": "France",
+  "CountryCode": "FRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-pau-ville-grand-prix",
+      "LengthMeters": 2760,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit de Pau-Ville"
+}

@@ -1,0 +1,31 @@
+{
+  "Country": "Netherlands",
+  "CountryCode": "NLD",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "tt-circuit-assen-grand-prix",
+      "LengthMeters": 4555,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "tt-circuit-assen-motorcycle",
+      "LengthMeters": 4542,
+      "Name": "Motorcycle",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "tt-circuit-assen-north",
+      "LengthMeters": 2555,
+      "Name": "North",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "TT Circuit Assen"
+}

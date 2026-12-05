@@ -1,0 +1,23 @@
+{
+  "Country": "Sweden",
+  "CountryCode": "SWE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "gellerasen-arena-grand-prix",
+      "LengthMeters": 2530,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "gellerasen-arena-short",
+      "LengthMeters": 1143,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Gelleråsen Arena"
+}

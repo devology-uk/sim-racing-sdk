@@ -1,0 +1,23 @@
+{
+  "Country": "China",
+  "CountryCode": "CHN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "zhejiang-international-circuit-grand-prix",
+      "LengthMeters": 3200,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "zhejiang-international-circuit-east",
+      "LengthMeters": 1540,
+      "Name": "East",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Zhejiang International Circuit"
+}

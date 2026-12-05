@@ -1,0 +1,15 @@
+{
+  "Country": "Argentina",
+  "CountryCode": "ARG",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-termas-de-rio-hondo-full",
+      "LengthMeters": 4800,
+      "Name": "Full",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Termas de Río Hondo"
+}

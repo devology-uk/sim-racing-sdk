@@ -1,0 +1,23 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "avus-1998",
+      "LengthMeters": 2660,
+      "Name": "1998",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "avus-1994",
+      "LengthMeters": 2639,
+      "Name": "1994",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "AVUS"
+}

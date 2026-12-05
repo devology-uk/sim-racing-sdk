@@ -1,0 +1,31 @@
+{
+  "Country": "Russia",
+  "CountryCode": "RUS",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "moscow-raceway-full",
+      "LengthMeters": 3955,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "moscow-raceway-fim",
+      "LengthMeters": 3931,
+      "Name": "FIM",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "moscow-raceway-sprint",
+      "LengthMeters": 2555,
+      "Name": "Sprint",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Moscow Raceway"
+}

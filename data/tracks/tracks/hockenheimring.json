@@ -1,0 +1,63 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2002-",
+      "Id": "hockenheimring-grand-prix",
+      "LengthMeters": 4574,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "hockenheimring-national",
+      "LengthMeters": 3692,
+      "Name": "National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "hockenheimring-short-a",
+      "LengthMeters": 2638,
+      "Name": "Short A",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "hockenheimring-short-b",
+      "LengthMeters": 2600,
+      "Name": "Short B",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "hockenheimring-grand-prix-2001",
+      "LengthMeters": 6823,
+      "Name": "Grand Prix 2001",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "hockenheimring-grand-prix-1988",
+      "LengthMeters": 6797,
+      "Name": "Grand Prix 1988",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "hockenheimring-grand-prix-1977",
+      "LengthMeters": 6789,
+      "Name": "Grand Prix 1977",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Hockenheimring"
+}

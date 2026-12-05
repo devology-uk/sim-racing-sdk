@@ -1,0 +1,15 @@
+{
+  "Country": "Norway",
+  "CountryCode": "NOR",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "valerbanen-full-circuit",
+      "LengthMeters": 2300,
+      "Name": "Full Circuit",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Vålerbanen"
+}

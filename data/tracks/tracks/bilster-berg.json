@@ -1,0 +1,47 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bilster-berg-gesamtstrecke",
+      "LengthMeters": 4274,
+      "Name": "Gesamtstrecke",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bilster-berg-gesamtstrecke-schikane",
+      "LengthMeters": 4300,
+      "Name": "Gesamtstrecke Schikane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bilster-berg-ostschleife",
+      "LengthMeters": 2400,
+      "Name": "Ostschleife",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bilster-berg-ostschleife-schikane",
+      "LengthMeters": 2425,
+      "Name": "Ostschleife Schikane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "bilster-berg-westschleife",
+      "LengthMeters": 1845,
+      "Name": "Westschleife",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Bilster Berg"
+}

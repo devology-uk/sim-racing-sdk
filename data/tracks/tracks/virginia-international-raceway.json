@@ -1,0 +1,47 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "virginia-international-raceway-full",
+      "LengthMeters": 5260,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "virginia-international-raceway-grand",
+      "LengthMeters": 6750,
+      "Name": "Grand",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "virginia-international-raceway-north",
+      "LengthMeters": 3620,
+      "Name": "North",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "virginia-international-raceway-south",
+      "LengthMeters": 2650,
+      "Name": "South",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "virginia-international-raceway-patriot",
+      "LengthMeters": 1770,
+      "Name": "Patriot",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "VIRginia International Raceway"
+}

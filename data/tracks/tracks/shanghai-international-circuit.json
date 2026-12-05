@@ -1,0 +1,31 @@
+{
+  "Country": "China",
+  "CountryCode": "CHN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "shanghai-international-circuit-grand-prix",
+      "LengthMeters": 5451,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "shanghai-international-circuit-intermediate",
+      "LengthMeters": 4603,
+      "Name": "Intermediate",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "shanghai-international-circuit-west-long",
+      "LengthMeters": 3067,
+      "Name": "West Long",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Shanghai International Circuit"
+}

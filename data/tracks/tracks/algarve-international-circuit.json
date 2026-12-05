@@ -1,0 +1,39 @@
+{
+  "Country": "Portugal",
+  "CountryCode": "PRT",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "algarve-international-circuit-grand-prix",
+      "LengthMeters": 0,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "algarve-international-circuit-moto",
+      "LengthMeters": 4150,
+      "Name": "Moto",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "algarve-international-circuit-chicane",
+      "LengthMeters": 3880,
+      "Name": "Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "algarve-international-circuit-short",
+      "LengthMeters": 3885,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Algarve International Circuit"
+}

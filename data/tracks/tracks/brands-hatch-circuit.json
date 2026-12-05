@@ -1,0 +1,23 @@
+{
+  "Country": "United Kingdom",
+  "CountryCode": "GBR",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "brands-hatch-circuit-grand-prix",
+      "LengthMeters": 3916,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "brands-hatch-circuit-indy",
+      "LengthMeters": 1929,
+      "Name": "Indy",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Brands Hatch Circuit"
+}

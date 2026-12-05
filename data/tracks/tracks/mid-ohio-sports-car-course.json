@@ -1,0 +1,31 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mid-ohio-sports-car-course-full",
+      "LengthMeters": 3823,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mid-ohio-sports-car-course-chicane",
+      "LengthMeters": 3862,
+      "Name": "Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mid-ohio-sports-car-course-short",
+      "LengthMeters": 2880,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Mid-Ohio Sports Car Course"
+}

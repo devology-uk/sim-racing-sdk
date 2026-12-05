@@ -1,0 +1,119 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2002-",
+      "Id": "nurburgring-grand-prix",
+      "LengthMeters": 5148,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-sprint",
+      "LengthMeters": 3629,
+      "Name": "Sprint",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-grand-prix-fast-chicane",
+      "LengthMeters": 5137,
+      "Name": "Grand Prix Fast Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-sprint-fast-chicane",
+      "LengthMeters": 3619,
+      "Name": "Sprint Fast Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-sprint-s",
+      "LengthMeters": 3050,
+      "Name": "Sprint S",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-mullenbachschleife",
+      "LengthMeters": 1489,
+      "Name": "Müllenbachschleife",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-nordschleife",
+      "LengthMeters": 20832,
+      "Name": "Nordschleife",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-nordschleife-24-hours",
+      "LengthMeters": 25378,
+      "Name": "Nordschleife 24 Hours",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-nordschleife-nls",
+      "LengthMeters": 24433,
+      "Name": "Nordschleife NLS",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-nordschleife-touristenfahrten",
+      "LengthMeters": 0,
+      "Name": "Nordschleife Touristenfahrten",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-gesamtstrecke-1971",
+      "LengthMeters": 28260,
+      "Name": "Gesamtstrecke 1971",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-nordschleife-1971",
+      "LengthMeters": 22830,
+      "Name": "Nordschleife 1971",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-sudschleife-1971",
+      "LengthMeters": 7740,
+      "Name": "Südschleife 1971",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "nurburgring-betonschleife-1971",
+      "LengthMeters": 2390,
+      "Name": "Betonschleife 1971",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Nürburgring"
+}

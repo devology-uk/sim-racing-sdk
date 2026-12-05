@@ -1,0 +1,23 @@
+{
+  "Country": "Australia",
+  "CountryCode": "AUS",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "1987-",
+      "Id": "mount-panorama-circuit-grand-prix",
+      "LengthMeters": 6213,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mount-panorama-circuit-grand-prix-1983",
+      "LengthMeters": 6172,
+      "Name": "Grand Prix 1983",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Mount Panorama Circuit"
+}

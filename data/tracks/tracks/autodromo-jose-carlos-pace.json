@@ -1,0 +1,47 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-jose-carlos-pace-grand-prix",
+      "LengthMeters": 4309,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-jose-carlos-pace-grand-prix-1993",
+      "LengthMeters": 4320,
+      "Name": "Grand Prix 1993",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-jose-carlos-pace-grand-prix-1991",
+      "LengthMeters": 4320,
+      "Name": "Grand Prix 1991",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-jose-carlos-pace-grand-prix-1976",
+      "LengthMeters": 7920,
+      "Name": "Grand Prix 1976",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-jose-carlos-pace-outer-1978",
+      "LengthMeters": 3230,
+      "Name": "Outer 1978",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo José Carlos Pace"
+}

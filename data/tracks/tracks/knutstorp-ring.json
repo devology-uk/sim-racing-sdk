@@ -1,0 +1,15 @@
+{
+  "Country": "Sweden",
+  "CountryCode": "SWE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "knutstorp-ring-grand-prix",
+      "LengthMeters": 2079,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Knutstorp Ring"
+}

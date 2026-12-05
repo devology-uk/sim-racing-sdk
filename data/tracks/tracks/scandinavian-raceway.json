@@ -1,0 +1,23 @@
+{
+  "Country": "Sweden",
+  "CountryCode": "SWE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "scandinavian-raceway-grand-prix",
+      "LengthMeters": 4025,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "scandinavian-raceway-south",
+      "LengthMeters": 2000,
+      "Name": "South",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Scandinavian Raceway"
+}

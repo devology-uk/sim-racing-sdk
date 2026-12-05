@@ -1,0 +1,23 @@
+{
+  "Country": "Qatar",
+  "CountryCode": "QAT",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "lusail-international-circuit-grand-prix",
+      "LengthMeters": 5419,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "lusail-international-circuit-short",
+      "LengthMeters": 3701,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Lusail International Circuit"
+}

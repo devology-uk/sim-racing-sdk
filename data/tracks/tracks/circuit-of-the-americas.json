@@ -1,0 +1,23 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2012-",
+      "Id": "circuit-of-the-americas-grand-prix",
+      "LengthMeters": 5513,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-of-the-americas-national",
+      "LengthMeters": 3702,
+      "Name": "National",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit of the Americas"
+}

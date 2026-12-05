@@ -1,0 +1,15 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-de-cascavel-full",
+      "LengthMeters": 3300,
+      "Name": "Full",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional de Cascavel"
+}

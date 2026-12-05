@@ -1,0 +1,55 @@
+{
+  "Country": "Spain",
+  "CountryCode": "ESP",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2023-",
+      "Id": "circuit-de-barcelona-catalunya-grand-prix",
+      "LengthMeters": 4657,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-barcelona-catalunya-grand-prix-with-chicane",
+      "LengthMeters": 4675,
+      "Name": "Grand Prix with Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-barcelona-catalunya-grand-prix-2001",
+      "LengthMeters": 4720,
+      "Name": "Grand Prix 2001",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-barcelona-catalunya-grand-prix-1999",
+      "LengthMeters": 4720,
+      "Name": "Grand Prix 1999",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-barcelona-catalunya-grand-prix-1991",
+      "LengthMeters": 4740,
+      "Name": "Grand Prix 1991",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-de-barcelona-catalunya-national",
+      "LengthMeters": 2990,
+      "Name": "National",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit de Barcelona-Catalunya"
+}

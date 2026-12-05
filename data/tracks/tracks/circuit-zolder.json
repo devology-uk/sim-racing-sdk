@@ -1,0 +1,15 @@
+{
+  "Country": "Belgium",
+  "CountryCode": "BEL",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-zolder-grand-prix",
+      "LengthMeters": 4011,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit Zolder"
+}

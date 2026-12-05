@@ -1,0 +1,31 @@
+{
+  "Country": "Argentina",
+  "CountryCode": "ARG",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-cabalen-no-4",
+      "LengthMeters": 4060,
+      "Name": "No. 4",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-cabalen-tc",
+      "LengthMeters": 3650,
+      "Name": "TC",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-oscar-cabalen-no-2",
+      "LengthMeters": 2060,
+      "Name": "No. 2",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Oscar Cabalén"
+}

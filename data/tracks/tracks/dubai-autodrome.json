@@ -1,0 +1,39 @@
+{
+  "Country": "United Arab Emirates",
+  "CountryCode": "ARE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dubai-autodrome-grand-prix",
+      "LengthMeters": 5390,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dubai-autodrome-international",
+      "LengthMeters": 4290,
+      "Name": "International",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dubai-autodrome-national",
+      "LengthMeters": 3560,
+      "Name": "National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "dubai-autodrome-club",
+      "LengthMeters": 2460,
+      "Name": "Club",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Dubai Autodrome"
+}

@@ -1,0 +1,31 @@
+{
+  "Country": "Canada",
+  "CountryCode": "CAN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-gilles-villeneuve-grand-prix",
+      "LengthMeters": 4361,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-gilles-villeneuve-grand-prix-1991",
+      "LengthMeters": 4430,
+      "Name": "Grand Prix 1991",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-gilles-villeneuve-grand-prix-1988",
+      "LengthMeters": 4430,
+      "Name": "Grand Prix 1988",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit Gilles Villeneuve"
+}

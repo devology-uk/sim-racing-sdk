@@ -1,0 +1,23 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "world-wide-technology-raceway-road-course-long",
+      "LengthMeters": 3210,
+      "Name": "Road Course Long",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "world-wide-technology-raceway-road-course-short",
+      "LengthMeters": 2570,
+      "Name": "Road Course Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "World Wide Technology Raceway"
+}

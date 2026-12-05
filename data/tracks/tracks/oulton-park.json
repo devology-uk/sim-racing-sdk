@@ -1,0 +1,39 @@
+{
+  "Country": "United Kingdom",
+  "CountryCode": "GBR",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "oulton-park-international",
+      "LengthMeters": 4307,
+      "Name": "International",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "oulton-park-island",
+      "LengthMeters": 3630,
+      "Name": "Island",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "oulton-park-fosters",
+      "LengthMeters": 0,
+      "Name": "Fosters",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "oulton-park-classic",
+      "LengthMeters": 4290,
+      "Name": "Classic",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Oulton Park"
+}

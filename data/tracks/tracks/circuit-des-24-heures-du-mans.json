@@ -1,0 +1,39 @@
+{
+  "Country": "France",
+  "CountryCode": "FRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2018-",
+      "Id": "circuit-des-24-heures-du-mans-24-heures",
+      "LengthMeters": 13626,
+      "Name": "24 Heures",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-des-24-heures-du-mans-24-heures-2005",
+      "LengthMeters": 13650,
+      "Name": "24 Heures 2005",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-des-24-heures-du-mans-mulsanne",
+      "LengthMeters": 13530,
+      "Name": "Mulsanne",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-des-24-heures-du-mans-bugatti",
+      "LengthMeters": 4185,
+      "Name": "Bugatti",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit des 24 Heures du Mans"
+}

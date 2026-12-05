@@ -1,0 +1,23 @@
+{
+  "Country": "Sweden",
+  "CountryCode": "SWE",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mantorp-park-long",
+      "LengthMeters": 3000,
+      "Name": "Long",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mantorp-park-short",
+      "LengthMeters": 2400,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Mantorp Park"
+}

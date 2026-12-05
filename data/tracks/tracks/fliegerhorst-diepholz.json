@@ -1,0 +1,15 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fliegerhorst-diepholz-full-circuit",
+      "LengthMeters": 2720,
+      "Name": "Full Circuit",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Fliegerhorst Diepholz"
+}

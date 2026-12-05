@@ -1,0 +1,111 @@
+{
+  "Country": "Italy",
+  "CountryCode": "ITA",
+  "Layouts": [
+    {
+      "Corners": [
+        {
+          "Direction": "Right",
+          "Name": "Variante del Rettifilo",
+          "Number": "1"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Variante del Rettifilo",
+          "Number": "2"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Curva Grande",
+          "Number": "3"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Variante della Roggia",
+          "Number": "4"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Variante della Roggia",
+          "Number": "5"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Lesmo 1",
+          "Number": "6"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Lesmo 2",
+          "Number": "7"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Variante Ascari",
+          "Number": "8"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Variante Ascari",
+          "Number": "9"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Variante Ascari",
+          "Number": "10"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Curva Alboreto (Parabolica)",
+          "Number": "11"
+        }
+      ],
+      "Era": "2000-",
+      "Id": "autodromo-nazionale-monza-grand-prix",
+      "LengthMeters": 5793,
+      "Name": "Grand Prix",
+      "NumberingSource": "F1 circuit map numbering (11 turns) - draft, unverified"
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-nazionale-monza-junior",
+      "LengthMeters": 2405,
+      "Name": "Junior",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-nazionale-monza-grand-prix-1991",
+      "LengthMeters": 5800,
+      "Name": "Grand Prix 1991",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-nazionale-monza-grand-prix-1971",
+      "LengthMeters": 5750,
+      "Name": "Grand Prix 1971",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-nazionale-monza-combined-with-banking-1971",
+      "LengthMeters": 10000,
+      "Name": "Combined with Banking 1971",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-nazionale-monza-combined-with-banking-and-chicanes-1971",
+      "LengthMeters": 10100,
+      "Name": "Combined with Banking and Chicanes 1971",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autodromo Nazionale Monza"
+}

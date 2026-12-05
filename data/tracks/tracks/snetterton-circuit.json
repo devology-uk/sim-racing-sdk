@@ -1,0 +1,31 @@
+{
+  "Country": "United Kingdom",
+  "CountryCode": "GBR",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2011-",
+      "Id": "snetterton-circuit-300",
+      "LengthMeters": 4779,
+      "Name": "300",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "snetterton-circuit-200",
+      "LengthMeters": 3220,
+      "Name": "200",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "snetterton-circuit-100",
+      "LengthMeters": 1580,
+      "Name": "100",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Snetterton Circuit"
+}

@@ -1,0 +1,15 @@
+{
+  "Country": "Macau",
+  "CountryCode": "MAC",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "guia-circuit-grand-prix",
+      "LengthMeters": 6115,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Guia Circuit"
+}

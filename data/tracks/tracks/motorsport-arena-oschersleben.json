@@ -1,0 +1,31 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorsport-arena-oschersleben-grand-prix",
+      "LengthMeters": 3668,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorsport-arena-oschersleben-alternate",
+      "LengthMeters": 3696,
+      "Name": "Alternate",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "motorsport-arena-oschersleben-short",
+      "LengthMeters": 2600,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Motorsport Arena Oschersleben"
+}

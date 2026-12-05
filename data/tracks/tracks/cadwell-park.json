@@ -1,0 +1,15 @@
+{
+  "Country": "United Kingdom",
+  "CountryCode": "GBR",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "cadwell-park-full-circuit",
+      "LengthMeters": 3500,
+      "Name": "Full Circuit",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Cadwell Park"
+}

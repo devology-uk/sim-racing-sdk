@@ -1,0 +1,55 @@
+{
+  "Country": "Austria",
+  "CountryCode": "AUT",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "red-bull-ring-grand-prix",
+      "LengthMeters": 4318,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "red-bull-ring-national",
+      "LengthMeters": 2336,
+      "Name": "National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "red-bull-ring-moto",
+      "LengthMeters": 4396,
+      "Name": "Moto",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "red-bull-ring-grand-prix-2001",
+      "LengthMeters": 4319,
+      "Name": "Grand Prix 2001",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "red-bull-ring-osterreichring-1977",
+      "LengthMeters": 5910,
+      "Name": "Österreichring 1977",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "red-bull-ring-osterreichring-1974",
+      "LengthMeters": 5890,
+      "Name": "Österreichring 1974",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Red Bull Ring"
+}

@@ -1,0 +1,23 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "road-america-grand-prix",
+      "LengthMeters": 6515,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "road-america-bend",
+      "LengthMeters": 6510,
+      "Name": "Bend",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Road America"
+}

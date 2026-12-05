@@ -1,0 +1,39 @@
+{
+  "Country": "Netherlands",
+  "CountryCode": "NLD",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2020-",
+      "Id": "circuit-zandvoort-grand-prix",
+      "LengthMeters": 4259,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-zandvoort-grand-prix-2019",
+      "LengthMeters": 4307,
+      "Name": "Grand Prix 2019",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-zandvoort-national",
+      "LengthMeters": 2887,
+      "Name": "National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuit-zandvoort-club",
+      "LengthMeters": 2510,
+      "Name": "Club",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuit Zandvoort"
+}

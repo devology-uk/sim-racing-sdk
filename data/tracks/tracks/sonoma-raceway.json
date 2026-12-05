@@ -1,0 +1,39 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sonoma-raceway-long",
+      "LengthMeters": 4046,
+      "Name": "Long",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sonoma-raceway-wtcc",
+      "LengthMeters": 4101,
+      "Name": "WTCC",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sonoma-raceway-irl",
+      "LengthMeters": 3706,
+      "Name": "IRL",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sonoma-raceway-sprint",
+      "LengthMeters": 3208,
+      "Name": "Sprint",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Sonoma Raceway"
+}

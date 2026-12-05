@@ -1,0 +1,15 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "salvador-street-circuit-full",
+      "LengthMeters": 2720,
+      "Name": "Full",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Salvador Street Circuit"
+}

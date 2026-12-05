@@ -1,0 +1,39 @@
+{
+  "Country": "Portugal",
+  "CountryCode": "PRT",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-do-estoril-grand-prix",
+      "LengthMeters": 4182,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-do-estoril-alternate",
+      "LengthMeters": 4150,
+      "Name": "Alternate",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-do-estoril-tanque",
+      "LengthMeters": 4182,
+      "Name": "Tanque",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-do-estoril-grand-prix-1988",
+      "LengthMeters": 4350,
+      "Name": "Grand Prix 1988",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuito do Estoril"
+}

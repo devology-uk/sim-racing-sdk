@@ -1,0 +1,15 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "burke-lakefront-airport-grand-prix",
+      "LengthMeters": 3380,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Burke Lakefront Airport"
+}

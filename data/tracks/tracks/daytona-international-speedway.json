@@ -1,0 +1,31 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "daytona-international-speedway-road-course",
+      "LengthMeters": 5729,
+      "Name": "Road Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "daytona-international-speedway-nascar-road-course",
+      "LengthMeters": 5720,
+      "Name": "NASCAR Road Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "daytona-international-speedway-motorcycle-road-course-2006",
+      "LengthMeters": 5649,
+      "Name": "Motorcycle Road Course 2006",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Daytona International Speedway"
+}

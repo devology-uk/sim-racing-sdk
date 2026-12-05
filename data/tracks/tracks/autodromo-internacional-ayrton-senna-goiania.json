@@ -1,0 +1,31 @@
+{
+  "Country": "Brazil",
+  "CountryCode": "BRA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-ayrton-senna-goiania-full",
+      "LengthMeters": 3820,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-ayrton-senna-goiania-external",
+      "LengthMeters": 2590,
+      "Name": "External",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internacional-ayrton-senna-goiania-short",
+      "LengthMeters": 1910,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autódromo Internacional Ayrton Senna (Goiânia)"
+}

@@ -1,0 +1,15 @@
+{
+  "Country": "Canada",
+  "CountryCode": "CAN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "canadian-tire-motorsport-park-grand-prix",
+      "LengthMeters": 3957,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Canadian Tire Motorsport Park"
+}

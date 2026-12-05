@@ -1,0 +1,31 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "michelin-raceway-road-atlanta-grand-prix",
+      "LengthMeters": 4088,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "michelin-raceway-road-atlanta-moto",
+      "LengthMeters": 4100,
+      "Name": "Moto",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "michelin-raceway-road-atlanta-short",
+      "LengthMeters": 0,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Michelin Raceway Road Atlanta"
+}

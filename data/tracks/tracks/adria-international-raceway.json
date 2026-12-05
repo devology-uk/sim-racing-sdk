@@ -1,0 +1,23 @@
+{
+  "Country": "Italy",
+  "CountryCode": "ITA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "adria-international-raceway-full-circuit-2021",
+      "LengthMeters": 3745,
+      "Name": "Full Circuit 2021",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "adria-international-raceway-full-circuit-2003",
+      "LengthMeters": 2702,
+      "Name": "Full Circuit 2003",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Adria International Raceway"
+}

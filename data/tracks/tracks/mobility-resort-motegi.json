@@ -1,0 +1,31 @@
+{
+  "Country": "Japan",
+  "CountryCode": "JPN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mobility-resort-motegi-road-course",
+      "LengthMeters": 4800,
+      "Name": "Road Course",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mobility-resort-motegi-east",
+      "LengthMeters": 3400,
+      "Name": "East",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "mobility-resort-motegi-west",
+      "LengthMeters": 1400,
+      "Name": "West",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Mobility Resort Motegi"
+}

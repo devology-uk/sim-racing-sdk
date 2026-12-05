@@ -1,0 +1,15 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "fliegerhorst-wunstorf-full-circuit",
+      "LengthMeters": 5050,
+      "Name": "Full Circuit",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Fliegerhorst Wunstorf"
+}

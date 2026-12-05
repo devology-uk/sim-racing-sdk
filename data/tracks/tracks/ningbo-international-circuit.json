@@ -1,0 +1,47 @@
+{
+  "Country": "China",
+  "CountryCode": "CHN",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "ningbo-international-circuit-full",
+      "LengthMeters": 4014,
+      "Name": "Full",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "ningbo-international-circuit-full-no-chicane",
+      "LengthMeters": 3962,
+      "Name": "Full No Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "ningbo-international-circuit-intermediate",
+      "LengthMeters": 3537,
+      "Name": "Intermediate",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "ningbo-international-circuit-intermediate-no-chicane",
+      "LengthMeters": 3505,
+      "Name": "Intermediate No Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "ningbo-international-circuit-short",
+      "LengthMeters": 1862,
+      "Name": "Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Ningbo International Circuit"
+}

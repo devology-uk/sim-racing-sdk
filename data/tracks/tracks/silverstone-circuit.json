@@ -1,0 +1,178 @@
+{
+  "Country": "United Kingdom",
+  "CountryCode": "GBR",
+  "Layouts": [
+    {
+      "Corners": [
+        {
+          "Direction": "Right",
+          "Name": "Abbey",
+          "Number": "1"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Farm",
+          "Number": "2"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Village",
+          "Number": "3"
+        },
+        {
+          "Direction": "Left",
+          "Name": "The Loop",
+          "Number": "4"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Aintree",
+          "Number": "5"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Brooklands",
+          "Number": "6"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Luffield",
+          "Number": "7"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Woodcote",
+          "Number": "8"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Copse",
+          "Number": "9"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Maggotts",
+          "Number": "10"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Maggotts",
+          "Number": "11"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Becketts",
+          "Number": "12"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Becketts",
+          "Number": "13"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Chapel",
+          "Number": "14"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Stowe",
+          "Number": "15"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Vale",
+          "Number": "16"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Club",
+          "Number": "17"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Club",
+          "Number": "18"
+        }
+      ],
+      "Era": "2011-",
+      "Id": "silverstone-circuit-grand-prix",
+      "LengthMeters": 5891,
+      "Name": "Grand Prix",
+      "NumberingSource": "F1 circuit map numbering (18 turns) - draft, unverified"
+    },
+    {
+      "Corners": [],
+      "Era": "2011-",
+      "Id": "silverstone-circuit-international",
+      "LengthMeters": 2979,
+      "Name": "International",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-national",
+      "LengthMeters": 2639,
+      "Name": "National",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-grand-prix-2001",
+      "LengthMeters": 5141,
+      "Name": "Grand Prix 2001",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-international-2001",
+      "LengthMeters": 3619,
+      "Name": "International 2001",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-grand-prix-1991",
+      "LengthMeters": 5226,
+      "Name": "Grand Prix 1991",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-grand-prix-1975",
+      "LengthMeters": 4719,
+      "Name": "Grand Prix 1975",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-grand-prix-1975-no-chicane",
+      "LengthMeters": 4711,
+      "Name": "Grand Prix 1975 (no chicane)",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-stowe-long",
+      "LengthMeters": 1738,
+      "Name": "Stowe Long",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "silverstone-circuit-stowe-short",
+      "LengthMeters": 1281,
+      "Name": "Stowe Short",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Silverstone Circuit"
+}

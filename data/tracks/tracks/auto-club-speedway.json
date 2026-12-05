@@ -1,0 +1,15 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "auto-club-speedway-sports-car-course",
+      "LengthMeters": 4500,
+      "Name": "Sports Car Course",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Auto Club Speedway"
+}

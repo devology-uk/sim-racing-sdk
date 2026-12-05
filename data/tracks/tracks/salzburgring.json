@@ -1,0 +1,15 @@
+{
+  "Country": "Austria",
+  "CountryCode": "AUT",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "salzburgring-grand-prix",
+      "LengthMeters": 4241,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Salzburgring"
+}

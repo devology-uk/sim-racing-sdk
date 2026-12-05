@@ -1,0 +1,84 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [
+        {
+          "Direction": "Left",
+          "Name": null,
+          "Number": "1"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Andretti Hairpin",
+          "Number": "2"
+        },
+        {
+          "Direction": "Right",
+          "Name": null,
+          "Number": "3"
+        },
+        {
+          "Direction": "Right",
+          "Name": null,
+          "Number": "4"
+        },
+        {
+          "Direction": "Left",
+          "Name": null,
+          "Number": "5"
+        },
+        {
+          "Direction": "Left",
+          "Name": null,
+          "Number": "6"
+        },
+        {
+          "Direction": "Right",
+          "Name": null,
+          "Number": "7"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Corkscrew",
+          "Number": "8"
+        },
+        {
+          "Direction": "Right",
+          "Name": "Corkscrew",
+          "Number": "8A"
+        },
+        {
+          "Direction": "Left",
+          "Name": "Rainey Curve",
+          "Number": "9"
+        },
+        {
+          "Direction": "Right",
+          "Name": null,
+          "Number": "10"
+        },
+        {
+          "Direction": "Left",
+          "Name": null,
+          "Number": "11"
+        }
+      ],
+      "Era": "1988-",
+      "Id": "weathertech-raceway-laguna-seca-grand-prix",
+      "LengthMeters": 3602,
+      "Name": "Grand Prix",
+      "NumberingSource": "Circuit map numbering (11 turns, 8 and 8A) - draft, unverified"
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "weathertech-raceway-laguna-seca-grand-prix-1987",
+      "LengthMeters": 3058,
+      "Name": "Grand Prix 1987",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "WeatherTech Raceway Laguna Seca"
+}

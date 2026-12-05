@@ -1,0 +1,23 @@
+{
+  "Country": "South Africa",
+  "CountryCode": "ZAF",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "2016-",
+      "Id": "kyalami-grand-prix-circuit-grand-prix",
+      "LengthMeters": 4529,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "kyalami-grand-prix-circuit-grand-prix-1976",
+      "LengthMeters": 4040,
+      "Name": "Grand Prix 1976",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Kyalami Grand Prix Circuit"
+}

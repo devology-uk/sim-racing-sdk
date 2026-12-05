@@ -1,0 +1,31 @@
+{
+  "Country": "Malaysia",
+  "CountryCode": "MYS",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sepang-international-circuit-grand-prix",
+      "LengthMeters": 5543,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sepang-international-circuit-north",
+      "LengthMeters": 2706,
+      "Name": "North",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sepang-international-circuit-south",
+      "LengthMeters": 2609,
+      "Name": "South",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Sepang International Circuit"
+}

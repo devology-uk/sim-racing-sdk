@@ -1,0 +1,31 @@
+{
+  "Country": "United States",
+  "CountryCode": "USA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sebring-international-raceway-grand-prix",
+      "LengthMeters": 6019,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sebring-international-raceway-club",
+      "LengthMeters": 2736,
+      "Name": "Club",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "sebring-international-raceway-school",
+      "LengthMeters": 3219,
+      "Name": "School",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Sebring International Raceway"
+}

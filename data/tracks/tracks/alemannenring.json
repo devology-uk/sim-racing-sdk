@@ -1,0 +1,15 @@
+{
+  "Country": "Germany",
+  "CountryCode": "DEU",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "alemannenring-full-circuit",
+      "LengthMeters": 2784,
+      "Name": "Full Circuit",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Alemannenring"
+}

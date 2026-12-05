@@ -1,0 +1,31 @@
+{
+  "Country": "Spain",
+  "CountryCode": "ESP",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-de-jerez-angel-nieto-grand-prix",
+      "LengthMeters": 0,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-de-jerez-angel-nieto-chicane",
+      "LengthMeters": 4420,
+      "Name": "Chicane",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "circuito-de-jerez-angel-nieto-grand-prix-1988",
+      "LengthMeters": 4210,
+      "Name": "Grand Prix 1988",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Circuito de Jerez - Ángel Nieto"
+}

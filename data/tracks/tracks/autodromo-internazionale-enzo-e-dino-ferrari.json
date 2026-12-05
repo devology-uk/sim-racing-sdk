@@ -1,0 +1,39 @@
+{
+  "Country": "Italy",
+  "CountryCode": "ITA",
+  "Layouts": [
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix",
+      "LengthMeters": 4909,
+      "Name": "Grand Prix",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix-2005",
+      "LengthMeters": 4930,
+      "Name": "Grand Prix 2005",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix-1988",
+      "LengthMeters": 5040,
+      "Name": "Grand Prix 1988",
+      "NumberingSource": ""
+    },
+    {
+      "Corners": [],
+      "Era": "",
+      "Id": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix-1972",
+      "LengthMeters": 5010,
+      "Name": "Grand Prix 1972",
+      "NumberingSource": ""
+    }
+  ],
+  "Name": "Autodromo Internazionale Enzo e Dino Ferrari"
+}
