@@ -127,6 +127,7 @@ public static class R3eSetupControls
             Tab = tab
         };
         yield return Choice(R3eSetupControl.FinalGear, tab, "Gearbox Ratios", "Final Gear");
+        yield return Number(R3eSetupControl.RegenerationAmount, tab, "Energy Recovery System", "Regeneration Amount", Percent);
         yield return Number(R3eSetupControl.DifferentialPower, tab, "Differential", "Power", Percent);
         yield return Number(R3eSetupControl.DifferentialCoast, tab, "Differential", "Coast", Percent);
         yield return Number(R3eSetupControl.DifferentialPreload, tab, "Differential", "Preload", "Nm");

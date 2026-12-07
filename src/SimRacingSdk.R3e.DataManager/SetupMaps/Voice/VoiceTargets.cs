@@ -129,6 +129,7 @@ public static class VoiceTargets
         yield return Target("Engine map", R3eSetupControl.EngineMap, "engine map");
         yield return Target("Gears", R3eSetupControl.GearRatios, "gears", "gear ratios");
         yield return Target("Final gear", R3eSetupControl.FinalGear, "final gear", "final drive");
+        yield return Target("Regeneration amount", R3eSetupControl.RegenerationAmount, "regeneration amount");
         yield return Target("Diff power", R3eSetupControl.DifferentialPower, "diff power");
         yield return Target("Diff coast", R3eSetupControl.DifferentialCoast, "diff coast");
         yield return Target("Diff preload", R3eSetupControl.DifferentialPreload, "diff preload", "preload");

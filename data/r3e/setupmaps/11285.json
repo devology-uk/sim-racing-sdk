@@ -1,0 +1,309 @@
+{
+  "CarName": "Crosslé 9S",
+  "Validated": true,
+  "CarGameId": 11285,
+  "Controls": [
+    {
+      "Control": "BrakeBias",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 0,
+      "Step": 0.5
+    },
+    {
+      "Control": "BrakeMigration",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "BrakePressure",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 80,
+      "Step": 1
+    },
+    {
+      "Control": "FrontTyreCompound",
+      "Availability": "Fixed",
+      "Options": [
+        "Hard"
+      ]
+    },
+    {
+      "Control": "RearTyreCompound",
+      "Availability": "Fixed",
+      "Options": [
+        "Hard"
+      ]
+    },
+    {
+      "Control": "FrontAntiRollBar",
+      "Availability": "Adjustable",
+      "Max": 30.6,
+      "Min": 13.8,
+      "Step": 2.8
+    },
+    {
+      "Control": "FrontToeIn",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": -5,
+      "Step": 1
+    },
+    {
+      "Control": "FrontDownforce",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontSpringRate",
+      "Availability": "Adjustable",
+      "Max": 89.4,
+      "Min": 49.9,
+      "Step": 4.389
+    },
+    {
+      "Control": "FrontTyrePressure",
+      "Availability": "Adjustable",
+      "Max": 190,
+      "Min": 80,
+      "Step": 1
+    },
+    {
+      "Control": "FrontRideHeight",
+      "Availability": "Adjustable",
+      "Max": 6,
+      "Min": 3.5,
+      "Step": 0.1
+    },
+    {
+      "Control": "FrontCamber",
+      "Availability": "Adjustable",
+      "Max": 0,
+      "Min": -1.4,
+      "Step": 0.1
+    },
+    {
+      "Control": "FrontSlowBump",
+      "Availability": "Adjustable",
+      "Max": 12,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontSlowRebound",
+      "Availability": "Adjustable",
+      "Max": 12,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontFastBump",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontFastRebound",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontThirdSpringRate",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringSlowBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringSlowRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringFastBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontThirdSpringFastRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearAntiRollBar",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearToeIn",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": -5,
+      "Step": 1
+    },
+    {
+      "Control": "RearWingAngle",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearSpringRate",
+      "Availability": "Adjustable",
+      "Max": 70.1,
+      "Min": 30.6,
+      "Step": 4.389
+    },
+    {
+      "Control": "RearTyrePressure",
+      "Availability": "Adjustable",
+      "Max": 190,
+      "Min": 80,
+      "Step": 1
+    },
+    {
+      "Control": "RearRideHeight",
+      "Availability": "Adjustable",
+      "Max": 12,
+      "Min": 8.5,
+      "Step": 0.1
+    },
+    {
+      "Control": "RearCamber",
+      "Availability": "Adjustable",
+      "Max": 0,
+      "Min": -1.4,
+      "Step": 0.1
+    },
+    {
+      "Control": "RearSlowBump",
+      "Availability": "Adjustable",
+      "Max": 12,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearSlowRebound",
+      "Availability": "Adjustable",
+      "Max": 12,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearFastBump",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearFastRebound",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearThirdSpringRate",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringSlowBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringSlowRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringFastBump",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RearThirdSpringFastRebound",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "AbsFront",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "AbsRear",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "TractionControlCut",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "TractionControlSlip",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "TractionControlLateral",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "ActiveMotorGeneratorPreset",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Regeneration1",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Regeneration2",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Regeneration3",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Discharge1",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Discharge2",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Discharge3",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RevLimit",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "EngineBrakingReduction",
+      "Availability": "Adjustable",
+      "Max": 20,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "EngineMap",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "GearRatios",
+      "Availability": "Fixed",
+      "GearCount": 5,
+      "Options": [
+        "13:35",
+        "17:33",
+        "20:30",
+        "24:29",
+        "24:24"
+      ]
+    },
+    {
+      "Control": "FinalGear",
+      "Availability": "Fixed",
+      "Options": [
+        "3.33"
+      ]
+    },
+    {
+      "Control": "DifferentialPower",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "DifferentialCoast",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "DifferentialPreload",
+      "Availability": "Adjustable",
+      "Max": 95,
+      "Min": 0,
+      "Step": 5
+    }
+  ]
+}

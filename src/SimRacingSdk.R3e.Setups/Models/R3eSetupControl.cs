@@ -63,6 +63,7 @@ public enum R3eSetupControl
     EngineMap,
     GearRatios,
     FinalGear,
+    RegenerationAmount,
     DifferentialPower,
     DifferentialCoast,
     DifferentialPreload
