@@ -256,27 +256,11 @@
       "Availability": "NotFitted"
     },
     {
-      "Control": "Regeneration1",
+      "Control": "Regeneration",
       "Availability": "NotFitted"
     },
     {
-      "Control": "Regeneration2",
-      "Availability": "NotFitted"
-    },
-    {
-      "Control": "Regeneration3",
-      "Availability": "NotFitted"
-    },
-    {
-      "Control": "Discharge1",
-      "Availability": "NotFitted"
-    },
-    {
-      "Control": "Discharge2",
-      "Availability": "NotFitted"
-    },
-    {
-      "Control": "Discharge3",
+      "Control": "Discharge",
       "Availability": "NotFitted"
     },
     {
@@ -354,7 +338,7 @@
       "Availability": "Adjustable",
       "Max": 145,
       "Min": 0,
-      "Step": 1
+      "Step": 5
     }
   ]
 }

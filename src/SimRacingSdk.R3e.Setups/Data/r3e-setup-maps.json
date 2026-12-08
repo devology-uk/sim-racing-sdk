@@ -559,27 +559,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -906,27 +890,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -1874,27 +1842,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -2241,27 +2193,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -2570,27 +2506,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -2896,27 +2816,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -3232,27 +3136,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -3584,27 +3472,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -3910,27 +3782,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -4280,27 +4136,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -4678,27 +4518,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -5029,27 +4853,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -5385,27 +5193,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -6325,27 +6117,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -6668,27 +6444,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -7026,27 +6786,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -7345,27 +7089,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -8017,27 +7745,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -8363,27 +8075,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -8747,27 +8443,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -9116,27 +8796,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -9783,27 +9447,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -10451,27 +10099,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -10845,27 +10477,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -11180,27 +10796,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -11867,27 +11467,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -12211,27 +11795,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -12898,27 +12466,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -13264,27 +12816,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -13928,27 +13464,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -14272,27 +13792,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -14616,27 +14120,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -14950,27 +14438,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -15314,27 +14786,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -15980,27 +15436,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -16318,27 +15758,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -16416,7 +15840,7 @@
           "Availability": "Adjustable",
           "Max": 145,
           "Min": 0,
-          "Step": 1
+          "Step": 5
         }
       ]
     },
@@ -16671,27 +16095,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -17040,27 +16448,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -17362,27 +16754,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -18074,27 +17450,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -19101,27 +18461,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -19776,27 +19120,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -20120,27 +19448,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -20449,27 +19761,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -20841,27 +20137,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -20914,6 +20194,364 @@
           "Control": "DifferentialPreload",
           "Availability": "Adjustable",
           "Max": 300,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
+      "CarGameId": 4598,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Fixed",
+          "Options": [
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Fixed",
+          "Options": [
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 105,
+          "Min": 51,
+          "Step": 0.6
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 15,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 410,
+          "Min": 210,
+          "Step": 2
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 6.2,
+          "Min": 3.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 678,
+          "Min": 478,
+          "Step": 20
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 86.4,
+          "Min": 32.4,
+          "Step": 0.6
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 22,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 350,
+          "Min": 150,
+          "Step": 2
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 7.9,
+          "Min": 3.9,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4.9,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 240,
+          "Min": 40,
+          "Step": 20
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Fixed",
+          "GearCount": 6,
+          "Options": [
+            "10:30",
+            "17:40",
+            "29:57",
+            "10:17",
+            "10:15",
+            "20:27"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "3.29",
+            "3.20",
+            "3.13",
+            "3.04",
+            "2.94",
+            "2.85"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
           "Min": 0,
           "Step": 5
         }
@@ -21183,6 +20821,303 @@
           "Options": [
             "4.7"
           ]
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "NotFitted"
+        }
+      ]
+    },
+    {
+      "CarGameId": 4865,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Fixed",
+          "Options": [
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Fixed",
+          "Options": [
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 23.7,
+          "Min": 11.7,
+          "Step": 2
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 65,
+          "Min": 51,
+          "Step": 2
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 250,
+          "Min": 140,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 5.5,
+          "Min": 3,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 12,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 12,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 11.4,
+          "Min": 6,
+          "Step": 0.9
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 48,
+          "Min": 34,
+          "Step": 2
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 250,
+          "Min": 140,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 7,
+          "Min": 3.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 12,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 12,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Fixed",
+          "GearCount": 4,
+          "Options": [
+            "13:37",
+            "17:30",
+            "20:27",
+            "24:27"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "3.40",
+            "3.20",
+            "3.00",
+            "2.80"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
         },
         {
           "Control": "DifferentialPower",
@@ -21823,6 +21758,731 @@
       ]
     },
     {
+      "CarGameId": 5348,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Alternate",
+            "Primary"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Alternate",
+            "Primary"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 76.5,
+          "Min": 40.5,
+          "Step": 1.5
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 11,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 270,
+          "Min": 170,
+          "Step": 2
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 5.5,
+          "Min": 3,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 920,
+          "Min": 720,
+          "Step": 20
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 56.5,
+          "Min": 30.1,
+          "Step": 2.2
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 22,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 270,
+          "Min": 170,
+          "Step": 2
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 6.7,
+          "Min": 2.2,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 700,
+          "Min": 500,
+          "Step": 20
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Adjustable",
+          "GearCount": 6,
+          "Options": [
+            "12:35",
+            "12:33",
+            "12:31",
+            "12:29",
+            "15:34",
+            "15:32",
+            "15:31",
+            "15:30",
+            "16:30",
+            "15:27",
+            "15:26",
+            "15:25",
+            "16:26",
+            "16:25",
+            "16:24",
+            "17:25",
+            "16:23",
+            "18:25",
+            "17:23",
+            "19:25",
+            "18:23",
+            "20:25",
+            "18:22",
+            "21:25",
+            "19:22",
+            "24:27",
+            "19:21",
+            "24:26",
+            "18:19"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "4.73",
+            "4.55",
+            "4.38",
+            "4.22",
+            "4.08"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
+      "CarGameId": 5396,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Fixed",
+          "Options": [
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Fixed",
+          "Options": [
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 73.2,
+          "Min": 20.4,
+          "Step": 2.2
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 10,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 193.3,
+          "Min": 78.6,
+          "Step": 8.8231
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 210,
+          "Min": 100,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": 2.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 37,
+          "Min": 17.8,
+          "Step": 1.6
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 24,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 192.9,
+          "Min": 78.2,
+          "Step": 8.8231
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 210,
+          "Min": 100,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 7.5,
+          "Min": 3,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4.9,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 8,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Adjustable",
+          "GearCount": 6,
+          "Options": [
+            "12:31",
+            "15:34",
+            "15:32",
+            "15:31",
+            "15:29",
+            "16:30",
+            "17:30",
+            "17:29",
+            "15:25",
+            "16:26",
+            "17:27",
+            "17:26",
+            "17:25",
+            "19:27",
+            "17:23",
+            "19:25",
+            "18:23",
+            "20:25",
+            "19:23",
+            "23:27",
+            "21:24",
+            "19:21",
+            "24:26"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Fixed",
+          "Options": [
+            "2.83"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 67.5,
+          "Min": 2.5,
+          "Step": 2.5
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 67.5,
+          "Min": 2.5,
+          "Step": 2.5
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 250,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
       "CarGameId": 5399,
       "Controls": [
         {
@@ -22105,27 +22765,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -23059,27 +23703,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -23132,6 +23760,431 @@
           "Control": "DifferentialPreload",
           "Availability": "Adjustable",
           "Max": 300,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
+      "CarGameId": 5821,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 103.7,
+          "Min": 50.3,
+          "Step": 0.6
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 11,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 420,
+          "Min": 220,
+          "Step": 2
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 6.5,
+          "Min": 4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 834,
+          "Min": 634,
+          "Step": 20
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 71.5,
+          "Min": 26.5,
+          "Step": 0.5
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 34,
+          "Min": 10,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 290,
+          "Min": 90,
+          "Step": 2
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 10,
+          "Min": 5.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4.9,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 326,
+          "Min": 126,
+          "Step": 20
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Adjustable",
+          "Max": 19300,
+          "Min": 18800,
+          "Step": 50
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Adjustable",
+          "GearCount": 7,
+          "Options": [
+            "14:47",
+            "12:36",
+            "13:37",
+            "13:35",
+            "13:34",
+            "14:36",
+            "14:35",
+            "18:44",
+            "14:34",
+            "19:45",
+            "14:33",
+            "14:33",
+            "15:35",
+            "15:34",
+            "19:43",
+            "15:33",
+            "15:32",
+            "16:34",
+            "20:42",
+            "15:31",
+            "16:33",
+            "21:43",
+            "16:32",
+            "21:41",
+            "17:33",
+            "16:30",
+            "17:31",
+            "18:32",
+            "18:31",
+            "16:27",
+            "19:31",
+            "17:27",
+            "17:26",
+            "20:30",
+            "26:38",
+            "25:35",
+            "26:36",
+            "26:35",
+            "26:34",
+            "21:27",
+            "22:28",
+            "22:27",
+            "27:33",
+            "23:27",
+            "30:34",
+            "23:26",
+            "23:25",
+            "24:26",
+            "29:31",
+            "24:25",
+            "25:25",
+            "25:24",
+            "26:24",
+            "26:24",
+            "26:23",
+            "26:22"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "4.81",
+            "4.53",
+            "4.22",
+            "3.89",
+            "3.70",
+            "3.48",
+            "3.32",
+            "3.27",
+            "3.17",
+            "3.13",
+            "3.09",
+            "3.04",
+            "3.00"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
           "Min": 0,
           "Step": 5
         }
@@ -23388,27 +24441,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -24092,27 +25129,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -24400,27 +25421,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -24724,27 +25729,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -25101,27 +26090,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -26715,6 +27688,1044 @@
       ]
     },
     {
+      "CarGameId": 7215,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 103.9,
+          "Min": 24.7,
+          "Step": 3.3
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 11,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 340,
+          "Min": 280,
+          "Step": 20
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 5.5,
+          "Min": 4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 36.6,
+          "Min": 17.4,
+          "Step": 1.6
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 22,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 240,
+          "Min": 180,
+          "Step": 20
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 7.9,
+          "Min": 4.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -3.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Adjustable",
+          "Max": 13750,
+          "Min": 13250,
+          "Step": 50
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Adjustable",
+          "GearCount": 6,
+          "Options": [
+            "12:31",
+            "12:29",
+            "12:27",
+            "15:32",
+            "15:27",
+            "18:32",
+            "17:28",
+            "18:27",
+            "16:24",
+            "16:23",
+            "16:22",
+            "19:25",
+            "18:23",
+            "16:20",
+            "16:19",
+            "19:22",
+            "22:25"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "4.64",
+            "4.46",
+            "4.30",
+            "4.14",
+            "4.00",
+            "3.90"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 100.8,
+          "Min": 0,
+          "Step": 5.6
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 100.8,
+          "Min": 0,
+          "Step": 5.6
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
+      "CarGameId": 7218,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 103.9,
+          "Min": 24.7,
+          "Step": 3.3
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 11,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 340,
+          "Min": 280,
+          "Step": 20
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 5.5,
+          "Min": 4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 36.6,
+          "Min": 17.4,
+          "Step": 1.6
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 22,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 240,
+          "Min": 180,
+          "Step": 20
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 7.9,
+          "Min": 4.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -3.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Adjustable",
+          "Max": 13750,
+          "Min": 13250,
+          "Step": 50
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Adjustable",
+          "GearCount": 6,
+          "Options": [
+            "12:31",
+            "12:29",
+            "12:27",
+            "15:32",
+            "15:27",
+            "18:32",
+            "17:28",
+            "18:27",
+            "16:24",
+            "16:23",
+            "16:22",
+            "19:25",
+            "18:23",
+            "16:20",
+            "16:19",
+            "19:22",
+            "22:25"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "4.64",
+            "4.46",
+            "4.30",
+            "4.14",
+            "4.00",
+            "3.90"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 100.8,
+          "Min": 0,
+          "Step": 5.6
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 100.8,
+          "Min": 0,
+          "Step": 5.6
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
+      "CarGameId": 7220,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 103.9,
+          "Min": 24.7,
+          "Step": 3.3
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 11,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 340,
+          "Min": 280,
+          "Step": 20
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 5.5,
+          "Min": 4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 36.6,
+          "Min": 17.4,
+          "Step": 1.6
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 22,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 240,
+          "Min": 180,
+          "Step": 20
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 7.9,
+          "Min": 4.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -3.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Adjustable",
+          "Max": 13500,
+          "Min": 13000,
+          "Step": 50
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Adjustable",
+          "GearCount": 6,
+          "Options": [
+            "12:31",
+            "12:29",
+            "12:27",
+            "15:32",
+            "15:27",
+            "18:32",
+            "17:28",
+            "18:27",
+            "16:24",
+            "16:23",
+            "16:22",
+            "19:25",
+            "18:23",
+            "16:20",
+            "16:19",
+            "19:22",
+            "22:25"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Adjustable",
+          "Options": [
+            "4.64",
+            "4.46",
+            "4.30",
+            "4.14",
+            "4.00",
+            "3.90"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 100.8,
+          "Min": 0,
+          "Step": 5.6
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 100.8,
+          "Min": 0,
+          "Step": 5.6
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
       "CarGameId": 7629,
       "Controls": [
         {
@@ -26980,27 +28991,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -27636,27 +29631,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -27955,27 +29934,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -28894,27 +30857,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -29212,27 +31159,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -30458,27 +32389,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -30793,27 +32708,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -31413,27 +33312,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -31757,27 +33640,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -32380,27 +34247,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -33310,27 +35161,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -34300,6 +36135,384 @@
       ]
     },
     {
+      "CarGameId": 10018,
+      "Controls": [
+        {
+          "Control": "BrakeBias",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 0.5
+        },
+        {
+          "Control": "BrakeMigration",
+          "Availability": "Adjustable",
+          "Max": 10,
+          "Min": 0,
+          "Step": 1
+        },
+        {
+          "Control": "BrakePressure",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 80,
+          "Step": 1
+        },
+        {
+          "Control": "FrontTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "RearTyreCompound",
+          "Availability": "Adjustable",
+          "Options": [
+            "Soft",
+            "Medium",
+            "Hard"
+          ]
+        },
+        {
+          "Control": "FrontAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 84.4,
+          "Min": 12.4,
+          "Step": 0.8
+        },
+        {
+          "Control": "FrontToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "FrontDownforce",
+          "Availability": "Adjustable",
+          "Max": 11,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSpringRate",
+          "Availability": "Adjustable",
+          "Max": 480,
+          "Min": 280,
+          "Step": 2
+        },
+        {
+          "Control": "FrontTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "FrontRideHeight",
+          "Availability": "Adjustable",
+          "Max": 8.5,
+          "Min": 7,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -5,
+          "Step": 0.1
+        },
+        {
+          "Control": "FrontSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 640,
+          "Min": 440,
+          "Step": 20
+        },
+        {
+          "Control": "FrontThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "FrontThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearAntiRollBar",
+          "Availability": "Adjustable",
+          "Max": 82.4,
+          "Min": 19.4,
+          "Step": 0.7
+        },
+        {
+          "Control": "RearToeIn",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": -5,
+          "Step": 1
+        },
+        {
+          "Control": "RearWingAngle",
+          "Availability": "Adjustable",
+          "Max": 22,
+          "Min": 5,
+          "Step": 1
+        },
+        {
+          "Control": "RearSpringRate",
+          "Availability": "Adjustable",
+          "Max": 360,
+          "Min": 160,
+          "Step": 2
+        },
+        {
+          "Control": "RearTyrePressure",
+          "Availability": "Adjustable",
+          "Max": 199,
+          "Min": 120,
+          "Step": 1
+        },
+        {
+          "Control": "RearRideHeight",
+          "Availability": "Adjustable",
+          "Max": 9.9,
+          "Min": 7.5,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearCamber",
+          "Availability": "Adjustable",
+          "Max": 0,
+          "Min": -4.9,
+          "Step": 0.1
+        },
+        {
+          "Control": "RearSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringRate",
+          "Availability": "Adjustable",
+          "Max": 1032,
+          "Min": 832,
+          "Step": 20
+        },
+        {
+          "Control": "RearThirdSpringSlowBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringSlowRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastBump",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "RearThirdSpringFastRebound",
+          "Availability": "Adjustable",
+          "Max": 40,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "AbsFront",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "AbsRear",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlCut",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlSlip",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "TractionControlLateral",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "ActiveMotorGeneratorPreset",
+          "Availability": "Adjustable",
+          "Options": [
+            "Auto",
+            "#1",
+            "#2",
+            "#3",
+            "#4",
+            "#5"
+          ]
+        },
+        {
+          "Control": "Regeneration",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 10
+        },
+        {
+          "Control": "Discharge",
+          "Availability": "Adjustable",
+          "Max": 100,
+          "Min": 0,
+          "Step": 10
+        },
+        {
+          "Control": "RevLimit",
+          "Availability": "Fixed"
+        },
+        {
+          "Control": "EngineBrakingReduction",
+          "Availability": "Adjustable",
+          "Max": 20,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "EngineMap",
+          "Availability": "Adjustable",
+          "Max": 5,
+          "Min": 1,
+          "Step": 1
+        },
+        {
+          "Control": "GearRatios",
+          "Availability": "Fixed",
+          "GearCount": 7,
+          "Options": [
+            "10:32",
+            "13:33",
+            "16:34",
+            "16:29",
+            "19:30",
+            "18:25",
+            "20:23"
+          ]
+        },
+        {
+          "Control": "FinalGear",
+          "Availability": "Fixed",
+          "Options": [
+            "3.86"
+          ]
+        },
+        {
+          "Control": "RegenerationAmount",
+          "Availability": "NotFitted"
+        },
+        {
+          "Control": "DifferentialPower",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialCoast",
+          "Availability": "Adjustable",
+          "Max": 94.5,
+          "Min": 0,
+          "Step": 5.5588
+        },
+        {
+          "Control": "DifferentialPreload",
+          "Availability": "Adjustable",
+          "Max": 500,
+          "Min": 0,
+          "Step": 5
+        }
+      ]
+    },
+    {
       "CarGameId": 10263,
       "Controls": [
         {
@@ -34553,27 +36766,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -35193,27 +37390,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -35846,27 +38027,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -36154,27 +38319,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -36739,27 +38888,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -37075,27 +39208,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -37386,27 +39503,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -37711,27 +39812,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -38349,27 +40434,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -39005,27 +41074,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -39349,27 +41402,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -40315,27 +42352,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -40658,27 +42679,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -41945,27 +43950,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -42617,27 +44606,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -43022,33 +44995,11 @@
           ]
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "Fixed"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "Fixed"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "Fixed"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "Adjustable",
-          "Max": 100,
-          "Min": 0,
-          "Step": 1
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "Adjustable",
-          "Max": 100,
-          "Min": 0,
-          "Step": 1
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "Adjustable",
           "Max": 100,
           "Min": 0,
@@ -43389,27 +45340,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {
@@ -45146,27 +47081,11 @@
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration1",
+          "Control": "Regeneration",
           "Availability": "NotFitted"
         },
         {
-          "Control": "Regeneration2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Regeneration3",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge1",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge2",
-          "Availability": "NotFitted"
-        },
-        {
-          "Control": "Discharge3",
+          "Control": "Discharge",
           "Availability": "NotFitted"
         },
         {

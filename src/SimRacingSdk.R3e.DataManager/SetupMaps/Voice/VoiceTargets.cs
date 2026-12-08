@@ -102,23 +102,13 @@ public static class VoiceTargets
             "electronics");
     }
 
-    // The groups say "levels" because "regeneration one to fifty" would otherwise read as the group with a min of 1.
     private static IEnumerable<VoiceTarget> MotorGeneratorUnit()
     {
         yield return Target("Active preset", R3eSetupControl.ActiveMotorGeneratorPreset, "active preset");
-        R3eSetupControl[] regeneration = [R3eSetupControl.Regeneration1, R3eSetupControl.Regeneration2, R3eSetupControl.Regeneration3];
-        R3eSetupControl[] discharge = [R3eSetupControl.Discharge1, R3eSetupControl.Discharge2, R3eSetupControl.Discharge3];
-
-        yield return Target("Regeneration 1", R3eSetupControl.Regeneration1, "regeneration one");
-        yield return Target("Regeneration 2", R3eSetupControl.Regeneration2, "regeneration two");
-        yield return Target("Regeneration 3", R3eSetupControl.Regeneration3, "regeneration three");
-        yield return Target("Discharge 1", R3eSetupControl.Discharge1, "discharge one");
-        yield return Target("Discharge 2", R3eSetupControl.Discharge2, "discharge two");
-        yield return Target("Discharge 3", R3eSetupControl.Discharge3, "discharge three");
-        yield return Group("Regeneration levels", regeneration, "regeneration levels");
-        yield return Group("Discharge levels", discharge, "discharge levels");
+        yield return Target("Regeneration", R3eSetupControl.Regeneration, "regeneration");
+        yield return Target("Discharge", R3eSetupControl.Discharge, "discharge");
         yield return Group("Motor generator unit",
-            [R3eSetupControl.ActiveMotorGeneratorPreset, ..regeneration, ..discharge],
+            [R3eSetupControl.ActiveMotorGeneratorPreset, R3eSetupControl.Regeneration, R3eSetupControl.Discharge],
             "motor generator unit", "M G U");
     }
 

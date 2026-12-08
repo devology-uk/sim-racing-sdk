@@ -51,7 +51,7 @@ public partial class SetupMapEditorViewModel : ObservableObject
         this.damperMaxFollower.WhilePaused(() =>
         {
             this.Load(car, sourceMap, false);
-            this.FillCommonRanges();
+            this.FillCommonValues();
         });
     }
 
@@ -92,14 +92,14 @@ public partial class SetupMapEditorViewModel : ObservableObject
         if(savedMap is null)
         {
             this.Load(car, NewCarDefaults.For(car), false);
-            this.FillCommonRanges();
+            this.FillCommonValues();
             this.MarkSaved();
             return;
         }
 
         this.Load(car, savedMap, savedMap.Validated);
         this.MarkSaved();
-        this.FillCommonRanges();
+        this.FillCommonValues();
     }
 
     private void RestoreRows(CapturedSetupMap snapshot)
@@ -111,11 +111,11 @@ public partial class SetupMapEditorViewModel : ObservableObject
         }
     }
 
-    private void FillCommonRanges()
+    private void FillCommonValues()
     {
         foreach(var row in this.rows)
         {
-            row.FillCommonRangeIfBlank();
+            row.FillCommonValuesIfBlank();
         }
     }
 

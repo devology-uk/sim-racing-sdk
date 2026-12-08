@@ -82,7 +82,13 @@ public partial class SetupControlRowViewModel : ObservableObject
         this.OptionsText = string.Join(", ", setting.Options ?? []);
     }
 
-    public void FillCommonRangeIfBlank()
+    public void FillCommonValuesIfBlank()
+    {
+        this.FillCommonRangeIfBlank();
+        this.FillCommonOptionsIfBlank();
+    }
+
+    private void FillCommonRangeIfBlank()
     {
         var commonRange = CommonRanges.For(this.Definition.Control);
         if(commonRange is null || !this.CanHaveRange || !this.IsRangeBlank())
@@ -113,6 +119,12 @@ public partial class SetupControlRowViewModel : ObservableObject
         if(this.Definition.Kind == R3eSetupValueKind.GearSet)
         {
             return this.GearSetProblem();
+        }
+
+        if(this.Definition.Control == R3eSetupControl.ActiveMotorGeneratorPreset
+           && this.Availability == R3eSetupControlAvailability.Adjustable)
+        {
+            return MotorGeneratorPresetOptions.Problem(this.Options);
         }
 
         if(!this.CanHaveRange)
@@ -231,6 +243,20 @@ public partial class SetupControlRowViewModel : ObservableObject
         return ratio.ToString("0.000", CultureInfo.InvariantCulture);
     }
 
+    // Options still holding another availability's defaults count as blank, so switching Adjustable to Fixed
+    // swaps "Auto, #1, #2, #3" for "None" rather than keeping them.
+    private void FillCommonOptionsIfBlank()
+    {
+        var commonOptions = CommonOptions.For(this.Definition.Control, this.Availability);
+        var isBlank = string.IsNullOrWhiteSpace(this.OptionsText) || CommonOptions.IsDefault(this.Definition.Control, this.Options);
+        if(commonOptions is null || !isBlank)
+        {
+            return;
+        }
+
+        this.SetOptions(commonOptions);
+    }
+
     private bool IsRangeBlank()
     {
         return string.IsNullOrWhiteSpace(this.MinText)
@@ -247,7 +273,7 @@ public partial class SetupControlRowViewModel : ObservableObject
     partial void OnAvailabilityChanged(R3eSetupControlAvailability value)
     {
         this.ClearValuesItCanNoLongerHave();
-        this.FillCommonRangeIfBlank();
+        this.FillCommonValuesIfBlank();
         this.RefreshSuggestions();
     }
 

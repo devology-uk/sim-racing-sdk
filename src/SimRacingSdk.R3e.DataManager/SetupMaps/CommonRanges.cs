@@ -5,6 +5,7 @@ namespace SimRacingSdk.R3e.DataManager.SetupMaps;
 // Ranges that every car mapped so far shares, filled into an adjustable row whose range is still blank so that
 // mapping a car only means checking them. Metric display values, brake bias as the front share.
 // Third spring rates are the BMW M4 DTM's: they vary by car, but a starting point beats blank cells.
+// Regeneration and Discharge are the Formula RaceRoom X-22's.
 public static class CommonRanges
 {
     private static readonly SetupRange AbsLevel = new(0.1, 0.01, 0.9);
@@ -35,6 +36,7 @@ public static class CommonRanges
         [R3eSetupControl.RearThirdSpringFastBump] = DamperClicks,
         [R3eSetupControl.RearThirdSpringFastRebound] = DamperClicks,
         [R3eSetupControl.EngineBrakingReduction] = new SetupRange(1, 1, 20),
+        [R3eSetupControl.EngineMap] = new SetupRange(1, 1, 5),
         [R3eSetupControl.FrontTyrePressure] = new SetupRange(140, 1, 250),
         [R3eSetupControl.RearTyrePressure] = new SetupRange(140, 1, 250),
         [R3eSetupControl.FrontCamber] = new SetupRange(-5, 0.1, 5),
@@ -43,7 +45,9 @@ public static class CommonRanges
         [R3eSetupControl.AbsRear] = AbsLevel,
         [R3eSetupControl.TractionControlCut] = new SetupRange(0, 1, 100),
         [R3eSetupControl.TractionControlSlip] = new SetupRange(0.2, 0.01, 0.5),
-        [R3eSetupControl.TractionControlLateral] = new SetupRange(0.15, 0.01, 0.55)
+        [R3eSetupControl.TractionControlLateral] = new SetupRange(0.15, 0.01, 0.55),
+        [R3eSetupControl.Regeneration] = new SetupRange(0, 10, 100),
+        [R3eSetupControl.Discharge] = new SetupRange(0, 10, 100)
     };
 
     public static SetupRange? For(R3eSetupControl control)

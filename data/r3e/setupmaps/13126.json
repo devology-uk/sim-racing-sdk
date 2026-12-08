@@ -303,33 +303,11 @@
       ]
     },
     {
-      "Control": "Regeneration1",
+      "Control": "Regeneration",
       "Availability": "Fixed"
     },
     {
-      "Control": "Regeneration2",
-      "Availability": "Fixed"
-    },
-    {
-      "Control": "Regeneration3",
-      "Availability": "Fixed"
-    },
-    {
-      "Control": "Discharge1",
-      "Availability": "Adjustable",
-      "Max": 100,
-      "Min": 0,
-      "Step": 1
-    },
-    {
-      "Control": "Discharge2",
-      "Availability": "Adjustable",
-      "Max": 100,
-      "Min": 0,
-      "Step": 1
-    },
-    {
-      "Control": "Discharge3",
+      "Control": "Discharge",
       "Availability": "Adjustable",
       "Max": 100,
       "Min": 0,
