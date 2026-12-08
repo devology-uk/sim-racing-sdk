@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
 using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.R3e.Setups.Models;
 
 namespace SimRacingSdk.R3e.DataManager.SetupMaps;
@@ -29,7 +30,15 @@ public partial class SetupControlRowViewModel : ObservableObject
     private string optionsText = string.Empty;
 
     [ObservableProperty]
+    [NotifyCanExecuteChangedFor(nameof(AcceptSuggestionCommand))]
+    private RangeSuggestion? selectedSuggestion;
+
+    [ObservableProperty]
     private string stepText = string.Empty;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(HasSuggestions))]
+    private IReadOnlyList<RangeSuggestion> suggestions = [];
 
     public SetupControlRowViewModel(R3eSetupControlDefinition definition)
     {
@@ -47,6 +56,7 @@ public partial class SetupControlRowViewModel : ObservableObject
 
     public R3eSetupControlDefinition Definition { get; }
     public int? GearCount => ParseWholeNumber(this.GearCountText);
+    public bool HasSuggestions => this.Suggestions.Count > 0;
     public string Name => this.Definition.Name;
     public IReadOnlyList<string> Options => this.ParseOptions() ?? [];
     public SetupRange? Range => ParseNumber(this.MinText) is { } min
@@ -238,6 +248,39 @@ public partial class SetupControlRowViewModel : ObservableObject
     {
         this.ClearValuesItCanNoLongerHave();
         this.FillCommonRangeIfBlank();
+        this.RefreshSuggestions();
+    }
+
+    partial void OnMinTextChanged(string value)
+    {
+        this.RefreshSuggestions();
+    }
+
+    partial void OnStepTextChanged(string value)
+    {
+        this.RefreshSuggestions();
+    }
+
+    partial void OnMaxTextChanged(string value)
+    {
+        this.RefreshSuggestions();
+    }
+
+    private void RefreshSuggestions()
+    {
+        this.Suggestions = this.CanHaveRange && this.Range is { } range ? RangeSuggestions.For(range) : [];
+        this.SelectedSuggestion = this.Suggestions.FirstOrDefault();
+    }
+
+    [RelayCommand(CanExecute = nameof(CanAcceptSuggestion))]
+    private void AcceptSuggestion()
+    {
+        this.SetRange(this.SelectedSuggestion!.Range);
+    }
+
+    private bool CanAcceptSuggestion()
+    {
+        return this.SelectedSuggestion is not null;
     }
 
     private void ClearValuesItCanNoLongerHave()

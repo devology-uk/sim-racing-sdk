@@ -205,6 +205,26 @@
                         </DataTemplate>
                     </DataGridTemplateColumn.CellTemplate>
                 </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Step Check">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal"
+                                        Margin="2,1"
+                                        Visibility="{Binding HasSuggestions, Converter={StaticResource BooleanToVisibilityConverter}}"
+                                        ToolTip="Min to Max doesn't divide into a whole number of steps: the screen may round the step, or a value may be mistyped. Pick the fix that matches the screen and accept it">
+                                <ComboBox ItemsSource="{Binding Suggestions}"
+                                          SelectedItem="{Binding SelectedSuggestion, UpdateSourceTrigger=PropertyChanged}"
+                                          DisplayMemberPath="Description"
+                                          MinWidth="200"
+                                          Foreground="Firebrick" />
+                                <Button Content="Accept"
+                                        Command="{Binding AcceptSuggestionCommand}"
+                                        Margin="4,0,0,0"
+                                        Padding="8,0" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
                 <DataGridTemplateColumn Header="Options"
                                         Width="*"
                                         MinWidth="250">
