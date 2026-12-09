@@ -60,7 +60,7 @@ public partial class SetupControlRowViewModel : ObservableObject
     public string Name => this.Definition.Name;
     public IReadOnlyList<string> Options => this.ParseOptions() ?? [];
     public SetupRange? Range => ParseNumber(this.MinText) is { } min
-                                && ParseNumber(this.StepText) is { } step
+                                && StepExpression.Evaluate(this.StepText) is { } step
                                 && ParseNumber(this.MaxText) is { } max
         ? new SetupRange(min, step, max)
         : null;
@@ -101,6 +101,15 @@ public partial class SetupControlRowViewModel : ObservableObject
         this.MaxText = FormatNumber(commonRange.Max);
     }
 
+    // Called when the Step cell loses focus, so "32.4-28.7" is shown as the 3.7 that gets saved.
+    public void ResolveStepExpression()
+    {
+        if(StepExpression.IsDifference(this.StepText))
+        {
+            this.StepText = FormatNumber(StepExpression.Evaluate(this.StepText));
+        }
+    }
+
     public void SetOptions(IEnumerable<string> options)
     {
         this.OptionsText = string.Join(", ", options);
@@ -133,14 +142,19 @@ public partial class SetupControlRowViewModel : ObservableObject
         }
 
         var notANumber = this.NotANumberProblem("min", this.MinText)
-                         ?? this.NotANumberProblem("step", this.StepText)
+                         ?? this.NotAStepProblem()
                          ?? this.NotANumberProblem("max", this.MaxText);
         if(notANumber is not null)
         {
             return notANumber;
         }
 
-        if(ParseNumber(this.StepText) is <= 0)
+        if(this.HasBlankRangeField())
+        {
+            return $"{this.Tab} {this.Name} is Adjustable but its min, step or max is blank";
+        }
+
+        if(StepExpression.Evaluate(this.StepText) is <= 0)
         {
             return $"{this.Tab} {this.Name}'s step must be more than 0";
         }
@@ -156,7 +170,7 @@ public partial class SetupControlRowViewModel : ObservableObject
             Availability = this.Availability,
             GearCount = this.CanHaveGearCount ? ParseWholeNumber(this.GearCountText) : null,
             Min = this.CanHaveRange ? ParseNumber(this.MinText) : null,
-            Step = this.CanHaveRange ? ParseNumber(this.StepText) : null,
+            Step = this.CanHaveRange ? StepExpression.Evaluate(this.StepText) : null,
             Max = this.CanHaveRange ? ParseNumber(this.MaxText) : null,
             Options = this.CanHaveOptions ? this.ParseOptions() : null
         };
@@ -264,9 +278,23 @@ public partial class SetupControlRowViewModel : ObservableObject
                && string.IsNullOrWhiteSpace(this.MaxText);
     }
 
+    private bool HasBlankRangeField()
+    {
+        return string.IsNullOrWhiteSpace(this.MinText)
+               || string.IsNullOrWhiteSpace(this.StepText)
+               || string.IsNullOrWhiteSpace(this.MaxText);
+    }
+
     private string? NotANumberProblem(string fieldName, string text)
     {
         return IsBlankOrNumber(text) ? null : $"{this.Tab} {this.Name}'s {fieldName} '{text}' isn't a number";
+    }
+
+    private string? NotAStepProblem()
+    {
+        return string.IsNullOrWhiteSpace(this.StepText) || StepExpression.Evaluate(this.StepText) is not null
+            ? null
+            : $"{this.Tab} {this.Name}'s step '{this.StepText}' isn't a number or a difference like 32.4-28.7";
     }
 
     // Values a row can no longer hold are cleared rather than left greyed out; saving drops them anyway.

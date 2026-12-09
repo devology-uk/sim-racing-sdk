@@ -192,7 +192,9 @@
                         <DataTemplate>
                             <TextBox Style="{StaticResource CellTextBox}"
                                      IsEnabled="{Binding CanHaveRange}"
-                                     Text="{Binding StepText, UpdateSourceTrigger=PropertyChanged}" />
+                                     Text="{Binding StepText, UpdateSourceTrigger=PropertyChanged}"
+                                     LostFocus="OnStepCellLostFocus"
+                                     ToolTip="A step, or two neighbouring values such as 32.4-28.7" />
                         </DataTemplate>
                     </DataGridTemplateColumn.CellTemplate>
                 </DataGridTemplateColumn>
