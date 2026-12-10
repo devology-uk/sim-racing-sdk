@@ -13,20 +13,28 @@ public partial class SetupControlRowViewModel : ObservableObject
     private static readonly Regex GearPairPattern = new(@"^\d+:\d+$");
     private static readonly char[] OptionSeparators = [','];
 
+    // The row as it was when the car was loaded or copied, so rows changed since then can be highlighted: an
+    // untouched row beside an edited one shows where a value went into the wrong row.
+    private R3eSetupControlSetting? uneditedSetting;
+
     [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(CanHaveRange), nameof(CanHaveOptions), nameof(CanHaveGearCount))]
+    [NotifyPropertyChangedFor(nameof(CanHaveRange), nameof(CanHaveOptions), nameof(CanHaveGearCount), nameof(IsEdited))]
     private R3eSetupControlAvailability availability;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsEdited))]
     private string gearCountText = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsEdited))]
     private string maxText = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsEdited))]
     private string minText = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsEdited))]
     private string optionsText = string.Empty;
 
     [ObservableProperty]
@@ -34,6 +42,7 @@ public partial class SetupControlRowViewModel : ObservableObject
     private RangeSuggestion? selectedSuggestion;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsEdited))]
     private string stepText = string.Empty;
 
     [ObservableProperty]
@@ -57,6 +66,7 @@ public partial class SetupControlRowViewModel : ObservableObject
     public R3eSetupControlDefinition Definition { get; }
     public int? GearCount => ParseWholeNumber(this.GearCountText);
     public bool HasSuggestions => this.Suggestions.Count > 0;
+    public bool IsEdited => this.uneditedSetting is not null && !IsSameSetting(this.ToSetting(), this.uneditedSetting);
     public string Name => this.Definition.Name;
     public IReadOnlyList<string> Options => this.ParseOptions() ?? [];
     public SetupRange? Range => ParseNumber(this.MinText) is { } min
@@ -80,6 +90,12 @@ public partial class SetupControlRowViewModel : ObservableObject
         this.StepText = FormatNumber(setting.Step);
         this.MaxText = FormatNumber(setting.Max);
         this.OptionsText = string.Join(", ", setting.Options ?? []);
+    }
+
+    public void MarkUnedited()
+    {
+        this.uneditedSetting = this.ToSetting();
+        this.OnPropertyChanged(nameof(this.IsEdited));
     }
 
     public void FillCommonValuesIfBlank()
@@ -179,6 +195,12 @@ public partial class SetupControlRowViewModel : ObservableObject
     private static string FormatNumber(double? value)
     {
         return value?.ToString(CultureInfo.InvariantCulture) ?? string.Empty;
+    }
+
+    private static bool IsSameSetting(R3eSetupControlSetting setting, R3eSetupControlSetting other)
+    {
+        return setting with { Options = null } == other with { Options = null }
+               && (setting.Options ?? []).SequenceEqual(other.Options ?? []);
     }
 
     private static bool IsBlankOrNumber(string text)

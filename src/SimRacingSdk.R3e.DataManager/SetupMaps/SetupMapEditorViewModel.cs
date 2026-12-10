@@ -42,7 +42,11 @@ public partial class SetupMapEditorViewModel : ObservableObject
     // no map gets them as part of its defaults, so only looking at it still writes no file.
     public void LoadSaved(CarInfo car, CapturedSetupMap? savedMap)
     {
-        this.damperMaxFollower.WhilePaused(() => this.LoadSavedRows(car, savedMap));
+        this.damperMaxFollower.WhilePaused(() =>
+        {
+            this.LoadSavedRows(car, savedMap);
+            this.MarkRowsUnedited();
+        });
     }
 
     // Left unsaved and unvalidated: the source car's rows are a starting point to check against the game.
@@ -52,6 +56,7 @@ public partial class SetupMapEditorViewModel : ObservableObject
         {
             this.Load(car, sourceMap, false);
             this.FillCommonValues();
+            this.MarkRowsUnedited();
         });
     }
 
@@ -108,6 +113,14 @@ public partial class SetupMapEditorViewModel : ObservableObject
         foreach(var row in this.rows)
         {
             row.LoadFrom(snapshot.SettingFor(row.Definition.Control));
+        }
+    }
+
+    private void MarkRowsUnedited()
+    {
+        foreach(var row in this.rows)
+        {
+            row.MarkUnedited();
         }
     }
 

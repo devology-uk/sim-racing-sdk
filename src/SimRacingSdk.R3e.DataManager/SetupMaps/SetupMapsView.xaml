@@ -8,6 +8,12 @@
              mc:Ignorable="d"
              d:DataContext="{d:DesignInstance local:SetupMapsViewModel}">
     <UserControl.Resources>
+        <SolidColorBrush x:Key="EditedRowBrush"
+                         Color="#FFCF70" />
+        <SolidColorBrush x:Key="AlternateRowBrush"
+                         Color="#B4C3D6" />
+
+        <!-- Transparent so the row's stripe or edited tint runs through the value cells too. -->
         <Style x:Key="CellTextBox"
                TargetType="TextBox">
             <Setter Property="MinWidth"
@@ -16,8 +22,29 @@
                     Value="2,1" />
             <Setter Property="VerticalAlignment"
                     Value="Center" />
+            <Setter Property="Background"
+                    Value="Transparent" />
             <Setter Property="controls:SelectAllOnFocus.IsEnabled"
                     Value="True" />
+        </Style>
+
+        <!-- Alternate rows are striped so identical cars can be compared row by row. Rows changed since the car
+             was loaded or copied are tinted, so an untouched row beside an edited one stands out; the edited
+             trigger comes last so it wins over the stripe. -->
+        <Style x:Key="EditorRow"
+               TargetType="DataGridRow">
+            <Style.Triggers>
+                <Trigger Property="ItemsControl.AlternationIndex"
+                         Value="1">
+                    <Setter Property="Background"
+                            Value="{StaticResource AlternateRowBrush}" />
+                </Trigger>
+                <DataTrigger Binding="{Binding IsEdited}"
+                             Value="True">
+                    <Setter Property="Background"
+                            Value="{StaticResource EditedRowBrush}" />
+                </DataTrigger>
+            </Style.Triggers>
         </Style>
 
         <!-- Tab goes straight from one editor to the next; the cell around each one isn't a stop of its own. -->
@@ -85,7 +112,9 @@
                   AutoGenerateColumns="False"
                   IsReadOnly="True"
                   SelectionMode="Single"
-                  HeadersVisibility="Column">
+                  HeadersVisibility="Column"
+                  AlternationCount="2"
+                  AlternatingRowBackground="{StaticResource AlternateRowBrush}">
             <DataGrid.Columns>
                 <DataGridTemplateColumn Header="Owned">
                     <DataGridTemplateColumn.CellTemplate>
@@ -136,7 +165,9 @@
                   CanUserSortColumns="False"
                   FrozenColumnCount="2"
                   HorizontalScrollBarVisibility="Auto"
-                  CellStyle="{StaticResource EditorCell}">
+                  CellStyle="{StaticResource EditorCell}"
+                  RowStyle="{StaticResource EditorRow}"
+                  AlternationCount="2">
             <DataGrid.GroupStyle>
                 <GroupStyle>
                     <GroupStyle.HeaderTemplate>
