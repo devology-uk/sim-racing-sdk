@@ -11,6 +11,10 @@
       "Step": 0.5
     },
     {
+      "Control": "BrakeMigration",
+      "Availability": "NotFitted"
+    },
+    {
       "Control": "BrakePressure",
       "Availability": "Adjustable",
       "Max": 100,
@@ -262,6 +266,18 @@
       "Step": 0.01
     },
     {
+      "Control": "ActiveMotorGeneratorPreset",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Regeneration",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Discharge",
+      "Availability": "NotFitted"
+    },
+    {
       "Control": "RevLimit",
       "Availability": "Fixed"
     },
@@ -314,6 +330,10 @@
       ]
     },
     {
+      "Control": "RegenerationAmount",
+      "Availability": "NotFitted"
+    },
+    {
       "Control": "DifferentialPower",
       "Availability": "Adjustable",
       "Max": 100.08,
@@ -332,7 +352,7 @@
       "Availability": "Adjustable",
       "Max": 200,
       "Min": 0,
-      "Step": 1
+      "Step": 5
     }
   ]
 }
