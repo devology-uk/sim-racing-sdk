@@ -8,6 +8,7 @@ public enum R3eSetupControl
     BrakeBias,
     BrakeMigration,
     BrakePressure,
+    BrakeWaterQuantity,
     FrontTyreCompound,
     RearTyreCompound,
 

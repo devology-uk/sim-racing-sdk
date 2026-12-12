@@ -3,12 +3,13 @@ using System.Globalization;
 namespace SimRacingSdk.R3e.DataManager.SetupMaps;
 
 // The setup screen rounds what it shows, so a step read off it can be slightly out, or a Min or Max
-// mistyped. A range that doesn't divide into a whole number of steps is the tell, and these are the fixes
-// that would make it whole.
+// mistyped. A range whose last click wouldn't show as Max on screen is the tell, and these are the fixes
+// that would make it land there.
 public static class RangeSuggestions
 {
     private const int Decimals = 4;
-    private const double WholeTolerance = 0.01;
+    private const int MinimumScreenDecimals = 1;
+    private const double SameValueTolerance = 1e-9;
 
     public static IReadOnlyList<RangeSuggestion> For(SetupRange range)
     {
@@ -19,7 +20,7 @@ public static class RangeSuggestions
         }
 
         var clicks = span / range.Step;
-        if(IsWhole(clicks))
+        if(LastClickShowsAsMax(range, NearestClicks(clicks)))
         {
             return [];
         }
@@ -33,9 +34,24 @@ public static class RangeSuggestions
                .ToList();
     }
 
-    private static bool IsWhole(double clicks)
+    // A step worked out from two rounded screen values (53 - 35.5 = 17.5 for a true 17.5125) passes a
+    // loose click-count tolerance but drifts off Max by the last click, so compare at the screen's precision.
+    private static bool LastClickShowsAsMax(SetupRange range, int clicks)
     {
-        return Math.Abs(clicks - Math.Round(clicks)) <= WholeTolerance;
+        var lastClick = Math.Round(range.Min + range.Step * clicks, ScreenDecimals(range), MidpointRounding.AwayFromZero);
+        return Math.Abs(lastClick - range.Max) <= SameValueTolerance;
+    }
+
+    private static int ScreenDecimals(SetupRange range)
+    {
+        return Math.Max(MinimumScreenDecimals, Math.Max(DecimalPlacesOf(range.Min), DecimalPlacesOf(range.Max)));
+    }
+
+    private static int DecimalPlacesOf(double value)
+    {
+        var text = Format(value);
+        var point = text.IndexOf('.');
+        return point < 0 ? 0 : text.Length - point - 1;
     }
 
     private static int NearestClicks(double clicks)

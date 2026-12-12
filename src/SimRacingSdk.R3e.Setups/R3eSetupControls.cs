@@ -7,6 +7,7 @@ public static class R3eSetupControls
 {
     private const string Clicks = "clicks";
     private const string Degrees = "deg";
+    private const string Litres = "L";
     private const string Multiplier = "x";
     private const string NewtonsPerMillimetre = "N/mm";
     private const string Percent = "%";
@@ -44,6 +45,7 @@ public static class R3eSetupControls
         yield return Number(R3eSetupControl.BrakeBias, R3eSetupTab.General, section, "Brake Bias", Percent);
         yield return Number(R3eSetupControl.BrakeMigration, R3eSetupTab.General, section, "Brake Migration", Percent);
         yield return Number(R3eSetupControl.BrakePressure, R3eSetupTab.General, section, "Brake Pressure", Percent);
+        yield return Number(R3eSetupControl.BrakeWaterQuantity, R3eSetupTab.General, section, "Brake Water Quantity", Litres);
         yield return Choice(R3eSetupControl.FrontTyreCompound, R3eSetupTab.General, section, "Front Tyre Compound");
         yield return Choice(R3eSetupControl.RearTyreCompound, R3eSetupTab.General, section, "Rear Tyre Compound");
     }
