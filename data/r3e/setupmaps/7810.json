@@ -1,0 +1,350 @@
+{
+  "CarName": "Volkswagen ID. R",
+  "Validated": true,
+  "CarGameId": 7810,
+  "Controls": [
+    {
+      "Control": "BrakeBias",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 0,
+      "Step": 0.5
+    },
+    {
+      "Control": "BrakeMigration",
+      "Availability": "Adjustable",
+      "Max": 10,
+      "Min": 0,
+      "Step": 1
+    },
+    {
+      "Control": "BrakePressure",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 80,
+      "Step": 1
+    },
+    {
+      "Control": "BrakeWaterQuantity",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "FrontTyreCompound",
+      "Availability": "Adjustable",
+      "Options": [
+        "Medium",
+        "Hard"
+      ]
+    },
+    {
+      "Control": "RearTyreCompound",
+      "Availability": "Adjustable",
+      "Options": [
+        "Medium",
+        "Hard"
+      ]
+    },
+    {
+      "Control": "FrontAntiRollBar",
+      "Availability": "Adjustable",
+      "Max": 70.1,
+      "Min": 15.5,
+      "Step": 0.6
+    },
+    {
+      "Control": "FrontToeIn",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": -5,
+      "Step": 1
+    },
+    {
+      "Control": "FrontDownforce",
+      "Availability": "Adjustable",
+      "Max": 2,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontSpringRate",
+      "Availability": "Adjustable",
+      "Max": 340,
+      "Min": 160,
+      "Step": 20
+    },
+    {
+      "Control": "FrontTyrePressure",
+      "Availability": "Adjustable",
+      "Max": 240,
+      "Min": 140,
+      "Step": 1
+    },
+    {
+      "Control": "FrontRideHeight",
+      "Availability": "Adjustable",
+      "Max": 8,
+      "Min": 6.5,
+      "Step": 0.1
+    },
+    {
+      "Control": "FrontCamber",
+      "Availability": "Adjustable",
+      "Max": 0,
+      "Min": -4.9,
+      "Step": 0.1
+    },
+    {
+      "Control": "FrontSlowBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontSlowRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontFastBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontFastRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "FrontThirdSpringRate",
+      "Availability": "Adjustable",
+      "Max": 235,
+      "Min": 35,
+      "Step": 20
+    },
+    {
+      "Control": "FrontThirdSpringSlowBump",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontThirdSpringSlowRebound",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontThirdSpringFastBump",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "FrontThirdSpringFastRebound",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearAntiRollBar",
+      "Availability": "Adjustable",
+      "Max": 63,
+      "Min": 8.4,
+      "Step": 0.6
+    },
+    {
+      "Control": "RearToeIn",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": -5,
+      "Step": 1
+    },
+    {
+      "Control": "RearWingAngle",
+      "Availability": "Adjustable",
+      "Max": 29,
+      "Min": 10,
+      "Step": 1
+    },
+    {
+      "Control": "RearSpringRate",
+      "Availability": "Adjustable",
+      "Max": 340,
+      "Min": 160,
+      "Step": 20
+    },
+    {
+      "Control": "RearTyrePressure",
+      "Availability": "Adjustable",
+      "Max": 240,
+      "Min": 140,
+      "Step": 1
+    },
+    {
+      "Control": "RearRideHeight",
+      "Availability": "Adjustable",
+      "Max": 11.5,
+      "Min": 7,
+      "Step": 0.1
+    },
+    {
+      "Control": "RearCamber",
+      "Availability": "Adjustable",
+      "Max": 0,
+      "Min": -4.9,
+      "Step": 0.1
+    },
+    {
+      "Control": "RearSlowBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearSlowRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearFastBump",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearFastRebound",
+      "Availability": "Adjustable",
+      "Max": 40,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "RearThirdSpringRate",
+      "Availability": "Adjustable",
+      "Max": 2252,
+      "Min": 2052,
+      "Step": 20
+    },
+    {
+      "Control": "RearThirdSpringSlowBump",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearThirdSpringSlowRebound",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearThirdSpringFastBump",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "RearThirdSpringFastRebound",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "AbsFront",
+      "Availability": "Adjustable",
+      "Max": 0.9,
+      "Min": 0.1,
+      "Step": 0.01
+    },
+    {
+      "Control": "AbsRear",
+      "Availability": "Adjustable",
+      "Max": 0.9,
+      "Min": 0.1,
+      "Step": 0.01
+    },
+    {
+      "Control": "TractionControlCut",
+      "Availability": "Adjustable",
+      "Max": 100,
+      "Min": 0,
+      "Step": 1
+    },
+    {
+      "Control": "TractionControlSlip",
+      "Availability": "Adjustable",
+      "Max": 0.5,
+      "Min": 0.2,
+      "Step": 0.01
+    },
+    {
+      "Control": "TractionControlLateral",
+      "Availability": "Adjustable",
+      "Max": 0.5,
+      "Min": 0.1,
+      "Step": 0.01
+    },
+    {
+      "Control": "ActiveMotorGeneratorPreset",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Regeneration",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "Discharge",
+      "Availability": "NotFitted"
+    },
+    {
+      "Control": "RevLimit",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "EngineBrakingReduction",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "EngineMap",
+      "Availability": "Adjustable",
+      "Max": 5,
+      "Min": 1,
+      "Step": 1
+    },
+    {
+      "Control": "GearRatios",
+      "Availability": "Fixed",
+      "GearCount": 1,
+      "Options": [
+        "12:34"
+      ]
+    },
+    {
+      "Control": "FinalGear",
+      "Availability": "Fixed",
+      "Options": [
+        "3.00"
+      ]
+    },
+    {
+      "Control": "RegenerationAmount",
+      "Availability": "Fixed"
+    },
+    {
+      "Control": "DifferentialPower",
+      "Availability": "Adjustable",
+      "Max": 100.1,
+      "Min": 0,
+      "Step": 5.5611
+    },
+    {
+      "Control": "DifferentialCoast",
+      "Availability": "Adjustable",
+      "Max": 100.1,
+      "Min": 0,
+      "Step": 5.5611
+    },
+    {
+      "Control": "DifferentialPreload",
+      "Availability": "Adjustable",
+      "Max": 500,
+      "Min": 0,
+      "Step": 5
+    }
+  ]
+}
