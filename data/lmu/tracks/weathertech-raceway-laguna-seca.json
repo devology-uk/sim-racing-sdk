@@ -1,7 +1,7 @@
 {
   "Country": "USA",
   "CountryCode": "USA",
-  "Latitude": 36.24666666666667,
+  "Latitude": 36.58444,
   "Layouts": [
     {
       "Corners": 11,
@@ -10,7 +10,7 @@
       "RawTrackNames": []
     }
   ],
-  "Longitude": -121.87166666666667,
+  "Longitude": -121.75333,
   "Name": "WeatherTech Raceway Laguna Seca",
   "ShortName": "Laguna Seca"
 }

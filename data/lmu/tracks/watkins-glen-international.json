@@ -1,0 +1,22 @@
+{
+  "Country": "USA",
+  "CountryCode": "USA",
+  "Latitude": 42.33694,
+  "Layouts": [
+    {
+      "Corners": 11,
+      "LengthM": 5552,
+      "Name": "Default",
+      "RawTrackNames": []
+    },
+    {
+      "Corners": 9,
+      "LengthM": 3907,
+      "Name": "Short Circuit",
+      "RawTrackNames": []
+    }
+  ],
+  "Longitude": -76.92722,
+  "Name": "Watkins Glen International",
+  "ShortName": "Watkins Glen"
+}

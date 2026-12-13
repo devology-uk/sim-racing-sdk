@@ -1,0 +1,16 @@
+{
+  "Country": "USA",
+  "CountryCode": "USA",
+  "Latitude": 39.795,
+  "Layouts": [
+    {
+      "Corners": 14,
+      "LengthM": 3925,
+      "Name": "Default",
+      "RawTrackNames": []
+    }
+  ],
+  "Longitude": -86.23472,
+  "Name": "Indianapolis Road Course",
+  "ShortName": "Indianapolis"
+}

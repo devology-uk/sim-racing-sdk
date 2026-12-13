@@ -12,4 +12,7 @@ public record LmuTrackLayoutInfo
 
     // The exact track names LMU reports for this layout, where known.
     public IReadOnlyList<string> RawTrackNames { get; init; } = [];
+
+    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
+    public string RealLayoutId { get; init; }
 }
