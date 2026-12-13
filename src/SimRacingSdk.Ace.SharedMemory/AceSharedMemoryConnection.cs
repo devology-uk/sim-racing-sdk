@@ -140,6 +140,7 @@ public class AceSharedMemoryConnection : IAceSharedMemoryConnection
         this.hasSessionStartedThisUpdate = false;
         this.TrackSessionPhase(graphicsData);
         this.UpdateSession(graphicsData, staticData);
+        this.UpdateSessionProgress(graphicsData);
         this.UpdateFlagState(graphicsData);
         this.UpdateSectorSplits(graphicsData);
         this.UpdateActiveLap(graphicsData, staticData);
@@ -258,6 +259,22 @@ public class AceSharedMemoryConnection : IAceSharedMemoryConnection
         }
 
         this.lastLiveGraphicsData = graphicsData.Status == AceStatus.Live ? graphicsData : null;
+    }
+
+    // CurrentKm drops back to 0 when the game leaves the session, so the furthest reading is the distance driven.
+    private void UpdateSessionProgress(AceGraphicsData graphicsData)
+    {
+        if(this.currentSession == null || graphicsData.Status != AceStatus.Live)
+        {
+            return;
+        }
+
+        if(!string.IsNullOrEmpty(graphicsData.CarModel))
+        {
+            this.currentSession.CarModel = graphicsData.CarModel;
+        }
+
+        this.currentSession.DistanceKm = Math.Max(this.currentSession.DistanceKm, graphicsData.CurrentKm);
     }
 
     private void UpdateSameSession(AceGraphicsData graphicsData, AceStaticData staticData)

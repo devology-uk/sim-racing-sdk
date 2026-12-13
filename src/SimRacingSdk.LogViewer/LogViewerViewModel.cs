@@ -140,14 +140,28 @@ public partial class LogViewerViewModel : ObservableObject
 
     private void AddLogEntryProperty(string currentToken, string nestingPrefix)
     {
-        if(string.IsNullOrWhiteSpace(currentToken))
+        var token = currentToken.TrimStart(',', ' ').Trim();
+        if(token.Length == 0 || token == "]")
         {
             return;
         }
 
-        var propertyElements = currentToken.Split(['=', ':'], StringSplitOptions.TrimEntries);
-        this.LogEntryProperties.Add(new LogEntryProperty($"{nestingPrefix}{propertyElements[0]}",
-            propertyElements[1]));
+        var separatorIndex = FindNameValueSeparator(token);
+        if(separatorIndex < 0)
+        {
+            this.LogEntryProperties.Add(new LogEntryProperty($"{nestingPrefix}{token}", string.Empty));
+            return;
+        }
+
+        var name = token[..separatorIndex].Trim();
+        var value = token[(separatorIndex + 1)..].Trim();
+        this.LogEntryProperties.Add(new LogEntryProperty($"{nestingPrefix}{name}", value));
+    }
+
+    private static int FindNameValueSeparator(string token)
+    {
+        var equalsIndex = token.IndexOf('=');
+        return equalsIndex >= 0? equalsIndex: token.IndexOf(':');
     }
 
     private bool CanExecuteNextPage()
@@ -328,69 +342,62 @@ public partial class LogViewerViewModel : ObservableObject
 
         var currentToken = string.Empty;
         var nestingPrefix = string.Empty;
-        var outputNextComma = false;
+        var openBrackets = new Stack<char>();
         foreach(var character in propertiesContent)
         {
-            if(character != ',' && character != '{' && character != '}')
-            {
-                currentToken += character;
-            }
-
             switch(character)
             {
-                case ',' when outputNextComma:
+                case ',' when IsInsideList(openBrackets):
                     currentToken += character;
                     break;
                 case ',':
-                {
-                    if(string.IsNullOrWhiteSpace(currentToken))
-                    {
-                        break;
-                    }
-
                     this.AddLogEntryProperty(currentToken, nestingPrefix);
                     currentToken = string.Empty;
                     break;
-                }
-                case '<' or '[':
-                    outputNextComma = true;
+                case '[' or '<':
+                    openBrackets.Push(character);
+                    currentToken += character;
                     break;
-                case '>':
-                    outputNextComma = false;
-                    this.AddLogEntryProperty(currentToken, nestingPrefix);
-                    currentToken = string.Empty;
-                    break;
-                case ']':
-                    outputNextComma = false;
-                    if(!currentToken.EndsWith(']'))
+                case ']' or '>':
+                    if(openBrackets.Count > 0)
                     {
-                        this.AddLogEntryProperty(currentToken, nestingPrefix);
-                        currentToken = string.Empty;
+                        openBrackets.Pop();
                     }
 
+                    currentToken += character;
                     break;
                 case '{':
-                {
                     this.AddLogEntryProperty(currentToken, nestingPrefix);
+                    openBrackets.Push(character);
                     nestingPrefix += "    ";
                     currentToken = string.Empty;
                     break;
-                }
                 case '}':
-                {
                     this.AddLogEntryProperty(currentToken, nestingPrefix);
-                    currentToken = string.Empty;
-                    if(nestingPrefix.Length >= 4)
+                    if(openBrackets.Count > 0)
                     {
-                        nestingPrefix = nestingPrefix[0..^4];
+                        openBrackets.Pop();
                     }
 
+                    if(nestingPrefix.Length >= 4)
+                    {
+                        nestingPrefix = nestingPrefix[..^4];
+                    }
+
+                    currentToken = string.Empty;
                     break;
-                }
+                default:
+                    currentToken += character;
+                    break;
             }
         }
 
         this.AddLogEntryProperty(currentToken, nestingPrefix);
+    }
+
+    private static bool IsInsideList(Stack<char> openBrackets)
+    {
+        return openBrackets.Count > 0 && openBrackets.Peek() != '{';
     }
 
     private string ParseContentType(string content)

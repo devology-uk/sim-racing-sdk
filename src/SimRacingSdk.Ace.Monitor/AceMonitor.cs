@@ -88,6 +88,13 @@ public class AceMonitor : IAceMonitor
         this.Stop();
     }
 
+    private void ApplyCar(AceMonitorSession aceMonitorSession, string rawCarModel)
+    {
+        var car = string.IsNullOrEmpty(rawCarModel) ? null : this.aceCarInfoProvider.FindByAceName(rawCarModel);
+        aceMonitorSession.CarManufacturer = car?.Manufacturer ?? string.Empty;
+        aceMonitorSession.CarModelName = car?.AceName ?? rawCarModel;
+    }
+
     private void LogMessage(LoggingLevel level, string content)
     {
         this.logMessageBroker.Log(level, content);
@@ -134,6 +141,8 @@ public class AceMonitor : IAceMonitor
         }
 
         this.currentSession.SessionType = aceSharedMemorySession.SessionType;
+        this.currentSession.DistanceKm = aceSharedMemorySession.DistanceKm;
+        this.ApplyCar(this.currentSession, aceSharedMemorySession.CarModel);
         this.currentSession.IsRunning = false;
         this.LogMessage(LoggingLevel.Information, $"Session Completed: {this.currentSession}");
         this.sessionCompletedSubject.OnNext(this.currentSession);
@@ -145,13 +154,16 @@ public class AceMonitor : IAceMonitor
         this.currentSession = new AceMonitorSession
         {
             Duration = TimeSpan.FromMilliseconds(aceSharedMemorySession.DurationMs),
+            IsFreeRoam = aceSharedMemorySession.IsFreeRoam,
             IsOnline = aceSharedMemorySession.IsOnline,
             IsRunning = true,
             NumberOfCars = (int)aceSharedMemorySession.NumberOfCars,
             SessionId = aceSharedMemorySession.SessionId,
             SessionType = aceSharedMemorySession.SessionType,
+            TrackConfiguration = aceSharedMemorySession.TrackConfiguration,
             TrackName = aceSharedMemorySession.TrackName
         };
+        this.ApplyCar(this.currentSession, aceSharedMemorySession.CarModel);
 
         this.LogMessage(LoggingLevel.Information, $"Session Started: {this.currentSession}");
         this.sessionStartedSubject.OnNext(this.currentSession);
