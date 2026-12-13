@@ -5,12 +5,14 @@
   "Layouts": [
     {
       "Corners": 14,
-      "LengthM": 3925,
+      "LengthM": 3905,
       "Name": "Default",
-      "RawTrackNames": []
+      "RawTrackNames": [
+        "Indianapolis Road Course"
+      ]
     }
   ],
   "Longitude": -86.23472,
-  "Name": "Indianapolis Road Course",
+  "Name": "Indianapolis Motor Speedway",
   "ShortName": "Indianapolis"
 }

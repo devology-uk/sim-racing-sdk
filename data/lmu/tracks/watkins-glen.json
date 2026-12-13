@@ -5,18 +5,22 @@
   "Layouts": [
     {
       "Corners": 11,
-      "LengthM": 5552,
+      "LengthM": 5455,
       "Name": "Default",
-      "RawTrackNames": []
+      "RawTrackNames": [
+        "Watkins Glen International"
+      ]
     },
     {
       "Corners": 9,
-      "LengthM": 3907,
+      "LengthM": 3933,
       "Name": "Short Circuit",
-      "RawTrackNames": []
+      "RawTrackNames": [
+        "Watkins Glen Short"
+      ]
     }
   ],
   "Longitude": -76.92722,
-  "Name": "Watkins Glen International",
+  "Name": "Watkins Glen",
   "ShortName": "Watkins Glen"
 }

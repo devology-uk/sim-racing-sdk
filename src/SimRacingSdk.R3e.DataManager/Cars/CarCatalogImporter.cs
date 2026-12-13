@@ -38,7 +38,7 @@ public class CarCatalogImporter : ICatalogImporter<CarInfo>
             {
                 Class = gameCar.Class,
                 GameId = gameCar.GameId,
-                Manufacturer = gameCar.Manufacturer,
+                Manufacturer = ManufacturerCorrections.Correct(gameCar.Manufacturer),
                 Name = gameCar.Name
             };
         }
@@ -46,7 +46,7 @@ public class CarCatalogImporter : ICatalogImporter<CarInfo>
         return capturedCar with
         {
             Class = gameCar.Class,
-            Manufacturer = gameCar.Manufacturer,
+            Manufacturer = ManufacturerCorrections.Correct(gameCar.Manufacturer),
             Name = gameCar.Name
         };
     }
