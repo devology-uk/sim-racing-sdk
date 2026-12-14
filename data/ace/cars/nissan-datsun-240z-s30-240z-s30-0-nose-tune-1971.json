@@ -13,38 +13,36 @@
   "MaxRpm": null,
   "MaxSpeedKmh": 220,
   "ModelId": "preset_240z_mech_2",
-  "Name": "Datsun 240 Z",
+  "Name": "Datsun 240Z (S30)",
   "PerformanceRating": 8.1,
   "PowerPs": 197,
   "RacingClass": "",
+  "RawCarModel": "Datsun 240Z Fairlady",
   "SetupSchema": {
-    "Tyres": {
-      "Enabled": true,
-      "Front": {
-        "HasPressure": true,
-        "HasCamber": false,
-        "HasToe": false,
-        "HasCaster": false
-      },
-      "Rear": {
-        "HasPressure": true,
-        "HasCamber": false,
-        "HasToe": false,
-        "HasCaster": false
-      }
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
     },
     "Electronics": {
       "Enabled": true,
-      "HasTractionControl": false,
-      "HasTractionControl2": false,
       "HasAbs": false,
-      "HasEsc": false,
-      "HasTurboBoost": false,
       "HasEngineMap": false,
       "HasErsDeploymentMap": false,
-      "HasErsRechargeLevel": false,
       "HasErsHeatCharging": false,
-      "HasTelemetryLaps": true
+      "HasErsRechargeLevel": false,
+      "HasEsc": false,
+      "HasTelemetryLaps": true,
+      "HasTractionControl": false,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
     },
     "FuelAndStrategy": {
       "Enabled": true,
@@ -53,29 +51,32 @@
     },
     "Suspension": {
       "Enabled": false,
-      "HasWheelRate": false,
-      "HasFrontAntiRollBar": false,
-      "HasRearAntiRollBar": false,
       "HasBrakeBias": false,
       "HasBrakeTorqueMultiplier": false,
-      "HasSteerRatio": false,
-      "HasBumpstopRate": false,
       "HasBumpstopRange": false,
-      "HasDifferentialPreload": false,
+      "HasBumpstopRate": false,
       "HasDifferentialCoast": false,
-      "HasDifferentialPower": false
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
     },
-    "Dampers": {
-      "Enabled": false,
-      "HasFastBump": false,
-      "HasFastRebound": false
-    },
-    "Aero": {
-      "Enabled": false,
-      "HasFrontRideHeight": false,
-      "HasRearRideHeight": false,
-      "HasFrontWingAngle": false,
-      "HasRearWingAngle": false
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": false,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": false
+      },
+      "Rear": {
+        "HasCamber": false,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": false
+      }
     }
   },
   "TorqueNm": 240,

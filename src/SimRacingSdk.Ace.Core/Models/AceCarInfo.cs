@@ -22,6 +22,10 @@ public record AceCarInfo
     public double PerformanceRating { get; init; }
     public int PowerPs { get; init; }
     public string RacingClass { get; init; }
+
+    // Empty unless the game's own name for the car differs from what it shows the player (Manufacturer + Name).
+    public string RawCarModel { get; init; }
+
     public AceSetupSchema SetupSchema { get; init; } = new();
     public int TorqueNm { get; init; }
     public string[] TyreCompounds { get; init; } = [];
@@ -35,7 +39,10 @@ public record AceCarInfo
             ? $"{this.Manufacturer} {this.Name}"
             : $"{this.Manufacturer} {this.Name} - {this.Variant}";
 
-    // Matches the CarModel string Ace's shared memory actually reports (e.g. "BMW M4 GT3 Evo") -
-    // unlike DisplayName, never includes Variant, since shared memory has no variant concept.
-    public string AceName => $"{this.Manufacturer} {this.Name}";
+    // The name the player sees, without the Variant.
+    public string ModelName => $"{this.Manufacturer} {this.Name}";
+
+    // Matches the CarModel string Ace's shared memory actually reports (e.g. "BMW M4 GT3 Evo"), which is also
+    // the car's Car Setups folder name. Shared memory has no variant concept, so it never includes Variant.
+    public string AceName => string.IsNullOrEmpty(this.RawCarModel) ? this.ModelName : this.RawCarModel;
 }

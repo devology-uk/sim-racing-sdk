@@ -59,6 +59,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     [ObservableProperty]
     private string racingClass = string.Empty;
 
+    [ObservableProperty]
+    private string rawCarModel = string.Empty;
+
     // The checkboxes bind straight into this working copy.
     [ObservableProperty]
     private SetupSchema setupSchema = new();
@@ -104,6 +107,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.PerformanceRating = car?.PerformanceRating ?? 0;
         this.PowerPs = car?.PowerPs ?? 0;
         this.RacingClass = car?.RacingClass ?? string.Empty;
+        this.RawCarModel = car?.RawCarModel ?? string.Empty;
         this.SetupSchema = car?.SetupSchema.Clone() ?? new SetupSchema();
         this.TorqueNm = car?.TorqueNm ?? 0;
         this.TyreCompounds = string.Join(", ", car?.TyreCompounds ?? []);
@@ -140,6 +144,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             PerformanceRating = this.PerformanceRating,
             PowerPs = this.PowerPs,
             RacingClass = this.RacingClass,
+            RawCarModel = this.RawCarModel.Trim(),
             SetupSchema = this.SetupSchema.Clone(),
             TorqueNm = this.TorqueNm,
             TyreCompounds = this.TyreCompounds.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)

@@ -1,0 +1,92 @@
+{
+  "BatteryKwh": null,
+  "Body": "Coupe",
+  "Categories": "Road:Modern:ICE",
+  "Cylinders": 8,
+  "DisplacementL": 4,
+  "DriveLayout": "AWD",
+  "Engine": "Turbo Charged",
+  "EngineLayout": "Front",
+  "FuelTankL": 85,
+  "Gears": 9,
+  "Manufacturer": "Mercedes-AMG",
+  "MaxRpm": null,
+  "MaxSpeedKmh": 315,
+  "ModelId": "preset_gt63_mech_1",
+  "Name": "GT 63",
+  "PerformanceRating": 11.4,
+  "PowerPs": 585,
+  "RacingClass": "",
+  "RawCarModel": "",
+  "SetupSchema": {
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
+    },
+    "Electronics": {
+      "Enabled": true,
+      "HasAbs": false,
+      "HasEngineMap": false,
+      "HasErsDeploymentMap": false,
+      "HasErsHeatCharging": false,
+      "HasErsRechargeLevel": false,
+      "HasEsc": true,
+      "HasTelemetryLaps": true,
+      "HasTractionControl": true,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
+    },
+    "FuelAndStrategy": {
+      "Enabled": true,
+      "HasFuel": true,
+      "TyreCompoundMode": "FrontAndRear"
+    },
+    "Suspension": {
+      "Enabled": false,
+      "HasBrakeBias": false,
+      "HasBrakeTorqueMultiplier": false,
+      "HasBumpstopRange": false,
+      "HasBumpstopRate": false,
+      "HasDifferentialCoast": false,
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
+    },
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      },
+      "Rear": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      }
+    }
+  },
+  "TorqueNm": 800,
+  "TyreCompounds": [
+    "Hypercar",
+    "Supercar",
+    "Road"
+  ],
+  "Variant": "4MATIC+ Coupe",
+  "WeightKg": 1970,
+  "Year": 2024,
+  "ZeroToOneHundredKmh": 3.2
+}

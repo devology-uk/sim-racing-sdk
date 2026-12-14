@@ -1,0 +1,91 @@
+{
+  "BatteryKwh": null,
+  "Body": "Coupe",
+  "Categories": "Road:Modern:Hybrid",
+  "Cylinders": 8,
+  "DisplacementL": 4,
+  "DriveLayout": "RWD",
+  "Engine": "Naturally Aspirated",
+  "EngineLayout": "Mid",
+  "FuelTankL": 68,
+  "Gears": 8,
+  "Manufacturer": "Lamborghini",
+  "MaxRpm": null,
+  "MaxSpeedKmh": 343,
+  "ModelId": "preset_tem_mech_2",
+  "Name": "Temerario",
+  "PerformanceRating": 15.6,
+  "PowerPs": 920,
+  "RacingClass": "",
+  "SetupSchema": {
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
+    },
+    "Electronics": {
+      "Enabled": true,
+      "HasAbs": false,
+      "HasEngineMap": false,
+      "HasErsDeploymentMap": false,
+      "HasErsHeatCharging": false,
+      "HasErsRechargeLevel": false,
+      "HasEsc": true,
+      "HasTelemetryLaps": true,
+      "HasTractionControl": true,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
+    },
+    "FuelAndStrategy": {
+      "Enabled": true,
+      "HasFuel": true,
+      "TyreCompoundMode": "FrontAndRear"
+    },
+    "Suspension": {
+      "Enabled": false,
+      "HasBrakeBias": false,
+      "HasBrakeTorqueMultiplier": false,
+      "HasBumpstopRange": false,
+      "HasBumpstopRate": false,
+      "HasDifferentialCoast": false,
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
+    },
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      },
+      "Rear": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      }
+    }
+  },
+  "TorqueNm": 1000,
+  "TyreCompounds": [
+    "Hypercar",
+    "Supercar",
+    "Road"
+  ],
+  "Variant": "Alleggerita Package",
+  "WeightKg": 1765,
+  "Year": 2025,
+  "ZeroToOneHundredKmh": 2.7
+}

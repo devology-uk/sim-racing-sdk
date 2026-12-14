@@ -1,0 +1,87 @@
+{
+  "BatteryKwh": null,
+  "Body": "Cabriolet",
+  "Categories": "Road:Modern:ICE",
+  "Cylinders": 3,
+  "DisplacementL": 1.5,
+  "DriveLayout": "RWD",
+  "Engine": "Naturally Aspirated",
+  "EngineLayout": "Front",
+  "FuelTankL": 32,
+  "Gears": 5,
+  "Manufacturer": "Morgan",
+  "MaxRpm": null,
+  "MaxSpeedKmh": 209,
+  "ModelId": "preset_super3_mech_1",
+  "Name": "Super 3",
+  "PerformanceRating": 7.3,
+  "PowerPs": 118,
+  "RacingClass": "",
+  "SetupSchema": {
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
+    },
+    "Electronics": {
+      "Enabled": false,
+      "HasAbs": false,
+      "HasEngineMap": false,
+      "HasErsDeploymentMap": false,
+      "HasErsHeatCharging": false,
+      "HasErsRechargeLevel": false,
+      "HasEsc": false,
+      "HasTelemetryLaps": false,
+      "HasTractionControl": false,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
+    },
+    "FuelAndStrategy": {
+      "Enabled": true,
+      "HasFuel": true,
+      "TyreCompoundMode": "None"
+    },
+    "Suspension": {
+      "Enabled": false,
+      "HasBrakeBias": false,
+      "HasBrakeTorqueMultiplier": false,
+      "HasBumpstopRange": false,
+      "HasBumpstopRate": false,
+      "HasDifferentialCoast": false,
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
+    },
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      },
+      "Rear": {
+        "HasCamber": false,
+        "HasCaster": false,
+        "HasPressure": false,
+        "HasToe": false
+      }
+    }
+  },
+  "TorqueNm": 150,
+  "TyreCompounds": [],
+  "Variant": "Standard",
+  "WeightKg": 710,
+  "Year": 2021,
+  "ZeroToOneHundredKmh": 7
+}

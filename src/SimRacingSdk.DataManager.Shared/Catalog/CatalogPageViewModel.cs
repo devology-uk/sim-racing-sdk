@@ -135,11 +135,26 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         }
     }
 
+    // Keeps the editor's values but detaches them from the selected item, so Save adds a new one.
+    [RelayCommand]
+    private void Duplicate()
+    {
+        var source = this.SelectedItem;
+        if(source is null)
+        {
+            return;
+        }
+
+        this.SelectedItem = null;
+        this.Editor.LoadFrom(source);
+        this.SaveStatusMessage = $"Copy of {source.DisplayName} - change what makes it different, then Save.";
+    }
+
     [RelayCommand]
     private void Save()
     {
         var entity = this.Editor.ToEntity();
-        var problem = this.ValidationProblem(entity);
+        var problem = this.ClashProblem(entity) ?? this.ValidationProblem(entity);
         if(problem is not null)
         {
             this.SaveStatusMessage = $"Not saved - {problem}.";
@@ -163,6 +178,15 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         this.RefreshItems();
         this.SelectedItem = this.Items.FirstOrDefault(item => item.Id == entity.Id);
         this.SaveStatusMessage = $"Saved {entity.DisplayName} at {DateTime.Now:HH:mm:ss}.";
+    }
+
+    // Saving would otherwise silently replace a different entity's file.
+    private string? ClashProblem(TEntity entity)
+    {
+        var isAnotherEntity = entity.Id != this.SelectedItem?.Id
+                              && this.entities.Any(existing => existing.Id == entity.Id);
+
+        return isAnotherEntity ? $"{entity.DisplayName} already exists, so change what makes this one different" : null;
     }
 
     [RelayCommand]

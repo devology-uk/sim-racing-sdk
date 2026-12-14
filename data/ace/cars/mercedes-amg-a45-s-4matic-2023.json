@@ -1,0 +1,92 @@
+{
+  "BatteryKwh": null,
+  "Body": "Hatch Back",
+  "Categories": "Road:Modern:ICE",
+  "Cylinders": 4,
+  "DisplacementL": 2,
+  "DriveLayout": "AWD",
+  "Engine": "Turbo Charged",
+  "EngineLayout": "Front",
+  "FuelTankL": 51,
+  "Gears": 8,
+  "Manufacturer": "Mercedes-AMG",
+  "MaxRpm": null,
+  "MaxSpeedKmh": 270,
+  "ModelId": "preset_a45s_mech_1",
+  "Name": "A45 S 4MATIC+",
+  "PerformanceRating": 10.6,
+  "PowerPs": 421,
+  "RacingClass": "",
+  "RawCarModel": "",
+  "SetupSchema": {
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
+    },
+    "Electronics": {
+      "Enabled": true,
+      "HasAbs": false,
+      "HasEngineMap": false,
+      "HasErsDeploymentMap": false,
+      "HasErsHeatCharging": false,
+      "HasErsRechargeLevel": false,
+      "HasEsc": true,
+      "HasTelemetryLaps": true,
+      "HasTractionControl": true,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
+    },
+    "FuelAndStrategy": {
+      "Enabled": true,
+      "HasFuel": true,
+      "TyreCompoundMode": "FrontAndRear"
+    },
+    "Suspension": {
+      "Enabled": false,
+      "HasBrakeBias": false,
+      "HasBrakeTorqueMultiplier": false,
+      "HasBumpstopRange": false,
+      "HasBumpstopRate": false,
+      "HasDifferentialCoast": false,
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
+    },
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      },
+      "Rear": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      }
+    }
+  },
+  "TorqueNm": 500,
+  "TyreCompounds": [
+    "Hypercar",
+    "Supercar",
+    "Road"
+  ],
+  "Variant": "",
+  "WeightKg": 1680,
+  "Year": 2023,
+  "ZeroToOneHundredKmh": 39
+}

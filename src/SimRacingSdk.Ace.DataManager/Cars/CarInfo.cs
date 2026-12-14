@@ -36,6 +36,10 @@ public record CarInfo : ICatalogEntity
     // Empty for road cars.
     public required string RacingClass { get; init; }
 
+    // Empty unless ACE's shared memory and Car Setups folder name the car differently from what the player
+    // sees (Manufacturer + Name), e.g. "Ferrari SF25" for the SF-25.
+    public string RawCarModel { get; init; } = string.Empty;
+
     public SetupSchema SetupSchema { get; init; } = new();
     public required int TorqueNm { get; init; }
     public List<string> TyreCompounds { get; init; } = [];

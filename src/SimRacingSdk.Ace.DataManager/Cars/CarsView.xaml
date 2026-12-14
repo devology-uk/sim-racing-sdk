@@ -102,6 +102,11 @@
                                     Command="{Binding NewCommand}"
                                     Padding="10,4"
                                     Margin="0,0,10,0" />
+                            <Button Content="Duplicate Car"
+                                    Command="{Binding DuplicateCommand}"
+                                    Padding="10,4"
+                                    Margin="0,0,10,0"
+                                    ToolTip="Copies the selected car, setup controls included, as a new car - change the Variant (or Name/Year), then Save Car" />
                             <Button Content="Save Car"
                                     Command="{Binding SaveCommand}"
                                     Padding="10,4"
@@ -121,6 +126,7 @@
                             </Grid.ColumnDefinitions>
 
                             <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
@@ -305,6 +311,15 @@
                                      Grid.Column="5"
                                      Text="{Binding TyreCompounds, UpdateSourceTrigger=PropertyChanged}"
                                      ToolTip="Comma separated, in the order the game lists them, e.g. Supercar, Road, Eco" />
+
+                            <Label Grid.Row="8"
+                                   Grid.Column="0"
+                                   Content="Shared Memory Name" />
+                            <TextBox Grid.Row="8"
+                                     Grid.Column="1"
+                                     Grid.ColumnSpan="3"
+                                     Text="{Binding RawCarModel, UpdateSourceTrigger=PropertyChanged}"
+                                     ToolTip="Only when the game's own name for the car (its Car Setups folder name) differs from Manufacturer + Name, e.g. Ferrari SF25. Leave blank otherwise" />
                         </Grid>
 
                         <Label Content="Setup Controls"

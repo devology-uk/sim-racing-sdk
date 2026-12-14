@@ -1,0 +1,91 @@
+{
+  "BatteryKwh": null,
+  "Body": "SUV",
+  "Categories": "Racing:Modern:ICE",
+  "Cylinders": 12,
+  "DisplacementL": 6.5,
+  "DriveLayout": "AWD",
+  "Engine": "Naturally Aspirated",
+  "EngineLayout": "Front",
+  "FuelTankL": 100,
+  "Gears": 8,
+  "Manufacturer": "Ferrari",
+  "MaxRpm": null,
+  "MaxSpeedKmh": 312,
+  "ModelId": "preset_puro_mech_1",
+  "Name": "Purosangue",
+  "PerformanceRating": 11.9,
+  "PowerPs": 725,
+  "RacingClass": "",
+  "SetupSchema": {
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
+    },
+    "Electronics": {
+      "Enabled": true,
+      "HasAbs": false,
+      "HasEngineMap": false,
+      "HasErsDeploymentMap": false,
+      "HasErsHeatCharging": false,
+      "HasErsRechargeLevel": false,
+      "HasEsc": true,
+      "HasTelemetryLaps": false,
+      "HasTractionControl": true,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
+    },
+    "FuelAndStrategy": {
+      "Enabled": true,
+      "HasFuel": true,
+      "TyreCompoundMode": "FrontAndRear"
+    },
+    "Suspension": {
+      "Enabled": false,
+      "HasBrakeBias": false,
+      "HasBrakeTorqueMultiplier": false,
+      "HasBumpstopRange": false,
+      "HasBumpstopRate": false,
+      "HasDifferentialCoast": false,
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
+    },
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      },
+      "Rear": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      }
+    }
+  },
+  "TorqueNm": 716,
+  "TyreCompounds": [
+    "Hypercar",
+    "Supercar",
+    "Road"
+  ],
+  "Variant": "Purosangue",
+  "WeightKg": 2180,
+  "Year": 2023,
+  "ZeroToOneHundredKmh": 3.3
+}
