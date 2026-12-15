@@ -1,0 +1,23 @@
+{
+  "GameId": 9656,
+  "Layouts": [
+    {
+      "GameId": 13948,
+      "GridSize": 32,
+      "Name": "Grand Prix",
+      "LengthKm": 3.886
+    },
+    {
+      "GameId": 14256,
+      "GridSize": 32,
+      "Name": "Short",
+      "LengthKm": 3.289
+    }
+  ],
+  "Name": "Circuit Dijon-Prenois",
+  "Country": "France",
+  "CountryCode": "FRA",
+  "Latitude": 47.364,
+  "Longitude": 4.899,
+  "NotInGameSelector": false
+}

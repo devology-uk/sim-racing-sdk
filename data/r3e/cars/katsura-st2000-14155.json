@@ -1,0 +1,12 @@
+{
+  "Class": "Super Touring",
+  "GameId": 14155,
+  "Manufacturer": "Katsura",
+  "Name": "Katsura ST2000",
+  "Drivetrain": "FWD",
+  "EngineCapacityLitres": 2,
+  "EngineLayout": "Inline-4",
+  "NotInGameSelector": false,
+  "PowerBhp": 294,
+  "WeightWithDriverKg": 1055
+}

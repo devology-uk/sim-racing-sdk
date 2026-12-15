@@ -3,25 +3,25 @@
   "Layouts": [
     {
       "GameId": 2813,
-      "GridSize": 32,
+      "GridSize": 54,
       "Name": "Nordschleife",
       "LengthKm": 20.83
     },
     {
       "GameId": 4975,
-      "GridSize": 100,
+      "GridSize": 102,
       "Name": "NLS",
       "LengthKm": 24.433
     },
     {
       "GameId": 5093,
-      "GridSize": 48,
+      "GridSize": 72,
       "Name": "Tourist",
       "LengthKm": 19.17
     },
     {
       "GameId": 5095,
-      "GridSize": 100,
+      "GridSize": 102,
       "Name": "24 Hours",
       "LengthKm": 25.378
     }

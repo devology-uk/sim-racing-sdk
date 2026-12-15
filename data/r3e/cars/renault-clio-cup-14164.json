@@ -1,0 +1,12 @@
+{
+  "Class": "Renault Clio Cup",
+  "GameId": 14164,
+  "Manufacturer": "Renault",
+  "Name": "Renault Clio Cup",
+  "Drivetrain": "FWD",
+  "EngineCapacityLitres": 1.3,
+  "EngineLayout": "Inline-4",
+  "NotInGameSelector": false,
+  "PowerBhp": 200,
+  "WeightWithDriverKg": 1120
+}

@@ -40,6 +40,7 @@ public static class VoiceTargets
         yield return Target("Brake bias", R3eSetupControl.BrakeBias, "brake bias");
         yield return Target("Brake migration", R3eSetupControl.BrakeMigration, "brake migration");
         yield return Target("Brake pressure", R3eSetupControl.BrakePressure, "brake pressure");
+        yield return Target("Rear brake limiter", R3eSetupControl.RearBrakeLimiter, "rear brake limiter", "brake limiter");
         yield return Target("Brake water quantity", R3eSetupControl.BrakeWaterQuantity, "brake water quantity", "brake water");
         yield return Target("Front compound", R3eSetupControl.FrontTyreCompound, "front compound");
         yield return Target("Rear compound", R3eSetupControl.RearTyreCompound, "rear compound");
