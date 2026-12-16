@@ -9,8 +9,9 @@ public class CarsViewModel : CatalogPageViewModel<CarInfo, CarEditorViewModel>
     public CarsViewModel(
         IEntityRepository<CarInfo> carRepository,
         ICatalogGenerator<CarInfo> carProviderGenerator,
+        ICatalogExporter<CarInfo> carCsvExporter,
         ISessionStateStore sessionStateStore)
-        : base("Cars", new CarEditorViewModel(), carRepository, carProviderGenerator, sessionStateStore)
+        : base("Cars", new CarEditorViewModel(), carRepository, carProviderGenerator, carCsvExporter, sessionStateStore)
     {
         this.Initialise();
     }

@@ -9,8 +9,9 @@ public class TracksViewModel : CatalogPageViewModel<TrackInfo, TrackEditorViewMo
     public TracksViewModel(
         IEntityRepository<TrackInfo> trackRepository,
         ICatalogGenerator<TrackInfo> trackProviderGenerator,
+        ICatalogExporter<TrackInfo> trackCsvExporter,
         ISessionStateStore sessionStateStore)
-        : base("Tracks", new TrackEditorViewModel(), trackRepository, trackProviderGenerator, sessionStateStore)
+        : base("Tracks", new TrackEditorViewModel(), trackRepository, trackProviderGenerator, trackCsvExporter, sessionStateStore)
     {
         this.Initialise();
     }

@@ -1,7 +1,5 @@
 ﻿using System.Collections.ObjectModel;
-using System.IO;
 using CommunityToolkit.Mvvm.ComponentModel;
-using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.Lmu.Core.Abstractions;
 using SimRacingSdk.Lmu.Core.Models;
 
@@ -24,26 +22,6 @@ public partial class CarExplorerViewModel : ObservableObject
 
     public ObservableCollection<string> CarClasses { get; } = [];
     public ObservableCollection<LmuCarInfo> Cars { get; } = [];
-
-    [RelayCommand]
-    private void ExportCsv()
-    {
-        var filePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
-            "lmu-cars.csv");
-
-        using var streamWriter = new StreamWriter(filePath, options: new FileStreamOptions
-        {
-            Access = FileAccess.Write,
-            Mode = FileMode.Create
-        });
-
-        foreach(var lmuCarInfo in this.carInfoProvider.GetCarInfos())
-        {
-            var carInfo = $"{lmuCarInfo.Class},{lmuCarInfo.DisplayName},{lmuCarInfo.DisplayName},2025,{lmuCarInfo.Manufacturer}";
-            streamWriter.WriteLine(carInfo);
-            streamWriter.Flush();
-        }
-    }
 
     internal void Init()
     {

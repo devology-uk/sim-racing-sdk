@@ -1,8 +1,5 @@
 ﻿using System.Collections.ObjectModel;
-using System.IO;
-using System.Text;
 using CommunityToolkit.Mvvm.ComponentModel;
-using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.Ams2.Core.Abstractions;
 using SimRacingSdk.Ams2.Core.Models;
 
@@ -25,26 +22,6 @@ public partial class CarExplorerViewModel : ObservableObject
 
     public ObservableCollection<string> CarClasses { get; } = [];
     public ObservableCollection<Ams2CarInfo> Cars { get; } = [];
-
-    [RelayCommand]
-    private void ExportCsv()
-    {
-        var filePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
-            "ams2-cars.csv");
-
-        using var streamWriter = new StreamWriter(filePath, options: new FileStreamOptions
-        {
-            Access = FileAccess.Write,
-            Mode = FileMode.Create
-        });
-
-        foreach(var ams2CarInfo in this.carInfoProvider.GetCarInfos())
-        {
-            var carInfo = $"{ams2CarInfo.Class},{ams2CarInfo.Model},{ams2CarInfo.Model},2025,{ams2CarInfo.Manufacturer},{ams2CarInfo.DlcPack}";
-            streamWriter.WriteLine(carInfo);
-            streamWriter.Flush();
-        }
-    }
 
     internal void Init()
     {

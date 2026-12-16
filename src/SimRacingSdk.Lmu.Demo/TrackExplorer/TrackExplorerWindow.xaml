@@ -12,10 +12,6 @@
         WindowStyle="ToolWindow"
         d:DataContext="{d:DesignInstance local:TrackExplorerViewModel}"
         Background="LightGray">
-    <Window.InputBindings>
-        <KeyBinding Gesture="CTRL+SHIFT+ALT+C"
-                    Command="{Binding ExportCsvCommand}" />
-    </Window.InputBindings>
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="Auto" />

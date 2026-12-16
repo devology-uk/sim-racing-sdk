@@ -1,7 +1,5 @@
 using System.Collections.ObjectModel;
-using System.IO;
 using CommunityToolkit.Mvvm.ComponentModel;
-using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.Ace.Core.Abstractions;
 using SimRacingSdk.Ace.Core.Models;
 
@@ -28,32 +26,6 @@ public partial class TrackExplorerViewModel : ObservableObject
     public ObservableCollection<string> Continents { get; } = [];
     public ObservableCollection<AceTrackLayoutInfo> Layouts { get; } = [];
     public ObservableCollection<AceTrackInfo> Tracks { get; } = [];
-
-    [RelayCommand]
-    private void ExportCsv()
-    {
-        var tracksFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
-            "ace-tracks.csv");
-
-        using var tracksStreamWriter = new StreamWriter(tracksFilePath,
-            options: new FileStreamOptions
-            {
-                Access = FileAccess.Write,
-                Mode = FileMode.Create
-            });
-
-        foreach(var aceTrackInfo in this.trackInfoProvider.GetTrackInfos())
-        {
-            foreach(var layout in aceTrackInfo.Layouts)
-            {
-                var trackInfo =
-                    $"{aceTrackInfo.Continent},{aceTrackInfo.CountryCode},{aceTrackInfo.Name},{aceTrackInfo.ShortName},{layout.Name},{layout.LengthMeters},{layout.Corners},{layout.MaxPitSlot},{aceTrackInfo.Latitude},{aceTrackInfo.Longitude}";
-                tracksStreamWriter.WriteLine(trackInfo);
-            }
-        }
-
-        tracksStreamWriter.Flush();
-    }
 
     public void Init()
     {

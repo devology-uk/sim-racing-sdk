@@ -13,6 +13,7 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
     where TEditor : ICatalogEditor<TEntity>
 {
     private readonly List<TEntity> entities;
+    private readonly ICatalogExporter<TEntity> exporter;
     private readonly ICatalogGenerator<TEntity> generator;
     private readonly string pageKey;
     private readonly IEntityRepository<TEntity> repository;
@@ -20,6 +21,9 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
 
     [ObservableProperty]
     private CatalogBrowseMode browseMode = CatalogBrowseMode.ByGroup;
+
+    [ObservableProperty]
+    private string exportStatusMessage = string.Empty;
 
     [ObservableProperty]
     private string generateStatusMessage = string.Empty;
@@ -39,11 +43,23 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         IEntityRepository<TEntity> repository,
         ICatalogGenerator<TEntity> generator,
         ISessionStateStore sessionStateStore)
+        : this(pageKey, editor, repository, generator, NoCatalogExporter<TEntity>.Instance, sessionStateStore)
+    {
+    }
+
+    protected CatalogPageViewModel(
+        string pageKey,
+        TEditor editor,
+        IEntityRepository<TEntity> repository,
+        ICatalogGenerator<TEntity> generator,
+        ICatalogExporter<TEntity> exporter,
+        ISessionStateStore sessionStateStore)
     {
         this.pageKey = pageKey;
         this.Editor = editor;
         this.repository = repository;
         this.generator = generator;
+        this.exporter = exporter;
         this.sessionStateStore = sessionStateStore;
         this.entities = repository.GetAll().ToList();
     }
@@ -122,6 +138,14 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         this.GenerateStatusMessage =
             $"Generated {this.entities.Count} {this.pageKey.ToLowerInvariant()} to {path} at {DateTime.Now:HH:mm:ss}"
             + $"{this.DescribeGaps()}.";
+    }
+
+    [RelayCommand]
+    private void ExportCsv()
+    {
+        var paths = this.exporter.Export(this.entities);
+        this.ExportStatusMessage =
+            $"Exported {this.entities.Count} {this.pageKey.ToLowerInvariant()} to {string.Join(" and ", paths)} at {DateTime.Now:HH:mm:ss}.";
     }
 
     [RelayCommand]

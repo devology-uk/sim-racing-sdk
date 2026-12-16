@@ -18,8 +18,10 @@ public partial class App : DataManagerApplication
     {
         services.UseCatalogRepository<CarInfo>("cars");
         services.AddSingleton<ICatalogGenerator<CarInfo>, Ams2CarProviderGenerator>();
+        services.AddSingleton<ICatalogExporter<CarInfo>, Ams2CarCsvExporter>();
         services.UseCatalogRepository<TrackInfo>("tracks");
         services.AddSingleton<ICatalogGenerator<TrackInfo>, Ams2TrackProviderGenerator>();
+        services.AddSingleton<ICatalogExporter<TrackInfo>, Ams2TrackCsvExporter>();
 
         services.UsePage<CarsViewModel>("Cars");
         services.UsePage<TracksViewModel>("Tracks");
