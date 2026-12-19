@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Vintage Cars - Tier 1",
-  "Differential": "NA",
   "DisplacementL": 3.93,
   "DlcPack": "Lamborghini Dream Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 398,
   "RawClass": "TC60S",
   "ServerVehicleId": -1396331646,
-  "TopSpeedKph": 296,
   "TorqueNm": 407,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "44.5/55.5",

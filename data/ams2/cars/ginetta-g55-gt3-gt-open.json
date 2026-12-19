@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT Open",
-  "Differential": "NA",
   "DisplacementL": 4.35,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 536,
   "RawClass": "GTOpen",
   "ServerVehicleId": -1170674276,
-  "TopSpeedKph": 280,
   "TorqueNm": 524,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "52.0/48.0",

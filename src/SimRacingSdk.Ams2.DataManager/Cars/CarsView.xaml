@@ -232,14 +232,6 @@
                                       IsEditable="True"
                                       ItemsSource="{Binding DataContext.Suggestions.Transmissions, RelativeSource={RelativeSource AncestorType=UserControl}}"
                                       Text="{Binding Transmission, UpdateSourceTrigger=PropertyChanged}" />
-                            <Label Grid.Row="3"
-                                   Grid.Column="4"
-                                   Content="Differential" />
-                            <ComboBox Grid.Row="3"
-                                      Grid.Column="5"
-                                      IsEditable="True"
-                                      ItemsSource="{Binding DataContext.Suggestions.Differentials, RelativeSource={RelativeSource AncestorType=UserControl}}"
-                                      Text="{Binding Differential, UpdateSourceTrigger=PropertyChanged}" />
 
                             <Label Grid.Row="4"
                                    Grid.Column="0"
@@ -253,12 +245,6 @@
                             <TextBox Grid.Row="4"
                                      Grid.Column="3"
                                      Text="{Binding TorqueNm, UpdateSourceTrigger=LostFocus}" />
-                            <Label Grid.Row="4"
-                                   Grid.Column="4"
-                                   Content="Top Speed (km/h)" />
-                            <TextBox Grid.Row="4"
-                                     Grid.Column="5"
-                                     Text="{Binding TopSpeedKph, UpdateSourceTrigger=LostFocus}" />
 
                             <Label Grid.Row="5"
                                    Grid.Column="0"
@@ -308,6 +294,14 @@
                                      Grid.Column="1"
                                      Text="{Binding ServerVehicleId, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
                                      ToolTip="The dedicated server's numeric vehicle id, from its /api/list/vehicles (may be negative). Results files and league tools match on it" />
+                            <CheckBox Grid.Row="7"
+                                      Grid.Column="2"
+                                      Grid.ColumnSpan="2"
+                                      Margin="10,0,0,0"
+                                      VerticalAlignment="Center"
+                                      Content="Not on Dedicated Server"
+                                      IsChecked="{Binding NotOnDedicatedServer}"
+                                      ToolTip="The dedicated server no longer lists this car, so leagues can't race it. League JSON exports leave it out" />
 
                             <Label Grid.Row="8"
                                    Grid.Column="0"

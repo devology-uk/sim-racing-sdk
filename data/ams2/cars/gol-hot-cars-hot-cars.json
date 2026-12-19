@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Hot Cars",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "FWD",
@@ -20,7 +19,6 @@
   "PowerHp": 160,
   "RawClass": "Hot Cars",
   "ServerVehicleId": 1653755268,
-  "TopSpeedKph": 210,
   "TorqueNm": 183,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "62.8/37.2",

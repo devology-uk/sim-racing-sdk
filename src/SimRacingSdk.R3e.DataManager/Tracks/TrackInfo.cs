@@ -36,11 +36,18 @@ public record TrackInfo : ICatalogEntity
     // "Track (Layout)", or just the track when its name already holds the layout ("Brands Hatch Circuit - Indy").
     public static string DefaultLayoutDisplayName(string trackName, string layoutName)
     {
-        return LayoutDisplayName.Of(trackName, layoutName);
+        return LayoutDisplayName.Of(WithoutRepeatedName(trackName), layoutName);
     }
 
     public string LayoutDisplayNameOf(TrackLayoutInfo layout)
     {
         return layout.DisplayNameOverride ?? DefaultLayoutDisplayName(this.Name, layout.Name);
+    }
+
+    // r3e-data.json names a few tracks twice ("DEKRA Lausitzring - DEKRA Lausitzring").
+    private static string WithoutRepeatedName(string trackName)
+    {
+        var parts = trackName.Split(" - ");
+        return parts.Length == 2 && parts[0] == parts[1] ? parts[0] : trackName;
     }
 }

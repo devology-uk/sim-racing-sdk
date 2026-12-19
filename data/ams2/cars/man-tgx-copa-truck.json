@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Copa Truck",
-  "Differential": "NA",
   "DisplacementL": 12.4,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 1210,
   "RawClass": "CopaTruck",
   "ServerVehicleId": -819133010,
-  "TopSpeedKph": 245,
   "TorqueNm": 3700,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "55.8/44.2",

@@ -9,6 +9,9 @@ public class AccLeagueTrackExporter : ILeagueCatalogExporter<AccTrackInfo>
     private const string Game = "ACC";
     private const string FileName = "acc-tracks.json";
 
+    // The selector tile cuts this one to "24H Nürb"; everywhere else the game shows the full name.
+    private static readonly HashSet<string> TracksShownByFullName = ["nurburgring_24h"];
+
     public LeagueExportResult Export(IReadOnlyCollection<AccTrackInfo> entities)
     {
         var tracks = entities.Select(ToLeagueTrack).ToList();
@@ -21,7 +24,7 @@ public class AccLeagueTrackExporter : ILeagueCatalogExporter<AccTrackInfo>
         return new LeagueTrack
         {
             GameLayoutId = track.TrackId,
-            DisplayName = track.ShortName,
+            DisplayName = DisplayNameOf(track),
             TrackName = track.ShortName,
             Country = track.Country,
             CountryCode = track.CountryCode,
@@ -31,5 +34,10 @@ public class AccLeagueTrackExporter : ILeagueCatalogExporter<AccTrackInfo>
             Longitude = track.Longitude,
             Extras = new Dictionary<string, object?> { ["fullName"] = track.FullName }
         };
+    }
+
+    private static string DisplayNameOf(AccTrackInfo track)
+    {
+        return TracksShownByFullName.Contains(track.TrackId) ? track.FullName : track.ShortName;
     }
 }

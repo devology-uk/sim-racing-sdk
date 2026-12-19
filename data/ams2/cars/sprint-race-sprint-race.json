@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Sprint Race",
-  "Differential": "NA",
   "DisplacementL": 3,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 265,
   "RawClass": "SprintRace",
   "ServerVehicleId": -1404228714,
-  "TopSpeedKph": 225,
   "TorqueNm": 303,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "41.6/58.4",

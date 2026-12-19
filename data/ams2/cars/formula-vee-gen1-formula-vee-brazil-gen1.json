@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Vee Brazil Gen1",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 93,
   "RawClass": "F-Vee",
   "ServerVehicleId": -2140090167,
-  "TopSpeedKph": 190,
   "TorqueNm": 159,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "45.2/54.8",

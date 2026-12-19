@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "G40Cup",
-  "Differential": "NA",
   "DisplacementL": 1.8,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 142,
   "RawClass": "G40Cup",
   "ServerVehicleId": -751207847,
-  "TopSpeedKph": 210,
   "TorqueNm": 176,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "52.0/48.0",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Hypercars",
-  "Differential": "NA",
   "DisplacementL": 6.5,
   "DlcPack": "Lamborghini Dream Pack Pt1",
   "Driveline": "4WD",
@@ -20,7 +19,6 @@
   "PowerHp": 740,
   "RawClass": "Hypercars",
   "ServerVehicleId": 1564669712,
-  "TopSpeedKph": 345,
   "TorqueNm": 690,
   "Transmission": "7 Speed Sequential",
   "WeightDistribution": "43.0/57.0",

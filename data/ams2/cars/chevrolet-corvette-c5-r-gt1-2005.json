@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT1 2005",
-  "Differential": "NA",
   "DisplacementL": 7,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 584,
   "RawClass": "GT1_05",
   "ServerVehicleId": -957838629,
-  "TopSpeedKph": 322,
   "TorqueNm": 833,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "50.0/50.0",

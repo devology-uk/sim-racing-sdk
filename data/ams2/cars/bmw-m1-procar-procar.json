@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Procar",
-  "Differential": "NA",
   "DisplacementL": 3.45,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 419,
   "RawClass": "Procar",
   "ServerVehicleId": 1368036017,
-  "TopSpeedKph": 285,
   "TorqueNm": 485,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "43.6/56.4",

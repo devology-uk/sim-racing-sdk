@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "DPI",
-  "Differential": "NA",
   "DisplacementL": 5.5,
   "DlcPack": "Racin´ USA Expansion Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 582,
   "RawClass": "DPI",
   "ServerVehicleId": 912279169,
-  "TopSpeedKph": 311,
   "TorqueNm": 620,
   "Transmission": "6 Speed H-Pattern",
   "WeightDistribution": "45.4/54.6",

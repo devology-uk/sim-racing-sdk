@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Ultimate Hybrid Gen1",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 960,
   "RawClass": "F-Ultimate_Gen1",
   "ServerVehicleId": 1971065697,
-  "TopSpeedKph": 349,
   "TorqueNm": 640,
   "Transmission": "8 Speed Sequential",
   "WeightDistribution": "46.2/53.8",

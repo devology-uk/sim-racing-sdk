@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Stock USA Gen3",
-  "Differential": "NA",
   "DisplacementL": 5.86,
   "DlcPack": "Racin´ USA Expansion Pack Bonus Pack",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 677,
   "RawClass": "Stock_USA_Gen3",
   "ServerVehicleId": -1199329799,
-  "TopSpeedKph": 393,
   "TorqueNm": 716,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "51.4/48.6",

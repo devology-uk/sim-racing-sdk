@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Stock Car 99",
-  "Differential": "NA",
   "DisplacementL": 4.1,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 338,
   "RawClass": "StockCar99",
   "ServerVehicleId": -371227432,
-  "TopSpeedKph": 245,
   "TorqueNm": 478,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "54.0/46.0",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula V8 Gen1",
-  "Differential": "NA",
   "DisplacementL": 2.4,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 726,
   "RawClass": "F-V8_Gen1",
   "ServerVehicleId": -1260391192,
-  "TopSpeedKph": 325,
   "TorqueNm": 305,
   "Transmission": "7 Speed Sequential",
   "WeightDistribution": "48.0/52.0",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Caterham Academy",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 121,
   "RawClass": "Cat_Academy",
   "ServerVehicleId": -950775810,
-  "TopSpeedKph": 188,
   "TorqueNm": 158,
   "Transmission": "5 Speed Sequential",
   "WeightDistribution": "47.8/52.2",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Vintage Cars - Tier 2",
-  "Differential": "NA",
   "DisplacementL": 1.1,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 95,
   "RawClass": "TC60S2",
   "ServerVehicleId": -830134672,
-  "TopSpeedKph": 180,
   "TorqueNm": 102,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "42.0/58.0",

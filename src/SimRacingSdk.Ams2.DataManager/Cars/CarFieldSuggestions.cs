@@ -7,7 +7,6 @@ public class CarFieldSuggestions
 {
     public CarFieldSuggestions(IReadOnlyCollection<CarInfo> cars)
     {
-        this.Differentials = DistinctValues.Of(cars, car => car.Differential);
         this.DlcPacks = DistinctValues.Of(cars, car => car.DlcPack);
         this.Drivelines = DistinctValues.Of(cars, car => car.Driveline);
         this.Electronics = DistinctValues.Of(cars, car => car.Electronics);
@@ -17,7 +16,6 @@ public class CarFieldSuggestions
         this.Transmissions = DistinctValues.Of(cars, car => car.Transmission);
     }
 
-    public IReadOnlyList<string> Differentials { get; }
     public IReadOnlyList<string> DlcPacks { get; }
     public IReadOnlyList<string> Drivelines { get; }
     public IReadOnlyList<string> Electronics { get; }

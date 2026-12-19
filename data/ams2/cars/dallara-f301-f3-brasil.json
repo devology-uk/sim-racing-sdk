@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "F3 Brasil",
-  "Differential": "NA",
   "DisplacementL": 2.3,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 260,
   "RawClass": "F-3",
   "ServerVehicleId": 428770333,
-  "TopSpeedKph": 270,
   "TorqueNm": 291,
   "Transmission": "5 Speed Sequential",
   "WeightDistribution": "44.0/56.0",

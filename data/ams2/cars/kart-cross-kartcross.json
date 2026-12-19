@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Kartcross",
-  "Differential": "NA",
   "DisplacementL": 0.6,
   "DlcPack": "Adrenaline Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 133,
   "RawClass": "Kartcross",
   "ServerVehicleId": -1084561430,
-  "TopSpeedKph": 148,
   "TorqueNm": 90,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "48.0/52.0",

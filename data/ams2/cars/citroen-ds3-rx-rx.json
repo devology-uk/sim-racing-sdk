@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "RX",
-  "Differential": "NA",
   "DisplacementL": 2,
   "DlcPack": null,
   "Driveline": "4WD",
@@ -20,7 +19,6 @@
   "PowerHp": 595,
   "RawClass": "RX",
   "ServerVehicleId": -983006067,
-  "TopSpeedKph": 220,
   "TorqueNm": 920,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "52.0/48.0",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "F-Hitech Gen2",
-  "Differential": "NA",
   "DisplacementL": 3.5,
   "DlcPack": "Formula HiTech",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 707,
   "RawClass": "F-Hitech_Gen2",
   "ServerVehicleId": -873293860,
-  "TopSpeedKph": 328,
   "TorqueNm": 386,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "42.8/57.2",

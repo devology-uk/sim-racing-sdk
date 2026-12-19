@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Opala 86",
-  "Differential": "NA",
   "DisplacementL": 4.1,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 248,
   "RawClass": "Opala86",
   "ServerVehicleId": 245459304,
-  "TopSpeedKph": 225,
   "TorqueNm": 381,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "54.2/45.8",

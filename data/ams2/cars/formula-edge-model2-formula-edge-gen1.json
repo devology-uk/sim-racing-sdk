@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Edge Gen1",
-  "Differential": "NA",
   "DisplacementL": 3.0,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 670,
   "RawClass": "FE-G1",
   "ServerVehicleId": 1758947754,
-  "TopSpeedKph": 141,
   "TorqueNm": 310,
   "Transmission": "7 Speed Sequential",
   "WeightDistribution": "45.0/55.0",

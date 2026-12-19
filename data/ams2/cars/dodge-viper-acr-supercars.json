@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Supercars",
-  "Differential": "NA",
   "DisplacementL": 8.4,
   "DlcPack": "Supercars Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 643,
   "RawClass": "Supercars",
   "ServerVehicleId": -1835337441,
-  "TopSpeedKph": 310,
   "TorqueNm": 809,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "49.8/50.2",

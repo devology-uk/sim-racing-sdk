@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Stock Car Pro Series 2024",
-  "Differential": "NA",
   "DisplacementL": 6.8,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 473,
   "RawClass": "StockCarV8_2024",
   "ServerVehicleId": -959185748,
-  "TopSpeedKph": 275,
   "TorqueNm": 464,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "50.5/49.5",

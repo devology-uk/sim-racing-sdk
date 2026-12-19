@@ -10,7 +10,6 @@ public record CarInfo : ICatalogEntity
     public string? Ams2CarId { get; init; }
 
     public required string Class { get; init; }
-    public required string Differential { get; init; }
     public required double DisplacementL { get; init; }
 
     // Set only when the game shows the car differently from DefaultDisplayName.
@@ -37,6 +36,10 @@ public record CarInfo : ICatalogEntity
     // " - Low Downforce" (see FindByRawVehicleName).
     public required string Model { get; init; }
 
+    // Set for a car the dedicated server no longer lists (AMS2 1.7 dropped six). League exports leave it out.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public bool NotOnDedicatedServer { get; init; }
+
     public required double PowerHp { get; init; }
 
     // AMS2's internal class name, as shared memory and the dedicated server report it (e.g. "GT3_Gen2").
@@ -47,7 +50,6 @@ public record CarInfo : ICatalogEntity
     // Unique per car, unlike Model: the LMP2 Gen 1 and Gen 2 cars share a Model but not this id. Null until captured.
     public int? ServerVehicleId { get; init; }
 
-    public required int TopSpeedKph { get; init; }
     public required double TorqueNm { get; init; }
     public required string Transmission { get; init; }
 

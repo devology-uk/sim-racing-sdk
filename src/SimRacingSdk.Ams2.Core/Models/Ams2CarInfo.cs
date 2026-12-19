@@ -13,7 +13,6 @@ public record Ams2CarInfo
     }
 
     public string Class { get; set; }
-    public string Differential { get; set; }
     public double DisplacementL { get; set; }
 
     // What the player sees in the game: the Data Manager's display name rule, or its override.
@@ -39,7 +38,6 @@ public record Ams2CarInfo
     public string RawClass { get; set; }
 
     public int? ServerVehicleId { get; set; }
-    public int TopSpeedKph { get; set; }
     public double TorqueNm { get; set; }
     public string Transmission { get; set; }
     public string WeightDistribution { get; set; }

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Retro Gen3",
-  "Differential": "NA",
   "DisplacementL": 1.5,
   "DlcPack": "Brazilian Racing Legends Pack",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 910,
   "RawClass": "F-Retro_Gen3",
   "ServerVehicleId": 280856873,
-  "TopSpeedKph": 345,
   "TorqueNm": 780,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "32.6/67.4",

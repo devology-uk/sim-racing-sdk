@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Super Trofeo",
-  "Differential": "NA",
   "DisplacementL": 5.2,
   "DlcPack": "Lamborghini Dream Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 620,
   "RawClass": "Super Trofeo",
   "ServerVehicleId": -1685046747,
-  "TopSpeedKph": 284,
   "TorqueNm": 568,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "44.4/55.6",

@@ -12,9 +12,6 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string carClass = string.Empty;
 
     [ObservableProperty]
-    private string differential = string.Empty;
-
-    [ObservableProperty]
     private double displacementL;
 
     [ObservableProperty]
@@ -64,6 +61,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string model = string.Empty;
 
     [ObservableProperty]
+    private bool notOnDedicatedServer;
+
+    [ObservableProperty]
     private double powerHp;
 
     [ObservableProperty]
@@ -71,9 +71,6 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
 
     [ObservableProperty]
     private int? serverVehicleId;
-
-    [ObservableProperty]
-    private int topSpeedKph;
 
     [ObservableProperty]
     private double torqueNm;
@@ -97,7 +94,6 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.DisplayNameOverride = car?.DisplayNameOverride;
         this.Ams2CarId = car?.Ams2CarId;
         this.CarClass = car?.Class ?? string.Empty;
-        this.Differential = car?.Differential ?? string.Empty;
         this.DisplacementL = car?.DisplacementL ?? 0;
         this.DlcPack = car?.DlcPack;
         this.Driveline = car?.Driveline ?? string.Empty;
@@ -113,10 +109,10 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.HasPitSpeedLimiter = car?.HasPitSpeedLimiter ?? false;
         this.Manufacturer = car?.Manufacturer ?? string.Empty;
         this.Model = car?.Model ?? string.Empty;
+        this.NotOnDedicatedServer = car?.NotOnDedicatedServer ?? false;
         this.PowerHp = car?.PowerHp ?? 0;
         this.RawClass = car?.RawClass;
         this.ServerVehicleId = car?.ServerVehicleId;
-        this.TopSpeedKph = car?.TopSpeedKph ?? 0;
         this.TorqueNm = car?.TorqueNm ?? 0;
         this.Transmission = car?.Transmission ?? string.Empty;
         this.WeightDistribution = car?.WeightDistribution ?? string.Empty;
@@ -136,7 +132,6 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             DisplayNameOverride = this.DisplayNameOverrideOrNull(),
             Ams2CarId = NullIfBlank(this.Ams2CarId),
             Class = this.CarClass,
-            Differential = this.Differential,
             DisplacementL = this.DisplacementL,
             DlcPack = NullIfBlank(this.DlcPack),
             Driveline = this.Driveline,
@@ -152,10 +147,10 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             HasPitSpeedLimiter = this.HasPitSpeedLimiter,
             Manufacturer = this.Manufacturer,
             Model = this.Model,
+            NotOnDedicatedServer = this.NotOnDedicatedServer,
             PowerHp = this.PowerHp,
             RawClass = NullIfBlank(this.RawClass),
             ServerVehicleId = this.ServerVehicleId,
-            TopSpeedKph = this.TopSpeedKph,
             TorqueNm = this.TorqueNm,
             Transmission = this.Transmission,
             WeightDistribution = this.WeightDistribution,

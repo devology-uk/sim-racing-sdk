@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Maserati Trofeo 2005",
-  "Differential": "NA",
   "DisplacementL": 4.2,
   "DlcPack": "Historical Endurance Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 416,
   "RawClass": "Trofeo_2005",
   "ServerVehicleId": -896466442,
-  "TopSpeedKph": 393,
   "TorqueNm": 460,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "51.8/48.2",

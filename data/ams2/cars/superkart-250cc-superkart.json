@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Superkart",
-  "Differential": "NA",
   "DisplacementL": 0.25,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 93,
   "RawClass": "SuperKart",
   "ServerVehicleId": 306371028,
-  "TopSpeedKph": 240,
   "TorqueNm": 53,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "39.2/60.8",

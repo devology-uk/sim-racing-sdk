@@ -188,16 +188,6 @@
                        HorizontalAlignment="Left" />
 
                 <Label Grid.Column="2"
-                       Grid.Row="1"
-                       Content="Top Speed (KPH)"
-                       HorizontalAlignment="Left"
-                       FontWeight="SemiBold" />
-                <Label Grid.Column="3"
-                       Grid.Row="1"
-                       Content="{Binding TopSpeedKph}"
-                       HorizontalAlignment="Left" />
-
-                <Label Grid.Column="2"
                        Grid.Row="4"
                        Content="Weight (KG)"
                        HorizontalAlignment="Left"

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Copa Classic FL",
-  "Differential": "NA",
   "DisplacementL": 4.1,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 212,
   "RawClass": "CopaClassicFL",
   "ServerVehicleId": -609305506,
-  "TopSpeedKph": 235,
   "TorqueNm": 319,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "54.2/45.8",

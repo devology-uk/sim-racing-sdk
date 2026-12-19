@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT1 2005",
-  "Differential": "NA",
   "DisplacementL": 6,
   "DlcPack": "Lamborghini Dream Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 593,
   "RawClass": "GT1_05",
   "ServerVehicleId": 1380008006,
-  "TopSpeedKph": 307,
   "TorqueNm": 705,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "44.0/56.0",

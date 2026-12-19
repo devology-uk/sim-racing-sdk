@@ -41,7 +41,6 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
         }
 
         assignments.Add($"Class = {Text(car.Class)}");
-        assignments.Add($"Differential = {Text(car.Differential)}");
         assignments.Add($"DisplacementL = {Number(car.DisplacementL)}");
         assignments.Add($"DisplayName = {Text(car.DisplayName)}");
         if(car.DlcPack is not null)
@@ -73,7 +72,6 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
             assignments.Add($"ServerVehicleId = {car.ServerVehicleId}");
         }
 
-        assignments.Add($"TopSpeedKph = {car.TopSpeedKph}");
         assignments.Add($"TorqueNm = {Number(car.TorqueNm)}");
         assignments.Add($"Transmission = {Text(car.Transmission)}");
         assignments.Add($"WeightDistribution = {Text(car.WeightDistribution)}");
@@ -121,7 +119,6 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                    }
 
                    public string Class { get; set; }
-                   public string Differential { get; set; }
                    public double DisplacementL { get; set; }
 
                    // What the player sees in the game: the Data Manager's display name rule, or its override.
@@ -147,7 +144,6 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string RawClass { get; set; }
 
                    public int? ServerVehicleId { get; set; }
-                   public int TopSpeedKph { get; set; }
                    public double TorqueNm { get; set; }
                    public string Transmission { get; set; }
                    public string WeightDistribution { get; set; }

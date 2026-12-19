@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Group A",
-  "Differential": "NA",
   "DisplacementL": 3.56,
   "DlcPack": null,
   "Driveline": "4WD",
@@ -20,7 +19,6 @@
   "PowerHp": 445,
   "RawClass": "Group A",
   "ServerVehicleId": -340376700,
-  "TopSpeedKph": 280,
   "TorqueNm": 389,
   "Transmission": "6 Speed H-Pattern",
   "WeightDistribution": "50.6/49.4",

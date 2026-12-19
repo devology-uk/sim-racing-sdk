@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Copa Uno",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "FWD",
@@ -20,7 +19,6 @@
   "PowerHp": 120,
   "RawClass": "CopaUno",
   "ServerVehicleId": -844211966,
-  "TopSpeedKph": 190,
   "TorqueNm": 175,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "61.8/38.2",

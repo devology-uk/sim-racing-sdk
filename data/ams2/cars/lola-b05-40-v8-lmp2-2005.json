@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "LMP2 2005",
-  "Differential": "NA",
   "DisplacementL": 3.4,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 548,
   "RawClass": "LMP2_05",
   "ServerVehicleId": -1575210468,
-  "TopSpeedKph": 300,
   "TorqueNm": 460,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "44.0/56.0",

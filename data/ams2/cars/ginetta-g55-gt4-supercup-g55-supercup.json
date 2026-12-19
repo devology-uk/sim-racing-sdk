@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "G55 Supercup",
-  "Differential": "NA",
   "DisplacementL": 3.7,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 370,
   "RawClass": "G55Supercup",
   "ServerVehicleId": 2091910841,
-  "TopSpeedKph": 260,
   "TorqueNm": 464,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "52.0/48.0",

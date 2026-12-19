@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Caterham Superlight",
-  "Differential": "NA",
   "DisplacementL": 2.0,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 177,
   "RawClass": "Cat_Superlight",
   "ServerVehicleId": -1660644383,
-  "TopSpeedKph": 215,
   "TorqueNm": 175,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "48.0/52.0",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "P4",
-  "Differential": "NA",
   "DisplacementL": 2,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 311,
   "RawClass": "P4",
   "ServerVehicleId": -181636428,
-  "TopSpeedKph": 250,
   "TorqueNm": 349,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "47.0/53.0",

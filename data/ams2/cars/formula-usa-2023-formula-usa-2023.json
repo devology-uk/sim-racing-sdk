@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula USA 2023",
-  "Differential": "NA",
   "DisplacementL": 2.2,
   "DlcPack": "Racin´ USA Expansion Pack Pt3",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 685,
   "RawClass": "F-USA_2023",
   "ServerVehicleId": -360792512,
-  "TopSpeedKph": 315,
   "TorqueNm": 430,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "42.3/57.7",

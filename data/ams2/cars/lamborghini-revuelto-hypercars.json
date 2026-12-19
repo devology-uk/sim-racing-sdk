@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Hypercars",
-  "Differential": "NA",
   "DisplacementL": 5.4,
   "DlcPack": null,
   "Driveline": "4WD",
@@ -20,7 +19,6 @@
   "PowerHp": 650,
   "RawClass": "Hypercars",
   "ServerVehicleId": 1656093112,
-  "TopSpeedKph": 360,
   "TorqueNm": 901,
   "Transmission": "8 Speed Sequential",
   "WeightDistribution": "44.0/56.0",

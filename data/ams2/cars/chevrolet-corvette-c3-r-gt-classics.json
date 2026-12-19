@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT Classics",
-  "Differential": "NA",
   "DisplacementL": 7,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 504,
   "RawClass": "TC70S",
   "ServerVehicleId": 1965836946,
-  "TopSpeedKph": 293,
   "TorqueNm": 698,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "49.2/50.8",

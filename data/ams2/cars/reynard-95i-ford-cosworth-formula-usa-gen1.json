@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula USA Gen1",
-  "Differential": "NA",
   "DisplacementL": 2.65,
   "DlcPack": "Racin´ USA Expansion Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 810,
   "RawClass": "F-USA_Gen1",
   "ServerVehicleId": -794072085,
-  "TopSpeedKph": 325,
   "TorqueNm": 424,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "46.0/54.0",

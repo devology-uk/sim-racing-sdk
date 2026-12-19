@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula V10 Gen2",
-  "Differential": "NA",
   "DisplacementL": 3,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 816,
   "RawClass": "F-V10_Gen2",
   "ServerVehicleId": 523915852,
-  "TopSpeedKph": 340,
   "TorqueNm": 331,
   "Transmission": "7 Speed Sequential",
   "WeightDistribution": "48.0/52.0",

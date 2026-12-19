@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Kart Rental",
-  "Differential": "NA",
   "DisplacementL": 0.39,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 12,
   "RawClass": "KartRental",
   "ServerVehicleId": -2116593279,
-  "TopSpeedKph": 100,
   "TorqueNm": 25,
   "Transmission": "1 Speed Sequential",
   "WeightDistribution": "42.4/57.6",

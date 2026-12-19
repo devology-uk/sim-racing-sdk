@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "LMP1 2005",
-  "Differential": "NA",
   "DisplacementL": 3.6,
   "DlcPack": "Historical Endurance Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 548,
   "RawClass": "LMP1_05",
   "ServerVehicleId": 1466312296,
-  "TopSpeedKph": 349,
   "TorqueNm": 675,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "43.8/56.2",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GTE",
-  "Differential": "NA",
   "DisplacementL": 3.98,
   "DlcPack": "Racin´ USA Expansion Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 551,
   "RawClass": "GTE",
   "ServerVehicleId": 901145560,
-  "TopSpeedKph": 285,
   "TorqueNm": 693,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "51.0/49.0",

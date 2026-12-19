@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT3",
-  "Differential": "NA",
   "DisplacementL": 3.8,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 542,
   "RawClass": "GT3",
   "ServerVehicleId": -1416203489,
-  "TopSpeedKph": 295,
   "TorqueNm": 649,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "54.0/46.0",

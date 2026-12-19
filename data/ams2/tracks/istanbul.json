@@ -1,0 +1,23 @@
+{
+  "AltitudeM": 120,
+  "Country": "Turkey",
+  "CountryCode": "TUR",
+  "FullName": "Istanbul Park",
+  "Latitude": 40.9517,
+  "Layouts": [
+    {
+      "Ams2TrackId": "Istanbul_GP",
+      "Corners": 14,
+      "DlcPack": null,
+      "Grade": "Grade 1",
+      "LengthM": 5338,
+      "MaxGridSize": 48,
+      "Name": "Istanbul Park GP",
+      "ServerTrackId": 907167774,
+      "TrackType": "Circuit"
+    }
+  ],
+  "Longitude": 29.405,
+  "RawTrackLocations": [],
+  "ShortName": "Istanbul"
+}

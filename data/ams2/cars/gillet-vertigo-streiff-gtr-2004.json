@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GTR 2004",
-  "Differential": "NA",
   "DisplacementL": 3,
   "DlcPack": "Historical Endurance Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 374,
   "RawClass": "GTR_04",
   "ServerVehicleId": -1807987305,
-  "TopSpeedKph": 260,
   "TorqueNm": 422,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "50.8/49.2",

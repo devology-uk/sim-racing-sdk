@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Dirt",
-  "Differential": "NA",
   "DisplacementL": 1.8,
   "DlcPack": "Adrenaline Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 84,
   "RawClass": "F-Dirt",
   "ServerVehicleId": -354497004,
-  "TopSpeedKph": 141,
   "TorqueNm": 144,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "46.0/54.0",

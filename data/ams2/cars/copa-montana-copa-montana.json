@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Copa Montana",
-  "Differential": "NA",
   "DisplacementL": 5.7,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 369,
   "RawClass": "Montana",
   "ServerVehicleId": 979672157,
-  "TopSpeedKph": 245,
   "TorqueNm": 499,
   "Transmission": "5 Speed Sequential",
   "WeightDistribution": "50.6/49.4",

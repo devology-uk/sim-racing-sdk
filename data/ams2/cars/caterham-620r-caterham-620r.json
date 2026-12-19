@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Caterham 620R",
-  "Differential": "NA",
   "DisplacementL": 2.0,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 300,
   "RawClass": "Cat620R",
   "ServerVehicleId": 1864701845,
-  "TopSpeedKph": 262,
   "TorqueNm": 282,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "48.0/52.0",

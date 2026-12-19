@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Hypercars",
-  "Differential": "NA",
   "DisplacementL": 4,
   "DlcPack": "Supercars Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 815,
   "RawClass": "Hypercars",
   "ServerVehicleId": -975958992,
-  "TopSpeedKph": 328,
   "TorqueNm": 825,
   "Transmission": "7 Speed Sequential",
   "WeightDistribution": "42.0/58.0",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Opala 79",
-  "Differential": "NA",
   "DisplacementL": 4.1,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 173,
   "RawClass": "Opala79",
   "ServerVehicleId": -1201567586,
-  "TopSpeedKph": 220,
   "TorqueNm": 297,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "55.0/45.0",

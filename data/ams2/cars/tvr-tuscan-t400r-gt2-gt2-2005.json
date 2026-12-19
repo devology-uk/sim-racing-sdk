@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT2 2005",
-  "Differential": "NA",
   "DisplacementL": 4,
   "DlcPack": "Historical Endurance Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 398,
   "RawClass": "GT2_05",
   "ServerVehicleId": 1475475090,
-  "TopSpeedKph": 300,
   "TorqueNm": 431,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "50.2/49.8",

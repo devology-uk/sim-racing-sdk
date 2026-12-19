@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Classic Gen1",
-  "Differential": "NA",
   "DisplacementL": 1.49,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 1300,
   "RawClass": "F-Classic_Gen1",
   "ServerVehicleId": -1819510420,
-  "TopSpeedKph": 397,
   "TorqueNm": 820,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "41.8/58.2",

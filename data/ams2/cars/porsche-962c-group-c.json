@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Group C",
-  "Differential": "NA",
   "DisplacementL": 2.99,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 710,
   "RawClass": "Group C",
   "ServerVehicleId": 957632269,
-  "TopSpeedKph": 345,
   "TorqueNm": 677,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "42.0/58.0",

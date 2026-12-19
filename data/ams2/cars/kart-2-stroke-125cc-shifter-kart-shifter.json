@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Kart Shifter",
-  "Differential": "NA",
   "DisplacementL": 0.13,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 34,
   "RawClass": "KartShifter",
   "ServerVehicleId": -739789710,
-  "TopSpeedKph": 140,
   "TorqueNm": 22,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "42.2/57.8",

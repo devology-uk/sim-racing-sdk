@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Trainer",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 113,
   "RawClass": "F-Trainer",
   "ServerVehicleId": 575788923,
-  "TopSpeedKph": 225,
   "TorqueNm": 158,
   "Transmission": "4 Speed H-Pattern",
   "WeightDistribution": "45.0/55.0",

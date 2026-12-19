@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "TSI Cup",
-  "Differential": "NA",
   "DisplacementL": 1,
   "DlcPack": null,
   "Driveline": "FWD",
@@ -20,7 +19,6 @@
   "PowerHp": 128,
   "RawClass": "TSICup",
   "ServerVehicleId": -1137512839,
-  "TopSpeedKph": 190,
   "TorqueNm": 235,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "53.0/47.0",

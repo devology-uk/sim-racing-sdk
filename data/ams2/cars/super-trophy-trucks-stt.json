@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "STT",
-  "Differential": "NA",
   "DisplacementL": 6.8,
   "DlcPack": "Adrenaline Pack Pt2",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 634,
   "RawClass": "STT",
   "ServerVehicleId": -2038590707,
-  "TopSpeedKph": 235,
   "TorqueNm": 679,
   "Transmission": "3 Speed Sequential",
   "WeightDistribution": "53.2/46.8",

@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Street",
-  "Differential": "NA",
   "DisplacementL": 6.2,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 446,
   "RawClass": "Street",
   "ServerVehicleId": -2123166417,
-  "TopSpeedKph": 285,
   "TorqueNm": 596,
   "Transmission": "6 Speed H-Pattern",
   "WeightDistribution": "56.5/43.5",

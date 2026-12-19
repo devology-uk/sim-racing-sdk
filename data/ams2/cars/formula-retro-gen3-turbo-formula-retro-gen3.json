@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Formula Retro Gen3",
-  "Differential": "NA",
   "DisplacementL": 1.5,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 830,
   "RawClass": "F-Retro_Gen3",
   "ServerVehicleId": 1408558396,
-  "TopSpeedKph": 355,
   "TorqueNm": 565,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "40.0/60.0",

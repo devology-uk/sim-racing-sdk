@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Mini JCW UK",
-  "Differential": "NA",
   "DisplacementL": 2,
   "DlcPack": null,
   "Driveline": "FWD",
@@ -20,7 +19,6 @@
   "PowerHp": 278,
   "RawClass": "MiniChallenge",
   "ServerVehicleId": 1818602836,
-  "TopSpeedKph": 260,
   "TorqueNm": 351,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "61.0/39.0",

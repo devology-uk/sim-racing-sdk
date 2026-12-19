@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "LMP2 Gen2",
-  "Differential": "NA",
   "DisplacementL": 4.2,
   "DisplayNameOverride": "Oreca 07 (LMP2 Gen2)",
   "DlcPack": "Endurance Pack Pt2",
@@ -21,7 +20,6 @@
   "PowerHp": 526,
   "RawClass": "LMP2",
   "ServerVehicleId": -484149203,
-  "TopSpeedKph": 312,
   "TorqueNm": 529,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "45.2/54.8",

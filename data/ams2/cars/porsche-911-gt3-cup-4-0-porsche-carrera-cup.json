@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Porsche Carrera Cup",
-  "Differential": "NA",
   "DisplacementL": 4,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 462,
   "RawClass": "Carrera Cup",
   "ServerVehicleId": -109705417,
-  "TopSpeedKph": 290,
   "TorqueNm": 467,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "40.6/59.4",

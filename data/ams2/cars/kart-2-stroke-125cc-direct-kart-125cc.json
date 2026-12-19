@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Kart 125cc",
-  "Differential": "NA",
   "DisplacementL": 0.13,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 32,
   "RawClass": "Kart125cc",
   "ServerVehicleId": 844159614,
-  "TopSpeedKph": 123,
   "TorqueNm": 21,
   "Transmission": "1 Speed Sequential",
   "WeightDistribution": "43.2/56.8",

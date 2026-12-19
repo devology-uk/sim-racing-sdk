@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT5",
-  "Differential": "NA",
   "DisplacementL": 1.6,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 173,
   "RawClass": "GT5",
   "ServerVehicleId": -93205368,
-  "TopSpeedKph": 215,
   "TorqueNm": 237,
   "Transmission": "5 Speed H-Pattern",
   "WeightDistribution": "48.0/52.0",

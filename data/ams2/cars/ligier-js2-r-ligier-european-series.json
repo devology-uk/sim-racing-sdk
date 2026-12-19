@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "Ligier European Series",
-  "Differential": "NA",
   "DisplacementL": 3.7,
   "DlcPack": "Endurance Pack Pt3",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 352,
   "RawClass": "LES_2025",
   "ServerVehicleId": 1561601348,
-  "TopSpeedKph": 260,
   "TorqueNm": 444,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "48.0/52.0",

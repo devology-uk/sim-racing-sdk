@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT4",
-  "Differential": "NA",
   "DisplacementL": 3,
   "DlcPack": null,
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 463,
   "RawClass": "GT4",
   "ServerVehicleId": -1966031044,
-  "TopSpeedKph": 273,
   "TorqueNm": 633,
   "Transmission": "7 Speed Sequential",
   "WeightDistribution": "50.8/49.2",

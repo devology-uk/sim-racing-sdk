@@ -1,7 +1,6 @@
 {
   "Ams2CarId": null,
   "Class": "GT3 Gen2",
-  "Differential": "NA",
   "DisplacementL": 5.2,
   "DlcPack": "Lamborghini Dream Pack Pt1",
   "Driveline": "RWD",
@@ -20,7 +19,6 @@
   "PowerHp": 565,
   "RawClass": "GT3_Gen2",
   "ServerVehicleId": -1655460260,
-  "TopSpeedKph": 300,
   "TorqueNm": 528,
   "Transmission": "6 Speed Sequential",
   "WeightDistribution": "45.4/54.6",
