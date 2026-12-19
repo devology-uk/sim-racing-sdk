@@ -314,38 +314,24 @@
                         <StackPanel Orientation="Horizontal">
                             <Button Content="Generate Core Provider"
                                     Command="{Binding GenerateCoreProviderCommand}"
-                                    Padding="10,4"
-                                    Margin="0,0,15,0"
+                                    Style="{StaticResource ActionButtonStyle}"
                                     ToolTip="Regenerates SimRacingSdk.Ams2.Core's track models, interface and provider from every track saved here" />
-                            <TextBlock Text="{Binding GenerateStatusMessage}"
-                                       VerticalAlignment="Center"
-                                       TextWrapping="Wrap" />
-                        </StackPanel>
-
-                        <StackPanel Orientation="Horizontal"
-                                    Margin="0,8,0,0">
                             <Button Content="Export CSV"
                                     Command="{Binding ExportCsvCommand}"
-                                    Padding="10,4"
-                                    Margin="0,0,15,0"
+                                    Style="{StaticResource ActionButtonStyle}"
                                     ToolTip="Writes every track saved here to ams2-tracks.csv and ams2-track-layouts.csv in Documents, for the website's track import" />
-                            <TextBlock Text="{Binding ExportStatusMessage}"
-                                       VerticalAlignment="Center"
-                                       TextWrapping="Wrap" />
+                            <Button Content="Export League JSON"
+                                    Command="{Binding ExportLeagueJsonCommand}"
+                                    Style="{StaticResource ActionButtonStyle}"
+                                    ToolTip="Writes every layout saved here to ams2-tracks.json in Documents, for accleaguetools. Nothing is written if a layout has no Server Track Id or two share one" />
                         </StackPanel>
 
-                        <DockPanel Margin="0,8,0,0">
-                            <Button Content="Export League JSON"
-                                    DockPanel.Dock="Left"
-                                    VerticalAlignment="Top"
-                                    Command="{Binding ExportLeagueJsonCommand}"
-                                    Padding="10,4"
-                                    Margin="0,0,15,0"
-                                    ToolTip="Writes every layout saved here to ams2-tracks.json in Documents, for accleaguetools. Nothing is written if a layout has no Server Track Id or two share one" />
-                            <TextBlock Text="{Binding LeagueExportStatusMessage}"
-                                       VerticalAlignment="Center"
-                                       TextWrapping="Wrap" />
-                        </DockPanel>
+                        <TextBlock Text="{Binding GenerateStatusMessage}"
+                                   Style="{StaticResource ActionStatusTextStyle}" />
+                        <TextBlock Text="{Binding ExportStatusMessage}"
+                                   Style="{StaticResource ActionStatusTextStyle}" />
+                        <TextBlock Text="{Binding LeagueExportStatusMessage}"
+                                   Style="{StaticResource ActionStatusTextStyle}" />
                     </StackPanel>
                 </ScrollViewer>
             </GroupBox>

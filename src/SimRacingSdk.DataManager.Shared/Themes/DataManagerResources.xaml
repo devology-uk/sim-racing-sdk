@@ -7,4 +7,32 @@
     <cvt:CarManufacturerImageSourceConverter x:Key="CarManufacturerImageSourceConverter" />
     <cvt:FlagImageSourceConverter x:Key="FlagImageSourceConverter" />
     <cvt:EnumToBooleanConverter x:Key="EnumToBooleanConverter" />
+
+    <Style x:Key="ActionButtonStyle"
+           TargetType="Button">
+        <Setter Property="Padding"
+                Value="10,4" />
+        <Setter Property="Margin"
+                Value="0,0,10,0" />
+    </Style>
+
+    <Style x:Key="ActionStatusTextStyle"
+           TargetType="TextBlock">
+        <Setter Property="Margin"
+                Value="0,8,0,0" />
+        <Setter Property="TextWrapping"
+                Value="Wrap" />
+        <Style.Triggers>
+            <Trigger Property="Text"
+                     Value="">
+                <Setter Property="Visibility"
+                        Value="Collapsed" />
+            </Trigger>
+            <Trigger Property="Text"
+                     Value="{x:Null}">
+                <Setter Property="Visibility"
+                        Value="Collapsed" />
+            </Trigger>
+        </Style.Triggers>
+    </Style>
 </ResourceDictionary>

@@ -240,25 +240,18 @@
                     <StackPanel Orientation="Horizontal">
                         <Button Content="Generate Core Provider"
                                 Command="{Binding GenerateCoreProviderCommand}"
-                                Padding="10,4"
-                                Margin="0,0,15,0"
+                                Style="{StaticResource ActionButtonStyle}"
                                 ToolTip="Regenerates SimRacingSdk.Lmu.Core's track models, interface and provider from every track saved here" />
-                        <TextBlock Text="{Binding GenerateStatusMessage}"
-                                   VerticalAlignment="Center"
-                                   TextWrapping="Wrap" />
-                    </StackPanel>
-
-                    <StackPanel Orientation="Horizontal"
-                                Margin="0,8,0,0">
                         <Button Content="Export CSV"
                                 Command="{Binding ExportCsvCommand}"
-                                Padding="10,4"
-                                Margin="0,0,15,0"
+                                Style="{StaticResource ActionButtonStyle}"
                                 ToolTip="Writes every track saved here to lmu-tracks.csv and lmu-track-layouts.csv in Documents, for the website's track import" />
-                        <TextBlock Text="{Binding ExportStatusMessage}"
-                                   VerticalAlignment="Center"
-                                   TextWrapping="Wrap" />
                     </StackPanel>
+
+                    <TextBlock Text="{Binding GenerateStatusMessage}"
+                               Style="{StaticResource ActionStatusTextStyle}" />
+                    <TextBlock Text="{Binding ExportStatusMessage}"
+                               Style="{StaticResource ActionStatusTextStyle}" />
                 </StackPanel>
             </GroupBox>
         </Grid>

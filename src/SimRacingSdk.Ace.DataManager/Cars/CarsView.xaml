@@ -496,38 +496,24 @@
                         <StackPanel Orientation="Horizontal">
                             <Button Content="Generate Core Provider"
                                     Command="{Binding GenerateCoreProviderCommand}"
-                                    Padding="10,4"
-                                    Margin="0,0,15,0"
+                                    Style="{StaticResource ActionButtonStyle}"
                                     ToolTip="Regenerates SimRacingSdk.Ace.Core's car model, setup schema, interface and provider from every car saved here" />
-                            <TextBlock Text="{Binding GenerateStatusMessage}"
-                                       VerticalAlignment="Center"
-                                       TextWrapping="Wrap" />
-                        </StackPanel>
-
-                        <StackPanel Orientation="Horizontal"
-                                    Margin="0,8,0,0">
                             <Button Content="Export CSV"
                                     Command="{Binding ExportCsvCommand}"
-                                    Padding="10,4"
-                                    Margin="0,0,15,0"
+                                    Style="{StaticResource ActionButtonStyle}"
                                     ToolTip="Writes every car saved here to ace-cars.csv in Documents, for the website's car import" />
-                            <TextBlock Text="{Binding ExportStatusMessage}"
-                                       VerticalAlignment="Center"
-                                       TextWrapping="Wrap" />
+                            <Button Content="Export League JSON"
+                                    Command="{Binding ExportLeagueJsonCommand}"
+                                    Style="{StaticResource ActionButtonStyle}"
+                                    ToolTip="Writes every car saved here to ace-cars.json in Documents, for accleaguetools. Nothing is written if two cars share a Model Id or display name" />
                         </StackPanel>
 
-                        <DockPanel Margin="0,8,0,0">
-                            <Button Content="Export League JSON"
-                                    DockPanel.Dock="Left"
-                                    VerticalAlignment="Top"
-                                    Command="{Binding ExportLeagueJsonCommand}"
-                                    Padding="10,4"
-                                    Margin="0,0,15,0"
-                                    ToolTip="Writes every car saved here to ace-cars.json in Documents, for accleaguetools. Nothing is written if two cars share a Model Id or display name" />
-                            <TextBlock Text="{Binding LeagueExportStatusMessage}"
-                                       VerticalAlignment="Center"
-                                       TextWrapping="Wrap" />
-                        </DockPanel>
+                        <TextBlock Text="{Binding GenerateStatusMessage}"
+                                   Style="{StaticResource ActionStatusTextStyle}" />
+                        <TextBlock Text="{Binding ExportStatusMessage}"
+                                   Style="{StaticResource ActionStatusTextStyle}" />
+                        <TextBlock Text="{Binding LeagueExportStatusMessage}"
+                                   Style="{StaticResource ActionStatusTextStyle}" />
                     </StackPanel>
                 </ScrollViewer>
             </GroupBox>
