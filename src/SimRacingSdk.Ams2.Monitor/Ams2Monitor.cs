@@ -186,7 +186,7 @@ public class Ams2Monitor : IAms2Monitor
             return;
         }
 
-        var carInfo = this.amsCarInfoProvider.FindByModel(ams2Participant.CarName);
+        var carInfo = this.amsCarInfoProvider.FindByRawVehicleName(ams2Participant.CarName);
         var countryCode =
             this.ams2NationalityInfoProvider.GetCountryCode((Ams2Nationality)ams2Participant.Nationality);
         var ams2MonitorParticipant = new Ams2MonitorParticipant(ams2Participant)

@@ -42,6 +42,11 @@ public record CarInfo : ICatalogEntity
 
     public required double PowerHp { get; init; }
 
+    // Names the car had before Reiza renamed it (e.g. on losing a licence). Sessions recorded under them still
+    // match the car, and shared memory may still report them for players who already owned it.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public List<string>? PreviousModels { get; init; }
+
     // AMS2's internal class name, as shared memory and the dedicated server report it (e.g. "GT3_Gen2").
     // Class holds the dedicated server's translated name; the game itself shows classes only as logos.
     public string? RawClass { get; init; }

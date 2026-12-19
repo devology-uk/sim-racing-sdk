@@ -34,6 +34,9 @@ public record Ams2CarInfo
     public string Model { get; set; }
     public double PowerHp { get; set; }
 
+    // Names the car had before Reiza renamed it; sessions recorded under them still match the car.
+    public IReadOnlyList<string> PreviousModels { get; set; } = [];
+
     // AMS2's internal class name, as shared memory reports it (e.g. "GT3_Gen2"). Class is its display name.
     public string RawClass { get; set; }
 

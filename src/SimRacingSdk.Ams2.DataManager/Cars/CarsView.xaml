@@ -142,6 +142,7 @@
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
                             </Grid.RowDefinitions>
 
                             <Label Grid.Row="0"
@@ -318,6 +319,18 @@
                                    Height="40"
                                    Source="{Binding RawClass, Converter={StaticResource Ams2ClassImageSourceConverter}}"
                                    ToolTip="The class logo the game shows, found by Raw Class" />
+
+                            <Label Grid.Row="9"
+                                   Grid.Column="0"
+                                   VerticalAlignment="Top"
+                                   Content="Previous Names" />
+                            <TextBox Grid.Row="9"
+                                     Grid.Column="1"
+                                     Height="45"
+                                     AcceptsReturn="True"
+                                     VerticalScrollBarVisibility="Auto"
+                                     Text="{Binding PreviousModels, UpdateSourceTrigger=PropertyChanged}"
+                                     ToolTip="Names the car had before Reiza renamed it, one per line. Sessions recorded under them still match this car" />
                         </Grid>
 
                         <Separator Margin="0,15,0,15" />

@@ -17,6 +17,9 @@
   "Manufacturer": "Reiza",
   "Model": "Formula V8 Gen2 Model1",
   "PowerHp": 726,
+  "PreviousModels": [
+    "Formula V8 Gen2"
+  ],
   "RawClass": "F-V8_Gen2",
   "ServerVehicleId": 1107719042,
   "TorqueNm": 305,

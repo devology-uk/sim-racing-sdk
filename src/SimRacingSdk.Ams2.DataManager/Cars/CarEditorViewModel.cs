@@ -67,6 +67,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private double powerHp;
 
     [ObservableProperty]
+    private string previousModels = string.Empty;
+
+    [ObservableProperty]
     private string? rawClass;
 
     [ObservableProperty]
@@ -111,6 +114,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.Model = car?.Model ?? string.Empty;
         this.NotOnDedicatedServer = car?.NotOnDedicatedServer ?? false;
         this.PowerHp = car?.PowerHp ?? 0;
+        this.PreviousModels = string.Join(Environment.NewLine, car?.PreviousModels ?? []);
         this.RawClass = car?.RawClass;
         this.ServerVehicleId = car?.ServerVehicleId;
         this.TorqueNm = car?.TorqueNm ?? 0;
@@ -149,6 +153,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             Model = this.Model,
             NotOnDedicatedServer = this.NotOnDedicatedServer,
             PowerHp = this.PowerHp,
+            PreviousModels = this.PreviousModelsOrNull(),
             RawClass = NullIfBlank(this.RawClass),
             ServerVehicleId = this.ServerVehicleId,
             TorqueNm = this.TorqueNm,
@@ -165,6 +170,13 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     }
 
     // Blank, or the same as the default, means no override, so later edits to the fields still change the name.
+    private List<string>? PreviousModelsOrNull()
+    {
+        var names = this.PreviousModels.Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+            .ToList();
+        return names.Count == 0 ? null : names;
+    }
+
     private string? DisplayNameOverrideOrNull()
     {
         var trimmed = this.DisplayNameOverride?.Trim();

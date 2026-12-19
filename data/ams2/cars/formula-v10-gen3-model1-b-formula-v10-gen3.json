@@ -17,6 +17,9 @@
   "Manufacturer": "Reiza",
   "Model": "Formula V10 Gen3 Model1 (B)",
   "PowerHp": 892,
+  "PreviousModels": [
+    "Formula V10 Gen3 (B)"
+  ],
   "RawClass": "F-V10_Gen3",
   "ServerVehicleId": -456617409,
   "TorqueNm": 347,

@@ -62,6 +62,11 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
         assignments.Add($"Manufacturer = {Text(car.Manufacturer)}");
         assignments.Add($"Model = {Text(car.Model)}");
         assignments.Add($"PowerHp = {Number(car.PowerHp)}");
+        if(car.PreviousModels is { Count: > 0 })
+        {
+            assignments.Add($"PreviousModels = {TextArray(car.PreviousModels)}");
+        }
+
         if(car.RawClass is not null)
         {
             assignments.Add($"RawClass = {Text(car.RawClass)}");
@@ -93,6 +98,7 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                {
                    Ams2CarInfo? FindByModel(string model);
                    Ams2CarInfo? FindByRawVehicleName(string rawVehicleName);
+                   string CurrentVehicleName(string rawVehicleName);
                    ReadOnlyCollection<string> GetCarClasses();
                    ReadOnlyCollection<Ams2CarInfo> GetCarInfos();
                    ReadOnlyCollection<Ams2CarInfo> GetCarInfosForClass(string carClass);
@@ -139,6 +145,9 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string Manufacturer { get; set; }
                    public string Model { get; set; }
                    public double PowerHp { get; set; }
+
+                   // Names the car had before Reiza renamed it; sessions recorded under them still match the car.
+                   public IReadOnlyList<string> PreviousModels { get; set; } = [];
 
                    // AMS2's internal class name, as shared memory reports it (e.g. "GT3_Gen2"). Class is its display name.
                    public string RawClass { get; set; }
@@ -187,17 +196,34 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
 
                      // AMS2's shared memory appends a BOP-variant suffix to some GT3 cars' names (e.g. "Porsche 992 GT3 R -
                      // Low Downforce"), which the catalog has no separate entry for - falls back to matching the catalog's base
-                     // Model as a prefix once an exact match fails.
+                     // Model as a prefix once an exact match fails. A car's previous names match as well as its Model.
                      public Ams2CarInfo? FindByRawVehicleName(string rawVehicleName)
                      {
-                         var exactMatch = this.cars.FirstOrDefault(c => c.Model == rawVehicleName);
+                         var exactMatch = this.cars.FirstOrDefault(c => c.Model == rawVehicleName)
+                                          ?? this.cars.FirstOrDefault(c => c.PreviousModels.Contains(rawVehicleName));
                          if(exactMatch != null)
                          {
                              return exactMatch;
                          }
 
-                         return this.cars.FirstOrDefault(c =>
-                             rawVehicleName.StartsWith(c.Model + " - ", StringComparison.OrdinalIgnoreCase));
+                         return this.cars.FirstOrDefault(c => NamesOf(c).Any(name => IsVariantOf(rawVehicleName, name)));
+                     }
+
+                     // The name a renamed car has now, keeping any BOP suffix; any other name is returned unchanged.
+                     public string CurrentVehicleName(string rawVehicleName)
+                     {
+                         foreach(var car in this.cars)
+                         {
+                             var previousModel = car.PreviousModels.FirstOrDefault(name =>
+                                 string.Equals(rawVehicleName, name, StringComparison.OrdinalIgnoreCase)
+                                 || IsVariantOf(rawVehicleName, name));
+                             if(previousModel != null)
+                             {
+                                 return car.Model + rawVehicleName[previousModel.Length..];
+                             }
+                         }
+
+                         return rawVehicleName;
                      }
 
                      public ReadOnlyCollection<Ams2CarInfo> GetCarInfos()
@@ -218,6 +244,16 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                          return this.cars.Where(c => c.Class == carClass)
                                     .ToList()
                                     .AsReadOnly();
+                     }
+
+                     private static IEnumerable<string> NamesOf(Ams2CarInfo car)
+                     {
+                         return car.PreviousModels.Prepend(car.Model);
+                     }
+
+                     private static bool IsVariantOf(string rawVehicleName, string name)
+                     {
+                         return rawVehicleName.StartsWith(name + " - ", StringComparison.OrdinalIgnoreCase);
                      }
                  }
 

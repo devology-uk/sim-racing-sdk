@@ -17,6 +17,9 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Retro Gen2 Model1",
   "PowerHp": 501,
+  "PreviousModels": [
+    "Formula Retro Gen2"
+  ],
   "RawClass": "F-Retro_Gen2",
   "ServerVehicleId": 369722929,
   "TorqueNm": 373,
