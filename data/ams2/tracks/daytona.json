@@ -13,6 +13,7 @@
       "LengthM": 5720,
       "MaxGridSize": 48,
       "Name": "Daytona Sports Car Course",
+      "ServerTrackId": 467707118,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 5720,
       "MaxGridSize": 48,
       "Name": "Daytona Nascar Road Course",
+      "ServerTrackId": 705412912,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4020,
       "MaxGridSize": 48,
       "Name": "Daytona Nascar Tri-Oval",
+      "ServerTrackId": 2054003546,
       "TrackType": "Oval"
     }
   ],

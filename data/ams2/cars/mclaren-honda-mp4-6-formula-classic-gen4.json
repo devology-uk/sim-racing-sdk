@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren Honda MP4/6",
   "PowerHp": 757,
+  "RawClass": "F-Classic_Gen4",
+  "ServerVehicleId": 271036494,
   "TopSpeedKph": 338,
   "TorqueNm": 419,
   "Transmission": "6 Speed H-Pattern",

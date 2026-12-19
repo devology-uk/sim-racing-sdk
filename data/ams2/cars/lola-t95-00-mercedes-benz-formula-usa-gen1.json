@@ -18,6 +18,8 @@
   "Manufacturer": "Lola",
   "Model": "Lola T95/00 Mercedes-Benz",
   "PowerHp": 810,
+  "RawClass": "F-USA_Gen1",
+  "ServerVehicleId": 1701517873,
   "TopSpeedKph": 325,
   "TorqueNm": 424,
   "Transmission": "6 Speed Sequential",

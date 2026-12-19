@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 50,
   "Gears": 6,
+  "LeagueClass": "Touring",
   "Manufacturer": "Hyundai",
   "MaxRpm": null,
   "MaxSpeedKmh": 250,

@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro MRX Duratec Turbo P3",
   "PowerHp": 360,
+  "RawClass": "P3",
+  "ServerVehicleId": -1834081784,
   "TopSpeedKph": 255,
   "TorqueNm": 409,
   "Transmission": "6 Speed Sequential",

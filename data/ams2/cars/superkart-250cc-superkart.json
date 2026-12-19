@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Superkart 250cc",
   "PowerHp": 93,
+  "RawClass": "SuperKart",
+  "ServerVehicleId": 306371028,
   "TopSpeedKph": 240,
   "TorqueNm": 53,
   "Transmission": "6 Speed Sequential",

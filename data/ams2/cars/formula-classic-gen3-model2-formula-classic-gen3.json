@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Classic Gen3 Model2",
   "PowerHp": 632,
+  "RawClass": "F-Classic_Gen3",
+  "ServerVehicleId": -1662617552,
   "TopSpeedKph": 310,
   "TorqueNm": 439,
   "Transmission": "6 Speed Sequential",

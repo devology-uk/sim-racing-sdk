@@ -18,6 +18,8 @@
   "Manufacturer": "Reynard",
   "Model": "Reynard 95i Mercedes-Benz",
   "PowerHp": 810,
+  "RawClass": "F-USA_Gen1",
+  "ServerVehicleId": -832846400,
   "TopSpeedKph": 325,
   "TorqueNm": 424,
   "Transmission": "6 Speed Sequential",

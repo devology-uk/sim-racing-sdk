@@ -4,6 +4,10 @@ namespace SimRacingSdk.Ams2.DataManager.Tracks;
 
 public record TrackLayoutInfo
 {
+    // Set only when the game shows the layout differently from its default display name.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? DisplayNameOverride { get; init; }
+
     // The track variation AMS2's shared memory reports. Null means the default: Name with spaces as
     // underscores - set it whenever the game's id differs.
     public string? Ams2TrackId { get; init; }
@@ -22,7 +26,15 @@ public record TrackLayoutInfo
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string? RealLayoutId { get; init; }
 
+    // The dedicated server's numeric track id (its /api/list/tracks), which results files and league tools use. It names
+    // layouts differently from shared memory (e.g. Brasilia_Full for Brasilia), so it can't be derived. Null until captured.
+    public int? ServerTrackId { get; init; }
+
     public required string TrackType { get; init; }
+
+    // AMS2's layout names already carry the track, e.g. "Adelaide Historic".
+    [JsonIgnore]
+    public string DisplayName => this.DisplayNameOverride ?? this.Name;
 
     [JsonIgnore]
     public string EffectiveAms2TrackId => this.Ams2TrackId ?? this.Name.Replace(" ", "_");

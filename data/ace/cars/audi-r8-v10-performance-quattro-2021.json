@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 83,
   "Gears": 7,
+  "LeagueClass": "Road",
   "Manufacturer": "Audi",
   "MaxRpm": null,
   "MaxSpeedKmh": 330,

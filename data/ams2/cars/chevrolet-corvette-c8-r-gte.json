@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Corvette C8.R",
   "PowerHp": 526,
+  "RawClass": "GTE",
+  "ServerVehicleId": -1729418598,
   "TopSpeedKph": 290,
   "TorqueNm": 637,
   "Transmission": "6 Speed Sequential",

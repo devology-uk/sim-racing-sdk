@@ -18,6 +18,8 @@
   "Manufacturer": "BMW",
   "Model": "BMW M Hybrid V8",
   "PowerHp": 670,
+  "RawClass": "LMDh",
+  "ServerVehicleId": -842343170,
   "TopSpeedKph": 330,
   "TorqueNm": 670,
   "Transmission": "7 Speed Sequential",

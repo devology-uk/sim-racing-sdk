@@ -18,6 +18,8 @@
   "Manufacturer": "Courage",
   "Model": "Courage C60 Hybrid",
   "PowerHp": 599,
+  "RawClass": "LMP1_05",
+  "ServerVehicleId": 1168262642,
   "TopSpeedKph": 387,
   "TorqueNm": 473,
   "Transmission": "6 Speed Sequential",

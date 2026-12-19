@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro MRX Honda P3",
   "PowerHp": 303,
+  "RawClass": "P3",
+  "ServerVehicleId": 65202613,
   "TopSpeedKph": 250,
   "TorqueNm": 330,
   "Transmission": "6 Speed Sequential",

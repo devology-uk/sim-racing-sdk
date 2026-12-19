@@ -13,6 +13,7 @@
       "LengthM": 4060,
       "MaxGridSize": 26,
       "Name": "Córdoba No.4",
+      "ServerTrackId": -1043857231,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3650,
       "MaxGridSize": 26,
       "Name": "Córdoba TC",
+      "ServerTrackId": -1142444519,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 2060,
       "MaxGridSize": 26,
       "Name": "Córdoba No.2",
+      "ServerTrackId": -171682166,
       "TrackType": "Circuit"
     }
   ],

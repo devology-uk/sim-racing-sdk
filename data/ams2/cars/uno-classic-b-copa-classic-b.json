@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Uno Classic B",
   "PowerHp": 127,
+  "RawClass": "CopaClassicB",
+  "ServerVehicleId": 311092313,
   "TopSpeedKph": 190,
   "TorqueNm": 130,
   "Transmission": "5 Speed H-Pattern",

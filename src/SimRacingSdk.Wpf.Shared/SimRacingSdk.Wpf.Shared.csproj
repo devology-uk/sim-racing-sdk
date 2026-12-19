@@ -10,6 +10,7 @@
 	<ItemGroup>
 	  <Resource Include="Images\Flags\*.png" />
 	  <Resource Include="Images\Manufacturers\*.png" />
+	  <Resource Include="Images\Ams2Classes\*.png" />
 	</ItemGroup>
 
 	<ItemGroup>

@@ -13,6 +13,7 @@
       "LengthM": 20830,
       "MaxGridSize": 28,
       "Name": "Nordschleife 2025",
+      "ServerTrackId": -1789057785,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 1909,
       "MaxGridSize": 48,
       "Name": "Nordschleife Tourist 2025",
+      "ServerTrackId": -1841018106,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 20830,
       "MaxGridSize": 28,
       "Name": "Nordschleife 2020",
+      "ServerTrackId": 884472481,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 2390,
       "MaxGridSize": 32,
       "Name": "Betonschleife Historic 1971",
+      "ServerTrackId": -1999809693,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 25370,
       "MaxGridSize": 48,
       "Name": "Nordschleife 24 Hour 2025",
+      "ServerTrackId": -864856074,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 25370,
       "MaxGridSize": 48,
       "Name": "Nordschleife 24 Hour 2020",
+      "ServerTrackId": -472366150,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 1020,
       "MaxGridSize": 8,
       "Name": "Nürburgring RX",
+      "ServerTrackId": -1012344423,
       "TrackType": "Rallycross"
     },
     {
@@ -83,6 +90,7 @@
       "LengthM": 5140,
       "MaxGridSize": 48,
       "Name": "Nürburgring GP 2025",
+      "ServerTrackId": -741729925,
       "TrackType": "Circuit"
     },
     {
@@ -93,6 +101,7 @@
       "LengthM": 5140,
       "MaxGridSize": 48,
       "Name": "Nürburgring GP 2020",
+      "ServerTrackId": 899109770,
       "TrackType": "Circuit"
     },
     {
@@ -103,6 +112,7 @@
       "LengthM": 5130,
       "MaxGridSize": 48,
       "Name": "Nürburgring Veedol 2020",
+      "ServerTrackId": -581740816,
       "TrackType": "Circuit"
     },
     {
@@ -113,6 +123,7 @@
       "LengthM": 3620,
       "MaxGridSize": 48,
       "Name": "Nürburgring Sprint 2020",
+      "ServerTrackId": 1133983668,
       "TrackType": "Circuit"
     },
     {
@@ -123,6 +134,7 @@
       "LengthM": 3050,
       "MaxGridSize": 30,
       "Name": "Nürburgring Sprint S 2020",
+      "ServerTrackId": 1819021861,
       "TrackType": "Circuit"
     },
     {
@@ -133,6 +145,7 @@
       "LengthM": 28260,
       "MaxGridSize": 32,
       "Name": "Gesamtstrecke Historic 1971",
+      "ServerTrackId": -1099915987,
       "TrackType": "Circuit"
     },
     {
@@ -143,6 +156,7 @@
       "LengthM": 22830,
       "MaxGridSize": 32,
       "Name": "Nordschleife Historic 1971",
+      "ServerTrackId": 399001429,
       "TrackType": "Circuit"
     },
     {
@@ -153,6 +167,7 @@
       "LengthM": 7740,
       "MaxGridSize": 32,
       "Name": "Südschleife Historic 1971",
+      "ServerTrackId": 199279675,
       "TrackType": "Circuit"
     }
   ],

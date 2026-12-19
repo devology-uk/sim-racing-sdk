@@ -58,14 +58,29 @@
                       AutoGenerateColumns="False"
                       IsReadOnly="True">
                 <DataGrid.Columns>
+                    <DataGridTextColumn Header="Display Name"
+                                        Binding="{Binding DisplayName}" />
                     <DataGridTextColumn Header="Manufacturer"
                                         Binding="{Binding Manufacturer}" />
                     <DataGridTextColumn Header="Model"
                                         Binding="{Binding Model}" />
+                    <DataGridTemplateColumn Header="Logo">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Image Source="{Binding RawClass, Converter={StaticResource Ams2ClassImageSourceConverter}}"
+                                       Height="20"
+                                       ToolTip="{Binding Class}" />
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
                     <DataGridTextColumn Header="Class"
                                         Binding="{Binding Class}" />
+                    <DataGridTextColumn Header="Raw Class"
+                                        Binding="{Binding RawClass}" />
                     <DataGridTextColumn Header="DLC Pack"
                                         Binding="{Binding DlcPack}" />
+                    <DataGridTextColumn Header="Server Vehicle Id"
+                                        Binding="{Binding ServerVehicleId}" />
                     <DataGridTextColumn Header="Power (hp)"
                                         Binding="{Binding PowerHp}" />
                     <DataGridTextColumn Header="Weight (kg)"
@@ -92,6 +107,21 @@
                                        VerticalAlignment="Center" />
                         </StackPanel>
 
+
+                        <DockPanel DataContext="{Binding Editor}"
+                                   Margin="0,0,0,10">
+                            <Label DockPanel.Dock="Left"
+                                   Content="Display Name" />
+                            <TextBox DockPanel.Dock="Left"
+                                     Width="320"
+                                     Text="{Binding DisplayNameOverride, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                     ToolTip="Only fill this in when the game shows the car differently from the default. Leave blank to follow the default, which updates as you edit the other fields" />
+                            <TextBlock Margin="10,0,0,0"
+                                       VerticalAlignment="Center"
+                                       TextWrapping="Wrap"
+                                       Text="{Binding DefaultDisplayName, StringFormat='Default: {0}'}" />
+                        </DockPanel>
+
                         <Grid DataContext="{Binding Editor}">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="Auto" />
@@ -103,6 +133,8 @@
                             </Grid.ColumnDefinitions>
 
                             <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
@@ -268,6 +300,30 @@
                                 <CheckBox Content="DRS"
                                           IsChecked="{Binding HasDrs}" />
                             </WrapPanel>
+
+                            <Label Grid.Row="7"
+                                   Grid.Column="0"
+                                   Content="Server Vehicle Id" />
+                            <TextBox Grid.Row="7"
+                                     Grid.Column="1"
+                                     Text="{Binding ServerVehicleId, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                     ToolTip="The dedicated server's numeric vehicle id, from its /api/list/vehicles (may be negative). Results files and league tools match on it" />
+
+                            <Label Grid.Row="8"
+                                   Grid.Column="0"
+                                   Content="Raw Class" />
+                            <TextBox Grid.Row="8"
+                                     Grid.Column="1"
+                                     Text="{Binding RawClass, UpdateSourceTrigger=PropertyChanged}"
+                                     ToolTip="AMS2's internal class name, as shared memory and the dedicated server report it (e.g. GT3_Gen2). Class holds the server's translated name" />
+                            <Image Grid.Row="8"
+                                   Grid.Column="2"
+                                   Grid.ColumnSpan="2"
+                                   HorizontalAlignment="Left"
+                                   Margin="10,2,0,2"
+                                   Height="40"
+                                   Source="{Binding RawClass, Converter={StaticResource Ams2ClassImageSourceConverter}}"
+                                   ToolTip="The class logo the game shows, found by Raw Class" />
                         </Grid>
 
                         <Separator Margin="0,15,0,15" />
@@ -294,6 +350,19 @@
                                        VerticalAlignment="Center"
                                        TextWrapping="Wrap" />
                         </StackPanel>
+
+                        <DockPanel Margin="0,8,0,0">
+                            <Button Content="Export League JSON"
+                                    DockPanel.Dock="Left"
+                                    VerticalAlignment="Top"
+                                    Command="{Binding ExportLeagueJsonCommand}"
+                                    Padding="10,4"
+                                    Margin="0,0,15,0"
+                                    ToolTip="Writes every car saved here to ams2-cars.json in Documents, for accleaguetools. Nothing is written if a car has no Server Vehicle Id or two share one" />
+                            <TextBlock Text="{Binding LeagueExportStatusMessage}"
+                                       VerticalAlignment="Center"
+                                       TextWrapping="Wrap" />
+                        </DockPanel>
                     </StackPanel>
                 </ScrollViewer>
             </GroupBox>

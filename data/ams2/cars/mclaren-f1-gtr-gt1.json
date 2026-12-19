@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren F1 GTR",
   "PowerHp": 581,
+  "RawClass": "GT1",
+  "ServerVehicleId": -1001569309,
   "TopSpeedKph": 295,
   "TorqueNm": 699,
   "Transmission": "6 Speed Sequential",

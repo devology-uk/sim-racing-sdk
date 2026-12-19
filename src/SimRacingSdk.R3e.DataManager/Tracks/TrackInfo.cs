@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using SimRacingSdk.DataManager.Shared;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Storage;
 
 namespace SimRacingSdk.R3e.DataManager.Tracks;
@@ -31,4 +32,15 @@ public record TrackInfo : ICatalogEntity
 
     [JsonIgnore]
     public string Id => Slug.Create(this.Name);
+
+    // "Track (Layout)", or just the track when its name already holds the layout ("Brands Hatch Circuit - Indy").
+    public static string DefaultLayoutDisplayName(string trackName, string layoutName)
+    {
+        return LayoutDisplayName.Of(trackName, layoutName);
+    }
+
+    public string LayoutDisplayNameOf(TrackLayoutInfo layout)
+    {
+        return layout.DisplayNameOverride ?? DefaultLayoutDisplayName(this.Name, layout.Name);
+    }
 }

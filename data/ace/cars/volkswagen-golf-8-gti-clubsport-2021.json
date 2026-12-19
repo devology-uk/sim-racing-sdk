@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 50,
   "Gears": 7,
+  "LeagueClass": "Touring",
   "Manufacturer": "Volkswagen",
   "MaxRpm": 6400,
   "MaxSpeedKmh": 270,

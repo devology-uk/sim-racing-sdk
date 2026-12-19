@@ -13,6 +13,7 @@
       "LengthM": 3920,
       "MaxGridSize": 48,
       "Name": "Indianapolis Motor Speedway Road Course",
+      "ServerTrackId": 328837350,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4020,
       "MaxGridSize": 48,
       "Name": "Indianapolis Motor Speedway Historic 2001 Oval",
+      "ServerTrackId": 613230187,
       "TrackType": "Oval"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 3920,
       "MaxGridSize": 48,
       "Name": "Indianapolis Motor Speedway Historic 2001 Road",
+      "ServerTrackId": 1326349095,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 4020,
       "MaxGridSize": 48,
       "Name": "Indianapolis Motor Speedway Oval",
+      "ServerTrackId": -468654879,
       "TrackType": "Oval"
     }
   ],

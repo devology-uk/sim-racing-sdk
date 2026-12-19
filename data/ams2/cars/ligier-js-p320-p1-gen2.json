@@ -18,6 +18,8 @@
   "Manufacturer": "Ligier",
   "Model": "Ligier JS P320",
   "PowerHp": 588,
+  "RawClass": "P1Gen2",
+  "ServerVehicleId": 1723657866,
   "TopSpeedKph": 291,
   "TorqueNm": 654,
   "Transmission": "6 Speed Sequential",

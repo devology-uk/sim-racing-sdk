@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Vulkan Truck",
   "PowerHp": 1200,
+  "RawClass": "CopaTruck",
+  "ServerVehicleId": -619309786,
   "TopSpeedKph": 245,
   "TorqueNm": 3650,
   "Transmission": "5 Speed H-Pattern",

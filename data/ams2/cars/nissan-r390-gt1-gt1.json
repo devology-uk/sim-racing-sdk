@@ -18,6 +18,8 @@
   "Manufacturer": "Nissan",
   "Model": "Nissan R390 GT1",
   "PowerHp": 618,
+  "RawClass": "GT1",
+  "ServerVehicleId": -343023508,
   "TopSpeedKph": 301,
   "TorqueNm": 678,
   "Transmission": "6 Speed Sequential",

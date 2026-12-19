@@ -18,6 +18,8 @@
   "Manufacturer": "Nissan",
   "Model": "Nissan R89C",
   "PowerHp": 918,
+  "RawClass": "Group C",
+  "ServerVehicleId": 1891730007,
   "TopSpeedKph": 365,
   "TorqueNm": 872,
   "Transmission": "5 Speed H-Pattern",

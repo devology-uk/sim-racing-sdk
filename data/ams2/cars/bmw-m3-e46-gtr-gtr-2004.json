@@ -18,6 +18,8 @@
   "Manufacturer": "BMW",
   "Model": "BMW M3 E46 GTR",
   "PowerHp": 493,
+  "RawClass": "GTR_04",
+  "ServerVehicleId": -1334233081,
   "TopSpeedKph": 260,
   "TorqueNm": 480,
   "Transmission": "6 Speed Sequential",

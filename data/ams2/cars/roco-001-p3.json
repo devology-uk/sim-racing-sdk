@@ -18,6 +18,8 @@
   "Manufacturer": "Roco",
   "Model": "Roco 001",
   "PowerHp": 283,
+  "RawClass": "P3",
+  "ServerVehicleId": 802736208,
   "TopSpeedKph": 260,
   "TorqueNm": 227,
   "Transmission": "6 Speed Sequential",

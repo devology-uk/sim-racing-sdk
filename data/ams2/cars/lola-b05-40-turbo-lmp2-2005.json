@@ -18,6 +18,8 @@
   "Manufacturer": "Lola",
   "Model": "Lola B05/40 Turbo",
   "PowerHp": 550,
+  "RawClass": "LMP2_05",
+  "ServerVehicleId": 1841695623,
   "TopSpeedKph": 300,
   "TorqueNm": 696,
   "Transmission": "6 Speed Sequential",

@@ -16,17 +16,27 @@ public record CarInfo : ICatalogEntity
 
     public int? Cylinders { get; init; }
     public double? DisplacementL { get; init; }
+
+    // Set only when the game shows the car differently from DefaultDisplayName.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? DisplayNameOverride { get; init; }
+
     public required string DriveLayout { get; init; }
     public required string Engine { get; init; }
     public required string EngineLayout { get; init; }
     public double? FuelTankL { get; init; }
     public int? Gears { get; init; }
+
+    // The Car/Driver class league tools put the car in, colon separated when it has several (e.g. "GT:Historic").
+    // Unlike RacingClass, every car has one, road cars included.
+    public string LeagueClass { get; init; } = string.Empty;
+
     public required string Manufacturer { get; init; }
     public int? MaxRpm { get; init; }
     public required int MaxSpeedKmh { get; init; }
 
-    // The preset id from the ACE Dedicated Server's cars.json (e.g. "preset_m4gt3_mech_1"). Not unique:
-    // a few cars have two catalog rows sharing one ModelId, which is a real ACE limitation.
+    // The preset id from the ACE Dedicated Server's cars.json (e.g. "preset_m4gt3_mech_1"), unique per car.
+    // Take it from cars.json, never from a .carsetup file: setups carry the first trim's preset for every trim.
     public required string ModelId { get; init; }
 
     public required string Name { get; init; }
@@ -52,11 +62,12 @@ public record CarInfo : ICatalogEntity
     public required double ZeroToOneHundredKmh { get; init; }
 
     [JsonIgnore]
-    public string DisplayName =>
-        string.IsNullOrEmpty(this.Variant)
-            ? $"{this.Manufacturer} {this.Name}"
-            : $"{this.Manufacturer} {this.Name} - {this.Variant}";
+    public string DefaultDisplayName => AceCarDisplayName.Default(this.Manufacturer, this.Name, this.Variant);
 
     [JsonIgnore]
-    public string Id => Slug.Create($"{this.DisplayName} {this.Year}");
+    public string DisplayName => this.DisplayNameOverride ?? this.DefaultDisplayName;
+
+    // Built from the fields, never the display name, so an override doesn't rename the file.
+    [JsonIgnore]
+    public string Id => Slug.Create($"{this.Manufacturer} {this.Name} {this.Variant} {this.Year}");
 }

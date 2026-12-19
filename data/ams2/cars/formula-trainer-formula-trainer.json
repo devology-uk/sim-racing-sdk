@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Trainer",
   "PowerHp": 113,
+  "RawClass": "F-Trainer",
+  "ServerVehicleId": 575788923,
   "TopSpeedKph": 225,
   "TorqueNm": 158,
   "Transmission": "4 Speed H-Pattern",

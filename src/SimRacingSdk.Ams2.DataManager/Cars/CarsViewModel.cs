@@ -1,4 +1,5 @@
 using SimRacingSdk.DataManager.Shared.Catalog;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Session;
 using SimRacingSdk.DataManager.Shared.Storage;
 
@@ -12,8 +13,10 @@ public class CarsViewModel : CatalogPageViewModel<CarInfo, CarEditorViewModel>
         IEntityRepository<CarInfo> carRepository,
         ICatalogGenerator<CarInfo> carProviderGenerator,
         ICatalogExporter<CarInfo> carCsvExporter,
+        ILeagueCatalogExporter<CarInfo> leagueCarExporter,
         ISessionStateStore sessionStateStore)
-        : base("Cars", new CarEditorViewModel(), carRepository, carProviderGenerator, carCsvExporter, sessionStateStore)
+        : base("Cars", new CarEditorViewModel(), carRepository, carProviderGenerator, carCsvExporter, leagueCarExporter,
+            sessionStateStore)
     {
         this.Initialise();
     }
@@ -46,6 +49,20 @@ public class CarsViewModel : CatalogPageViewModel<CarInfo, CarEditorViewModel>
             return "Model is empty";
         }
 
-        return string.IsNullOrWhiteSpace(entity.Class) ? "Class is empty. Pick or type the class, then save again" : null;
+        if(string.IsNullOrWhiteSpace(entity.Class))
+        {
+            return "Class is empty. Pick or type the class, then save again";
+        }
+
+        return this.ServerVehicleIdOwner(entity) is { } owner
+            ? $"Server Vehicle Id {entity.ServerVehicleId} already belongs to {owner.Model} ({owner.Class})"
+            : null;
+    }
+
+    private CarInfo? ServerVehicleIdOwner(CarInfo entity)
+    {
+        return entity.ServerVehicleId is null
+            ? null
+            : this.Entities.FirstOrDefault(car => car.ServerVehicleId == entity.ServerVehicleId && car.Id != entity.Id);
     }
 }

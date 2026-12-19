@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren 720S GT3 Evo",
   "PowerHp": 541,
+  "RawClass": "GT3_Gen2",
+  "ServerVehicleId": -1026941607,
   "TopSpeedKph": 297,
   "TorqueNm": 632,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "Sigma",
   "Model": "Sigma P1",
   "PowerHp": 502,
+  "RawClass": "P2",
+  "ServerVehicleId": -1870819346,
   "TopSpeedKph": 250,
   "TorqueNm": 626,
   "Transmission": "6 Speed Sequential",

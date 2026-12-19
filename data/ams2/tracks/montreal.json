@@ -13,6 +13,7 @@
       "LengthM": 4360,
       "MaxGridSize": 40,
       "Name": "Montreal",
+      "ServerTrackId": -1239363445,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4430,
       "MaxGridSize": 40,
       "Name": "Montreal Historic 1991",
+      "ServerTrackId": 880948150,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4430,
       "MaxGridSize": 40,
       "Name": "Montreal Historic 1988",
+      "ServerTrackId": -696853932,
       "TrackType": "Circuit"
     }
   ],

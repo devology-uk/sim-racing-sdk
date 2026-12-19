@@ -18,6 +18,8 @@
   "Manufacturer": "Brabham",
   "Model": "Brabham Cosworth BT49",
   "PowerHp": 502,
+  "RawClass": "F-Retro_Gen2",
+  "ServerVehicleId": 240609990,
   "TopSpeedKph": 319,
   "TorqueNm": 373,
   "Transmission": "5 Speed H-Pattern",

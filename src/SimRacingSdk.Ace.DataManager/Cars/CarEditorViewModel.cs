@@ -21,6 +21,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private double? displacementL;
 
     [ObservableProperty]
+    private string? displayNameOverride;
+
+    [ObservableProperty]
     private string driveLayout = string.Empty;
 
     [ObservableProperty]
@@ -36,6 +39,10 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private int? gears;
 
     [ObservableProperty]
+    private string leagueClass = string.Empty;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string manufacturer = string.Empty;
 
     [ObservableProperty]
@@ -48,6 +55,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string modelId = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string name = string.Empty;
 
     [ObservableProperty]
@@ -74,6 +82,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string tyreCompounds = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string variant = string.Empty;
 
     [ObservableProperty]
@@ -87,8 +96,11 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
 
     public IReadOnlyList<TyreCompoundMode> TyreCompoundModes { get; } = Enum.GetValues<TyreCompoundMode>();
 
+    public string DefaultDisplayName => AceCarDisplayName.Default(this.Manufacturer, this.Name, this.Variant);
+
     public void LoadFrom(CarInfo? car)
     {
+        this.DisplayNameOverride = car?.DisplayNameOverride;
         this.BatteryKwh = car?.BatteryKwh;
         this.Body = car?.Body ?? string.Empty;
         this.Categories = car?.Categories ?? string.Empty;
@@ -99,6 +111,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.EngineLayout = car?.EngineLayout ?? string.Empty;
         this.FuelTankL = car?.FuelTankL;
         this.Gears = car?.Gears;
+        this.LeagueClass = car?.LeagueClass ?? string.Empty;
         this.Manufacturer = car?.Manufacturer ?? string.Empty;
         this.MaxRpm = car?.MaxRpm;
         this.MaxSpeedKmh = car?.MaxSpeedKmh ?? 0;
@@ -126,6 +139,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     {
         return new CarInfo
         {
+            DisplayNameOverride = this.DisplayNameOverrideOrNull(),
             BatteryKwh = this.BatteryKwh,
             Body = this.Body,
             Categories = this.Categories,
@@ -136,6 +150,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             EngineLayout = this.EngineLayout,
             FuelTankL = this.FuelTankL,
             Gears = this.Gears,
+            LeagueClass = this.LeagueClass.Trim(),
             Manufacturer = this.Manufacturer,
             MaxRpm = this.MaxRpm,
             MaxSpeedKmh = this.MaxSpeedKmh,
@@ -154,5 +169,12 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             Year = this.Year,
             ZeroToOneHundredKmh = this.ZeroToOneHundredKmh
         };
+    }
+
+    // Blank, or the same as the default, means no override, so later edits to the fields still change the name.
+    private string? DisplayNameOverrideOrNull()
+    {
+        var trimmed = this.DisplayNameOverride?.Trim();
+        return string.IsNullOrEmpty(trimmed) || trimmed == this.DefaultDisplayName ? null : trimmed;
     }
 }

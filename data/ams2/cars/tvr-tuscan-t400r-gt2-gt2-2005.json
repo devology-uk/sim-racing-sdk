@@ -18,6 +18,8 @@
   "Manufacturer": "TVR",
   "Model": "TVR Tuscan T400R GT2",
   "PowerHp": 398,
+  "RawClass": "GT2_05",
+  "ServerVehicleId": 1475475090,
   "TopSpeedKph": 300,
   "TorqueNm": 431,
   "Transmission": "6 Speed Sequential",

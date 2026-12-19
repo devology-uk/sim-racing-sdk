@@ -13,6 +13,7 @@
       "LengthM": 1120,
       "MaxGridSize": 8,
       "Name": "Circuit de Barcelona-Catalunya RX",
+      "ServerTrackId": -1698375535,
       "TrackType": "Rallycross"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4670,
       "MaxGridSize": 48,
       "Name": "Circuit de Barcelona-Catalunya GP",
+      "ServerTrackId": 788137081,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4650,
       "MaxGridSize": 48,
       "Name": "Circuit de Barcelona-Catalunya GP (no chicane)",
+      "ServerTrackId": -2045930240,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 4740,
       "MaxGridSize": 32,
       "Name": "Circuit de Barcelona-Catalunya Historic 1991",
+      "ServerTrackId": -1976262540,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 4720,
       "MaxGridSize": 40,
       "Name": "Circuit de Barcelona-Catalunya Historic 2001",
+      "ServerTrackId": -807437289,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 4720,
       "MaxGridSize": 40,
       "Name": "Circuit de Barcelona-Catalunya Historic 1999",
+      "ServerTrackId": -123933393,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 2990,
       "MaxGridSize": 48,
       "Name": "Circuit de Barcelona-Catalunya National",
+      "ServerTrackId": -1460882916,
       "TrackType": "Circuit"
     }
   ],

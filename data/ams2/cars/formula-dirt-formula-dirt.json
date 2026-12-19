@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Dirt",
   "PowerHp": 84,
+  "RawClass": "F-Dirt",
+  "ServerVehicleId": -354497004,
   "TopSpeedKph": 141,
   "TorqueNm": 144,
   "Transmission": "4 Speed H-Pattern",

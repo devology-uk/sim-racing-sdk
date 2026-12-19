@@ -71,6 +71,8 @@
                       AutoGenerateColumns="False"
                       IsReadOnly="True">
                 <DataGrid.Columns>
+                    <DataGridTextColumn Header="Display Name"
+                                        Binding="{Binding DisplayName}" />
                     <DataGridTextColumn Header="Manufacturer"
                                         Binding="{Binding Manufacturer}" />
                     <DataGridTextColumn Header="Name"
@@ -122,6 +124,21 @@
                                 Margin="10,0,0,0"
                                 ToolTip="Copies BHP, weight, engine and drive into the car below. Save to keep them" />
                     </StackPanel>
+
+
+                    <DockPanel DataContext="{Binding Editor}"
+                               Margin="0,0,0,10">
+                        <Label DockPanel.Dock="Left"
+                               Content="Display Name" />
+                        <TextBox DockPanel.Dock="Left"
+                                 Width="320"
+                                 Text="{Binding DisplayNameOverride, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                 ToolTip="Only fill this in when the game shows the car differently from the default. Leave blank to follow the default, which updates as you edit the other fields" />
+                        <TextBlock Margin="10,0,0,0"
+                                   VerticalAlignment="Center"
+                                   TextWrapping="Wrap"
+                                   Text="{Binding DefaultDisplayName, StringFormat='Default: {0}'}" />
+                    </DockPanel>
 
                     <Grid DataContext="{Binding Editor}">
                         <Grid.ColumnDefinitions>
@@ -232,6 +249,19 @@
                                    VerticalAlignment="Center"
                                    TextWrapping="Wrap" />
                     </StackPanel>
+
+                    <DockPanel Margin="0,8,0,0">
+                        <Button Content="Export League JSON"
+                                DockPanel.Dock="Left"
+                                VerticalAlignment="Top"
+                                Command="{Binding ExportLeagueJsonCommand}"
+                                Padding="10,4"
+                                Margin="0,0,15,0"
+                                ToolTip="Writes every car in the game's selector to r3e-cars.json in Documents, for accleaguetools. Nothing is written if two cars share a display name" />
+                        <TextBlock Text="{Binding LeagueExportStatusMessage}"
+                                   VerticalAlignment="Center"
+                                   TextWrapping="Wrap" />
+                    </DockPanel>
                 </StackPanel>
             </GroupBox>
         </Grid>

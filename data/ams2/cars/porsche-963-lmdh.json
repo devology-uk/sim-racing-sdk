@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 963",
   "PowerHp": 670,
+  "RawClass": "LMDh",
+  "ServerVehicleId": -811404968,
   "TopSpeedKph": 330,
   "TorqueNm": 658,
   "Transmission": "7 Speed Sequential",

@@ -1,0 +1,18 @@
+{
+  "Author": "Straight 4 Studios",
+  "EngineDisplacementLitres": 3.5,
+  "EngineLayout": "Front Engine",
+  "EngineType": "L6",
+  "FuelCapacityLitres": 101,
+  "GameId": "ID_BMW_3_0_CSL_1974",
+  "IconFileName": "BMW",
+  "Manufacturer": "BMW",
+  "Name": "3.0 CSL",
+  "PowerKw": 322,
+  "PowertrainLayout": "RWD",
+  "TorqueNm": 392,
+  "Transmission": "5-Speed Manual",
+  "VehicleClass": "GT 70",
+  "WeightKg": 1070,
+  "Year": 1974
+}

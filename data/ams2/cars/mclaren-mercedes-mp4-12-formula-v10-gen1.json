@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren Mercedes MP4/12",
   "PowerHp": 748,
+  "RawClass": "F-V10_Gen1",
+  "ServerVehicleId": -1766950841,
   "TopSpeedKph": 340,
   "TorqueNm": 331,
   "Transmission": "6 Speed Sequential",

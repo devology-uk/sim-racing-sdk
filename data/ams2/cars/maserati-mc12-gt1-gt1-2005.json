@@ -18,6 +18,8 @@
   "Manufacturer": "Maserati",
   "Model": "Maserati MC12 GT1",
   "PowerHp": 615,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": 1646202889,
   "TopSpeedKph": 330,
   "TorqueNm": 654,
   "Transmission": "6 Speed Sequential",

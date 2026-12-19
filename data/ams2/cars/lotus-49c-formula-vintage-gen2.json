@@ -18,6 +18,8 @@
   "Manufacturer": "Lotus",
   "Model": "Lotus 49C",
   "PowerHp": 417,
+  "RawClass": "F-Vintage_Gen2",
+  "ServerVehicleId": 1061494025,
   "TopSpeedKph": 305,
   "TorqueNm": 326,
   "Transmission": "5 Speed H-Pattern",

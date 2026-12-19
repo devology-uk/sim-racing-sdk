@@ -9,6 +9,7 @@
   "EngineLayout": "Rear",
   "FuelTankL": 90,
   "Gears": 7,
+  "LeagueClass": "GT3",
   "Manufacturer": "Porsche",
   "MaxRpm": 8500,
   "MaxSpeedKmh": 296,

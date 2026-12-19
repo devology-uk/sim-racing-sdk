@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 40,
   "Gears": 6,
+  "LeagueClass": "Cup",
   "Manufacturer": "Lotus",
   "MaxRpm": null,
   "MaxSpeedKmh": 275,

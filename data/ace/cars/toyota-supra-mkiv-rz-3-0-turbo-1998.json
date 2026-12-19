@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 70,
   "Gears": 6,
+  "LeagueClass": "Electric:Historic",
   "Manufacturer": "Toyota",
   "MaxRpm": null,
   "MaxSpeedKmh": 254,

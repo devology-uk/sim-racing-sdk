@@ -74,6 +74,8 @@
                       AutoGenerateColumns="False"
                       IsReadOnly="True">
                 <DataGrid.Columns>
+                    <DataGridTextColumn Header="Display Name"
+                                        Binding="{Binding DisplayName}" />
                     <DataGridTextColumn Header="Manufacturer"
                                         Binding="{Binding Manufacturer}" />
                     <DataGridTextColumn Header="Name"
@@ -84,6 +86,8 @@
                                         Binding="{Binding Year}" />
                     <DataGridTextColumn Header="Racing Class"
                                         Binding="{Binding RacingClass}" />
+                    <DataGridTextColumn Header="League Class"
+                                        Binding="{Binding LeagueClass}" />
                     <DataGridTextColumn Header="Model Id"
                                         Binding="{Binding ModelId}" />
                     <DataGridTextColumn Header="Power (PS)"
@@ -114,6 +118,21 @@
                             <TextBlock Text="{Binding SaveStatusMessage}"
                                        VerticalAlignment="Center" />
                         </StackPanel>
+
+
+                        <DockPanel DataContext="{Binding Editor}"
+                                   Margin="0,0,0,10">
+                            <Label DockPanel.Dock="Left"
+                                   Content="Display Name" />
+                            <TextBox DockPanel.Dock="Left"
+                                     Width="320"
+                                     Text="{Binding DisplayNameOverride, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                     ToolTip="Only fill this in when the game shows the car differently from the default. Leave blank to follow the default, which updates as you edit the other fields" />
+                            <TextBlock Margin="10,0,0,0"
+                                       VerticalAlignment="Center"
+                                       TextWrapping="Wrap"
+                                       Text="{Binding DefaultDisplayName, StringFormat='Default: {0}'}" />
+                        </DockPanel>
 
                         <Grid DataContext="{Binding Editor}">
                             <Grid.ColumnDefinitions>
@@ -320,6 +339,16 @@
                                      Grid.ColumnSpan="3"
                                      Text="{Binding RawCarModel, UpdateSourceTrigger=PropertyChanged}"
                                      ToolTip="Only when the game's own name for the car (its Car Setups folder name) differs from Manufacturer + Name, e.g. Ferrari SF25. Leave blank otherwise" />
+
+                            <Label Grid.Row="8"
+                                   Grid.Column="4"
+                                   Content="League Class" />
+                            <ComboBox Grid.Row="8"
+                                      Grid.Column="5"
+                                      IsEditable="True"
+                                      ItemsSource="{Binding DataContext.Suggestions.LeagueClasses, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                      Text="{Binding LeagueClass, UpdateSourceTrigger=PropertyChanged}"
+                                      ToolTip="The Car/Driver class for league tools; every car needs one. Colon separated for several, e.g. GT:Historic" />
                         </Grid>
 
                         <Label Content="Setup Controls"
@@ -486,6 +515,19 @@
                                        VerticalAlignment="Center"
                                        TextWrapping="Wrap" />
                         </StackPanel>
+
+                        <DockPanel Margin="0,8,0,0">
+                            <Button Content="Export League JSON"
+                                    DockPanel.Dock="Left"
+                                    VerticalAlignment="Top"
+                                    Command="{Binding ExportLeagueJsonCommand}"
+                                    Padding="10,4"
+                                    Margin="0,0,15,0"
+                                    ToolTip="Writes every car saved here to ace-cars.json in Documents, for accleaguetools. Nothing is written if two cars share a Model Id or display name" />
+                            <TextBlock Text="{Binding LeagueExportStatusMessage}"
+                                       VerticalAlignment="Center"
+                                       TextWrapping="Wrap" />
+                        </DockPanel>
                     </StackPanel>
                 </ScrollViewer>
             </GroupBox>

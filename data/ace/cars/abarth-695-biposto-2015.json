@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 35,
   "Gears": 5,
+  "LeagueClass": "Road",
   "Manufacturer": "Abarth",
   "MaxRpm": null,
   "MaxSpeedKmh": 230,

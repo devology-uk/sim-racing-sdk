@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 911 GT3 Cup 4.0",
   "PowerHp": 462,
+  "RawClass": "Carrera Cup",
+  "ServerVehicleId": -109705417,
   "TopSpeedKph": 290,
   "TorqueNm": 467,
   "Transmission": "6 Speed Sequential",

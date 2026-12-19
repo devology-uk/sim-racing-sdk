@@ -18,6 +18,8 @@
   "Manufacturer": "Cadillac",
   "Model": "Cadillac DPi-VR",
   "PowerHp": 582,
+  "RawClass": "DPI",
+  "ServerVehicleId": 912279169,
   "TopSpeedKph": 311,
   "TorqueNm": 620,
   "Transmission": "6 Speed H-Pattern",

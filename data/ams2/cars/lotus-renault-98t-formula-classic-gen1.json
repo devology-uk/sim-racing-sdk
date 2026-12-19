@@ -18,6 +18,8 @@
   "Manufacturer": "Lotus",
   "Model": "Lotus Renault 98T",
   "PowerHp": 1280,
+  "RawClass": "F-Classic_Gen1",
+  "ServerVehicleId": 1959097924,
   "TopSpeedKph": 397,
   "TorqueNm": 795,
   "Transmission": "5 Speed H-Pattern",

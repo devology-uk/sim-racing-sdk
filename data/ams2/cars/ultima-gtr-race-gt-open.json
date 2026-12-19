@@ -18,6 +18,8 @@
   "Manufacturer": "Ultima",
   "Model": "Ultima GTR Race",
   "PowerHp": 538,
+  "RawClass": "GTOpen",
+  "ServerVehicleId": 306785397,
   "TopSpeedKph": 300,
   "TorqueNm": 626,
   "Transmission": "6 Speed Sequential",

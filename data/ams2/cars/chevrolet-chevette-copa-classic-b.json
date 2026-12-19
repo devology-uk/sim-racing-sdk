@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Chevette",
   "PowerHp": 123,
+  "RawClass": "CopaClassicB",
+  "ServerVehicleId": -1155860123,
   "TopSpeedKph": 191,
   "TorqueNm": 125,
   "Transmission": "5 Speed H-Pattern",

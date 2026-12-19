@@ -17,6 +17,10 @@ public record CarInfo : ICatalogEntity
     // Not unique: the same car appears in several classes and seasons (e.g. BMW M4 GT3 DTM in DTM 2023 and 2024).
     public required string Name { get; init; }
 
+    // Set only when the game shows the car differently from DefaultDisplayName.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? DisplayNameOverride { get; init; }
+
     // Copied from the info line the game shows when a car is selected; null or empty until captured.
     // The model year isn't shown there, but often appears in the class name.
 
@@ -37,7 +41,10 @@ public record CarInfo : ICatalogEntity
     public int? WeightWithDriverKg { get; init; }
 
     [JsonIgnore]
-    public string DisplayName => this.Name;
+    public string DefaultDisplayName => R3eCarDisplayName.Default(this.Name, this.Class);
+
+    [JsonIgnore]
+    public string DisplayName => this.DisplayNameOverride ?? this.DefaultDisplayName;
 
     [JsonIgnore]
     public string Id => Slug.Create($"{this.Name} {this.GameId}");

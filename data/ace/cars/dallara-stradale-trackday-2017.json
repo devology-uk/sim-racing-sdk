@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 55,
   "Gears": 6,
+  "LeagueClass": "GT",
   "Manufacturer": "Dallara",
   "MaxRpm": null,
   "MaxSpeedKmh": 280,

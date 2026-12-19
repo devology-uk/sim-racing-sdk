@@ -18,6 +18,8 @@
   "Manufacturer": "Aston Martin",
   "Model": "Aston Martin Vantage GT4 Evo",
   "PowerHp": 468,
+  "RawClass": "GT4",
+  "ServerVehicleId": -524222514,
   "TopSpeedKph": 282,
   "TorqueNm": 568,
   "Transmission": "6 Speed Sequential",

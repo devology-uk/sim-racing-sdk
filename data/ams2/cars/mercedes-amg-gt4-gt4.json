@@ -18,6 +18,8 @@
   "Manufacturer": "Mercedes",
   "Model": "Mercedes-AMG GT4",
   "PowerHp": 460,
+  "RawClass": "GT4",
+  "ServerVehicleId": -855144880,
   "TopSpeedKph": 280,
   "TorqueNm": 568,
   "Transmission": "6 Speed Sequential",

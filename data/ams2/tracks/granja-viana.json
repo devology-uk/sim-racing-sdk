@@ -13,6 +13,7 @@
       "LengthM": 980,
       "MaxGridSize": 28,
       "Name": "Copa São Paulo Kart Stage 2",
+      "ServerTrackId": -939269561,
       "TrackType": "Kart"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 1010,
       "MaxGridSize": 28,
       "Name": "Granja Viana Kart 101",
+      "ServerTrackId": -844021865,
       "TrackType": "Kart"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 990,
       "MaxGridSize": 28,
       "Name": "Granja Viana Kart 102",
+      "ServerTrackId": 553029608,
       "TrackType": "Kart"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 800,
       "MaxGridSize": 28,
       "Name": "Granja Viana Kart 121",
+      "ServerTrackId": 1153901510,
       "TrackType": "Kart"
     }
   ],

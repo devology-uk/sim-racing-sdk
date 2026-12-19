@@ -18,6 +18,8 @@
   "Manufacturer": "Gillet",
   "Model": "Gillet Vertigo Streiff",
   "PowerHp": 374,
+  "RawClass": "GTR_04",
+  "ServerVehicleId": -1807987305,
   "TopSpeedKph": 260,
   "TorqueNm": 422,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Corvette Z06 GT3.R",
   "PowerHp": 561,
+  "RawClass": "GT3_Gen2",
+  "ServerVehicleId": 9617015,
   "TopSpeedKph": 300,
   "TorqueNm": 671,
   "Transmission": "6 Speed Sequential",

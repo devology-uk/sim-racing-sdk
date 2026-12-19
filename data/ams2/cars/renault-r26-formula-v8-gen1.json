@@ -18,6 +18,8 @@
   "Manufacturer": "Renault",
   "Model": "Renault R26",
   "PowerHp": 716,
+  "RawClass": "F-V8_Gen1",
+  "ServerVehicleId": -1938396064,
   "TopSpeedKph": 325,
   "TorqueNm": 301,
   "Transmission": "7 Speed Sequential",

@@ -13,6 +13,7 @@
       "LengthM": 910,
       "MaxGridSize": 16,
       "Name": "Ascurra Dirt",
+      "ServerTrackId": 1328659519,
       "TrackType": "Rallycross"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 910,
       "MaxGridSize": 16,
       "Name": "Ascurra RX",
+      "ServerTrackId": -2021270791,
       "TrackType": "Rallycross"
     }
   ],

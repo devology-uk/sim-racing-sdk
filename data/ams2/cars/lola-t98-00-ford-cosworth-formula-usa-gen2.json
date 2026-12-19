@@ -18,6 +18,8 @@
   "Manufacturer": "Lola",
   "Model": "Lola T98/00 Ford-Cosworth",
   "PowerHp": 875,
+  "RawClass": "F-USA_Gen2",
+  "ServerVehicleId": 1408764300,
   "TopSpeedKph": 335,
   "TorqueNm": 448,
   "Transmission": "6 Speed Sequential",

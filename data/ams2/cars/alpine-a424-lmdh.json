@@ -18,6 +18,8 @@
   "Manufacturer": "Alpine",
   "Model": "Alpine A424",
   "PowerHp": 670,
+  "RawClass": "LMDh",
+  "ServerVehicleId": -1404454397,
   "TopSpeedKph": 330,
   "TorqueNm": 596,
   "Transmission": "7 Speed Sequential",

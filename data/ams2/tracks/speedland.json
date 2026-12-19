@@ -13,6 +13,7 @@
       "LengthM": 960,
       "MaxGridSize": 14,
       "Name": "Speedland Kart 1",
+      "ServerTrackId": 756011139,
       "TrackType": "Kart"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 980,
       "MaxGridSize": 14,
       "Name": "Speedland Kart 2",
+      "ServerTrackId": -588458518,
       "TrackType": "Kart"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 430,
       "MaxGridSize": 14,
       "Name": "Speedland Kart 3",
+      "ServerTrackId": -327486946,
       "TrackType": "Kart"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 580,
       "MaxGridSize": 14,
       "Name": "Speedland Kart 4",
+      "ServerTrackId": -1941017299,
       "TrackType": "Kart"
     }
   ],

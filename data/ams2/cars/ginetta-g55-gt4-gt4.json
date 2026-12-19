@@ -18,6 +18,8 @@
   "Manufacturer": "Ginetta",
   "Model": "Ginetta G55 GT4",
   "PowerHp": 373,
+  "RawClass": "GT4",
+  "ServerVehicleId": 379055283,
   "TopSpeedKph": 262,
   "TorqueNm": 469,
   "Transmission": "6 Speed Sequential",

@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 51,
   "Gears": 8,
+  "LeagueClass": "Road",
   "Manufacturer": "Mercedes-AMG",
   "MaxRpm": null,
   "MaxSpeedKmh": 270,

@@ -13,6 +13,7 @@
       "LengthM": 4900,
       "MaxGridSize": 40,
       "Name": "Jacarepaguá Historic 2005",
+      "ServerTrackId": 393495474,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 5000,
       "MaxGridSize": 40,
       "Name": "Jacarepaguá Historic 1988",
+      "ServerTrackId": -89774641,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 3000,
       "MaxGridSize": 32,
       "Name": "Jacarepaguá Historic 2005 Oval",
+      "ServerTrackId": -1081969582,
       "TrackType": "Oval"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 3300,
       "MaxGridSize": 40,
       "Name": "Jacarepaguá Historic 2012 SCB",
+      "ServerTrackId": -467386624,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 3040,
       "MaxGridSize": 40,
       "Name": "Jacarepaguá Historic 2012 Short",
+      "ServerTrackId": 1891554116,
       "TrackType": "Circuit"
     }
   ],

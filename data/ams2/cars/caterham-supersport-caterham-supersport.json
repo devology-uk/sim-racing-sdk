@@ -18,6 +18,8 @@
   "Manufacturer": "Caterham",
   "Model": "Caterham Supersport",
   "PowerHp": 122,
+  "RawClass": "Cat_Supersport",
+  "ServerVehicleId": 851522805,
   "TopSpeedKph": 190,
   "TorqueNm": 162,
   "Transmission": "5 Speed H-Pattern",

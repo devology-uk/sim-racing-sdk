@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 80,
   "Gears": 7,
+  "LeagueClass": "GT",
   "Manufacturer": "Lamborghini",
   "MaxRpm": null,
   "MaxSpeedKmh": 310,

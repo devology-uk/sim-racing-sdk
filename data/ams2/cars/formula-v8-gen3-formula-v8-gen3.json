@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula V8 Gen3",
   "PowerHp": 754,
+  "RawClass": "F-Reiza",
+  "ServerVehicleId": 1948072701,
   "TopSpeedKph": 325,
   "TorqueNm": 316,
   "Transmission": "7 Speed Sequential",

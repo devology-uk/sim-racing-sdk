@@ -3,6 +3,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using NLog;
 using NLog.Extensions.Logging;
+using SimRacingSdk.Acc.Core.Models;
 using SimRacingSdk.Acc.Demo.Abstractions;
 using SimRacingSdk.Acc.Demo.CarExplorer;
 using SimRacingSdk.Acc.Demo.Controls.Console;
@@ -12,6 +13,7 @@ using SimRacingSdk.Acc.Demo.TrackExplorer;
 using SimRacingSdk.Acc.Monitor;
 using SimRacingSdk.Acc.SharedMemory;
 using SimRacingSdk.Acc.Udp;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.LogViewer;
 using SimRacingSdk.Wpf.Shared.Logging;
 
@@ -70,7 +72,9 @@ public partial class App : Application
         services.AddTransient<ConsoleControlViewModel>();
         services.AddTransient<LogViewerViewModel>();
         services.AddTransient<CarExplorerViewModel>();
+        services.AddTransient<ILeagueCatalogExporter<AccCarInfo>, AccLeagueCarExporter>();
         services.AddTransient<TrackExplorerViewModel>();
+        services.AddTransient<ILeagueCatalogExporter<AccTrackInfo>, AccLeagueTrackExporter>();
         services.AddTransient<IGameInfoDemo, GameInfoDemo>();
         services.AddTransient<ISharedMemoryDemo, SharedMemoryDemo>();
         services.AddTransient<IUdpDemo, UdpDemo>();

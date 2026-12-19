@@ -13,6 +13,7 @@
       "LengthM": 3210,
       "MaxGridSize": 48,
       "Name": "Fontan Oval Historic",
+      "ServerTrackId": -606500494,
       "TrackType": "Oval"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3210,
       "MaxGridSize": 32,
       "Name": "Auto Club Speedway Oval",
+      "ServerTrackId": 1602044389,
       "TrackType": "Oval"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4500,
       "MaxGridSize": 30,
       "Name": "Auto Club Speedway Sports Car Course",
+      "ServerTrackId": -1899621736,
       "TrackType": "Circuit"
     }
   ],

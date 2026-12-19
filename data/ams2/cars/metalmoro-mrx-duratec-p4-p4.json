@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro MRX Duratec P4",
   "PowerHp": 311,
+  "RawClass": "P4",
+  "ServerVehicleId": -181636428,
   "TopSpeedKph": 250,
   "TorqueNm": 349,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 996 GT3 RSR",
   "PowerHp": 457,
+  "RawClass": "GT2_05",
+  "ServerVehicleId": 2119768860,
   "TopSpeedKph": 306,
   "TorqueNm": 426,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "Alpine",
   "Model": "Alpine A110 GT4 Evo",
   "PowerHp": 396,
+  "RawClass": "GT4",
+  "ServerVehicleId": 969706465,
   "TopSpeedKph": 285,
   "TorqueNm": 463,
   "Transmission": "6 Speed Sequential",

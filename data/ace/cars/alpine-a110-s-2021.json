@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 45,
   "Gears": 7,
+  "LeagueClass": "GT",
   "Manufacturer": "Alpine",
   "MaxRpm": null,
   "MaxSpeedKmh": 275,

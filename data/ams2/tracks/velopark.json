@@ -13,6 +13,7 @@
       "LengthM": 2270,
       "MaxGridSize": 20,
       "Name": "Velopark 2017 STT",
+      "ServerTrackId": -1732031247,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 2270,
       "MaxGridSize": 34,
       "Name": "Velopark 2017",
+      "ServerTrackId": -1642426225,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 2150,
       "MaxGridSize": 34,
       "Name": "Velopark 2010",
+      "ServerTrackId": 193535285,
       "TrackType": "Circuit"
     }
   ],

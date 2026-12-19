@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren Cosworth MP4/1C",
   "PowerHp": 526,
+  "RawClass": "F-Retro_Gen3",
+  "ServerVehicleId": 2005556145,
   "TopSpeedKph": 307,
   "TorqueNm": 392,
   "Transmission": "5 Speed H-Pattern",

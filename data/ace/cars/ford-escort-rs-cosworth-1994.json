@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 55,
   "Gears": 5,
+  "LeagueClass": "Touring",
   "Manufacturer": "Ford",
   "MaxRpm": null,
   "MaxSpeedKmh": 230,

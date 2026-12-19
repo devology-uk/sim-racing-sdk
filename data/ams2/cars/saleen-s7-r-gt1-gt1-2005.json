@@ -18,6 +18,8 @@
   "Manufacturer": "Saleen",
   "Model": "Saleen S7-R GT1",
   "PowerHp": 600,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": 109500005,
   "TopSpeedKph": 307,
   "TorqueNm": 745,
   "Transmission": "6 Speed Sequential",

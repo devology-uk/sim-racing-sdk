@@ -18,6 +18,8 @@
   "Manufacturer": "Reynard",
   "Model": "Reynard 2Ki Toyota",
   "PowerHp": 917,
+  "RawClass": "F-USA_Gen3",
+  "ServerVehicleId": -564338836,
   "TopSpeedKph": 340,
   "TorqueNm": 465,
   "Transmission": "6 Speed Sequential",

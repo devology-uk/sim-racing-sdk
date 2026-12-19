@@ -13,6 +13,7 @@
       "LengthM": 6210,
       "MaxGridSize": 48,
       "Name": "Bathurst 2020",
+      "ServerTrackId": 1080325116,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 6170,
       "MaxGridSize": 32,
       "Name": "Bathurst Historic 1983",
+      "ServerTrackId": -620880244,
       "TrackType": "Circuit"
     }
   ],

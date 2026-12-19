@@ -13,21 +13,21 @@ public partial class CarExplorerViewModel : ObservableObject
     private Ams2CarInfo? selectedCar = null;
 
     [ObservableProperty]
-    private string selectedClass = string.Empty;
+    private CarClassOption? selectedClass;
 
     public CarExplorerViewModel(IAms2CarInfoProvider carInfoProvider)
     {
         this.carInfoProvider = carInfoProvider;
     }
 
-    public ObservableCollection<string> CarClasses { get; } = [];
+    public ObservableCollection<CarClassOption> CarClasses { get; } = [];
     public ObservableCollection<Ams2CarInfo> Cars { get; } = [];
 
     internal void Init()
     {
         foreach(var carClass in this.carInfoProvider.GetCarClasses())
         {
-            this.CarClasses.Add(carClass);
+            this.CarClasses.Add(new CarClassOption(carClass, this.RawClassOf(carClass)));
         }
 
         if(this.CarClasses.Count > 0)
@@ -36,11 +36,15 @@ public partial class CarExplorerViewModel : ObservableObject
         }
     }
 
-    partial void OnSelectedClassChanged(string value)
+    partial void OnSelectedClassChanged(CarClassOption? value)
     {
         this.Cars.Clear();
+        if(value is null)
+        {
+            return;
+        }
 
-        foreach(var ams2CarInfo in this.carInfoProvider.GetCarInfosForClass(value))
+        foreach(var ams2CarInfo in this.carInfoProvider.GetCarInfosForClass(value.Name))
         {
             this.Cars.Add(ams2CarInfo);
         }
@@ -49,5 +53,10 @@ public partial class CarExplorerViewModel : ObservableObject
         {
             this.SelectedCar = this.Cars[0];
         }
+    }
+
+    private string? RawClassOf(string carClass)
+    {
+        return this.carInfoProvider.GetCarInfosForClass(carClass).FirstOrDefault()?.RawClass;
     }
 }

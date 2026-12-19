@@ -18,6 +18,8 @@
   "Manufacturer": "Renault",
   "Model": "Renault R28",
   "PowerHp": 727,
+  "RawClass": "F-V8_Gen2",
+  "ServerVehicleId": -403158996,
   "TopSpeedKph": 325,
   "TorqueNm": 307,
   "Transmission": "7 Speed Sequential",

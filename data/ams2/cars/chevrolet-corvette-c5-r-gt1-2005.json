@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Corvette C5-R",
   "PowerHp": 584,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": -957838629,
   "TopSpeedKph": 322,
   "TorqueNm": 833,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro MRX Duratec Turbo P2",
   "PowerHp": 372,
+  "RawClass": "P2",
+  "ServerVehicleId": 703591920,
   "TopSpeedKph": 260,
   "TorqueNm": 426,
   "Transmission": "6 Speed Sequential",

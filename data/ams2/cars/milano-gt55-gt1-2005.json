@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Milano GT55",
   "PowerHp": 576,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": 760386338,
   "TopSpeedKph": 307,
   "TorqueNm": 667,
   "Transmission": "6 Speed Sequential",

@@ -1,15 +1,18 @@
 ﻿using System.Collections.ObjectModel;
 using System.IO;
+using System.Windows;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.Acc.Core.Abstractions;
 using SimRacingSdk.Acc.Core.Models;
+using SimRacingSdk.DataManager.Shared.League;
 
 namespace SimRacingSdk.Acc.Demo.CarExplorer;
 
 public partial class CarExplorerViewModel : ObservableObject
 {
     private readonly IAccCarInfoProvider carInfoProvider;
+    private readonly ILeagueCatalogExporter<AccCarInfo> leagueCarExporter;
 
     [ObservableProperty]
     private AccCarInfo? selectedCar = null;
@@ -17,9 +20,10 @@ public partial class CarExplorerViewModel : ObservableObject
     [ObservableProperty]
     private string selectedClass = string.Empty;
 
-    public CarExplorerViewModel(IAccCarInfoProvider carInfoProvider)
+    public CarExplorerViewModel(IAccCarInfoProvider carInfoProvider, ILeagueCatalogExporter<AccCarInfo> leagueCarExporter)
     {
         this.carInfoProvider = carInfoProvider;
+        this.leagueCarExporter = leagueCarExporter;
     }
 
     public ObservableCollection<string> CarClasses { get; } = [];
@@ -45,6 +49,16 @@ public partial class CarExplorerViewModel : ObservableObject
             streamWriter.WriteLine(carInfo);
             streamWriter.Flush();
         }
+    }
+
+    [RelayCommand]
+    private void ExportLeagueJson()
+    {
+        var result = this.leagueCarExporter.Export(this.carInfoProvider.GetCarInfos());
+        var message = result.IsWritten
+            ? $"Exported {result.WrittenCount} cars to {result.Path}"
+            : $"Nothing written. Fix these first:\n{string.Join("\n", result.Problems)}";
+        MessageBox.Show(message, "League JSON Export");
     }
 
     internal void Init()

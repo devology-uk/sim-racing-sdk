@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Passat Classic FL",
   "PowerHp": 173,
+  "RawClass": "CopaClassicFL",
+  "ServerVehicleId": 1661024873,
   "TopSpeedKph": 190,
   "TorqueNm": 220,
   "Transmission": "5 Speed H-Pattern",

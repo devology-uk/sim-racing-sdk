@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 32,
   "Gears": 5,
+  "LeagueClass": "Road",
   "Manufacturer": "Morgan",
   "MaxRpm": null,
   "MaxSpeedKmh": 209,

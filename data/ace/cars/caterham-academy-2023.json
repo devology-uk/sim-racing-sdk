@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 36,
   "Gears": 5,
+  "LeagueClass": "Sport",
   "Manufacturer": "Caterham",
   "MaxRpm": null,
   "MaxSpeedKmh": 200,

@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 60,
   "Gears": 4,
+  "LeagueClass": "GT:Historic",
   "Manufacturer": "Nissan",
   "MaxRpm": null,
   "MaxSpeedKmh": 201,

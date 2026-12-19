@@ -20,7 +20,7 @@ public class AceCarCsvExporter : ICatalogExporter<CarInfo>
     {
         return string.Join(",",
             CsvExportFile.Quoted(FullName(car)),
-            CsvExportFile.Quoted(car.RacingClass),
+            CsvExportFile.Quoted(car.LeagueClass),
             CsvExportFile.Quoted(car.Year.ToString(CultureInfo.InvariantCulture)),
             CsvExportFile.Quoted(car.Manufacturer),
             CsvExportFile.Quoted(car.ModelId),
@@ -29,6 +29,31 @@ public class AceCarCsvExporter : ICatalogExporter<CarInfo>
 
     private static string FullName(CarInfo car)
     {
-        return string.IsNullOrEmpty(car.Variant) ? $"{car.Manufacturer} {car.Name}" : $"{car.Manufacturer} {car.Variant}";
+        return string.IsNullOrEmpty(car.Variant)
+            ? $"{car.Manufacturer} {car.Name}"
+            : $"{car.Manufacturer} {ModelWithVariant(car.Name, car.Variant)}";
+    }
+
+    private static string ModelWithVariant(string name, string variant)
+    {
+        var nameWords = name.Split(' ');
+        var variantWords = variant.Split(' ');
+        var overlap = OverlappingWordCount(nameWords, variantWords);
+
+        return string.Join(' ', nameWords.Concat(variantWords.Skip(overlap)));
+    }
+
+    // Many variants repeat the model ("485 CSR" + "485 CSR Road"), so the shared words are written once.
+    private static int OverlappingWordCount(string[] nameWords, string[] variantWords)
+    {
+        for (var count = Math.Min(nameWords.Length, variantWords.Length); count > 0; count--)
+        {
+            if (nameWords.TakeLast(count).SequenceEqual(variantWords.Take(count), StringComparer.OrdinalIgnoreCase))
+            {
+                return count;
+            }
+        }
+
+        return 0;
     }
 }

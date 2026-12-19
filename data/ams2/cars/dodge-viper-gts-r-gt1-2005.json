@@ -18,6 +18,8 @@
   "Manufacturer": "Dodge",
   "Model": "Dodge Viper GTS-R",
   "PowerHp": 638,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": -1768443172,
   "TopSpeedKph": 332,
   "TorqueNm": 798,
   "Transmission": "6 Speed Sequential",

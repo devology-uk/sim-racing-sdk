@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro AJR Gen2 Nissan",
   "PowerHp": 561,
+  "RawClass": "P1Gen2",
+  "ServerVehicleId": -68656752,
   "TopSpeedKph": 280,
   "TorqueNm": 618,
   "Transmission": "6 Speed Sequential",

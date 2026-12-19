@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 120,
   "Gears": 6,
+  "LeagueClass": "GT4",
   "Manufacturer": "Audi",
   "MaxRpm": null,
   "MaxSpeedKmh": 280,

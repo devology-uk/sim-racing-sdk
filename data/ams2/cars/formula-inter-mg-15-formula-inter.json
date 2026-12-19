@@ -18,6 +18,8 @@
   "Manufacturer": "Lopes",
   "Model": "Formula Inter MG-15",
   "PowerHp": 161,
+  "RawClass": "F-Inter",
+  "ServerVehicleId": -67190685,
   "TopSpeedKph": 205,
   "TorqueNm": 186,
   "Transmission": "5 Speed H-Pattern",

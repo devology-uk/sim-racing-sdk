@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Passat Classic B",
   "PowerHp": 120,
+  "RawClass": "CopaClassicB",
+  "ServerVehicleId": 1700425966,
   "TopSpeedKph": 185,
   "TorqueNm": 123,
   "Transmission": "5 Speed H-Pattern",

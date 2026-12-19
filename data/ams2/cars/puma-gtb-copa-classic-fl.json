@@ -18,6 +18,8 @@
   "Manufacturer": "Puma",
   "Model": "Puma GTB",
   "PowerHp": 212,
+  "RawClass": "CopaClassicFL",
+  "ServerVehicleId": -609305506,
   "TopSpeedKph": 235,
   "TorqueNm": 319,
   "Transmission": "4 Speed H-Pattern",

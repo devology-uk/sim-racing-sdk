@@ -18,6 +18,8 @@
   "Manufacturer": "Brabham",
   "Model": "Brabham BT44",
   "PowerHp": 480,
+  "RawClass": "F-Retro_Gen1",
+  "ServerVehicleId": -1025098540,
   "TopSpeedKph": 295,
   "TorqueNm": 358,
   "Transmission": "5 Speed H-Pattern",

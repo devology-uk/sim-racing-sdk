@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren 570S GT4",
   "PowerHp": 455,
+  "RawClass": "GT4",
+  "ServerVehicleId": 850609487,
   "TopSpeedKph": 260,
   "TorqueNm": 475,
   "Transmission": "7 Speed Sequential",

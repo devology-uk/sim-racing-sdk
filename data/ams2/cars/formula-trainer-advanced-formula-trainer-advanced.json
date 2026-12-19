@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Trainer Advanced",
   "PowerHp": 155,
+  "RawClass": "F-Trainer_A",
+  "ServerVehicleId": 1982976051,
   "TopSpeedKph": 250,
   "TorqueNm": 180,
   "Transmission": "4 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro AJR Gen2 Chevrolet",
   "PowerHp": 593,
+  "RawClass": "P1Gen2",
+  "ServerVehicleId": -1164814162,
   "TopSpeedKph": 290,
   "TorqueNm": 700,
   "Transmission": "6 Speed Sequential",

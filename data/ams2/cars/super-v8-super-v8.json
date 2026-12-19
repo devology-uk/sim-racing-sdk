@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Super V8",
   "PowerHp": 631,
+  "RawClass": "SuperV8",
+  "ServerVehicleId": 253111186,
   "TopSpeedKph": 300,
   "TorqueNm": 637,
   "Transmission": "6 Speed Sequential",

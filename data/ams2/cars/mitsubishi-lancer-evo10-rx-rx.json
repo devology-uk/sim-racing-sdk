@@ -18,6 +18,8 @@
   "Manufacturer": "Mitsubishi",
   "Model": "Mitsubishi Lancer Evo10 RX",
   "PowerHp": 595,
+  "RawClass": "RX",
+  "ServerVehicleId": 512055145,
   "TopSpeedKph": 220,
   "TorqueNm": 920,
   "Transmission": "6 Speed Sequential",

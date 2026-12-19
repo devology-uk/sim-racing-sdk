@@ -9,42 +9,41 @@
   "EngineLayout": "Mid",
   "FuelTankL": 53,
   "Gears": 6,
+  "LeagueClass": "Sport",
   "Manufacturer": "Lotus",
   "MaxRpm": null,
   "MaxSpeedKmh": 290,
-  "ModelId": "preset_emira_mech_1",
+  "ModelId": "preset_emira_mech_2",
   "Name": "Emira",
   "PerformanceRating": 13.3,
   "PowerPs": 406,
   "RacingClass": "",
+  "RawCarModel": "",
   "SetupSchema": {
-    "Tyres": {
-      "Enabled": true,
-      "Front": {
-        "HasPressure": true,
-        "HasCamber": true,
-        "HasToe": true,
-        "HasCaster": false
-      },
-      "Rear": {
-        "HasPressure": true,
-        "HasCamber": true,
-        "HasToe": true,
-        "HasCaster": false
-      }
+    "Aero": {
+      "Enabled": false,
+      "HasFrontRideHeight": false,
+      "HasFrontWingAngle": false,
+      "HasRearRideHeight": false,
+      "HasRearWingAngle": false
+    },
+    "Dampers": {
+      "Enabled": false,
+      "HasFastBump": false,
+      "HasFastRebound": false
     },
     "Electronics": {
       "Enabled": true,
-      "HasTractionControl": true,
-      "HasTractionControl2": false,
       "HasAbs": false,
-      "HasEsc": true,
-      "HasTurboBoost": false,
       "HasEngineMap": false,
       "HasErsDeploymentMap": false,
-      "HasErsRechargeLevel": false,
       "HasErsHeatCharging": false,
-      "HasTelemetryLaps": true
+      "HasErsRechargeLevel": false,
+      "HasEsc": true,
+      "HasTelemetryLaps": true,
+      "HasTractionControl": true,
+      "HasTractionControl2": false,
+      "HasTurboBoost": false
     },
     "FuelAndStrategy": {
       "Enabled": true,
@@ -53,29 +52,32 @@
     },
     "Suspension": {
       "Enabled": false,
-      "HasWheelRate": false,
-      "HasFrontAntiRollBar": false,
-      "HasRearAntiRollBar": false,
       "HasBrakeBias": false,
       "HasBrakeTorqueMultiplier": false,
-      "HasSteerRatio": false,
-      "HasBumpstopRate": false,
       "HasBumpstopRange": false,
-      "HasDifferentialPreload": false,
+      "HasBumpstopRate": false,
       "HasDifferentialCoast": false,
-      "HasDifferentialPower": false
+      "HasDifferentialPower": false,
+      "HasDifferentialPreload": false,
+      "HasFrontAntiRollBar": false,
+      "HasRearAntiRollBar": false,
+      "HasSteerRatio": false,
+      "HasWheelRate": false
     },
-    "Dampers": {
-      "Enabled": false,
-      "HasFastBump": false,
-      "HasFastRebound": false
-    },
-    "Aero": {
-      "Enabled": false,
-      "HasFrontRideHeight": false,
-      "HasRearRideHeight": false,
-      "HasFrontWingAngle": false,
-      "HasRearWingAngle": false
+    "Tyres": {
+      "Enabled": true,
+      "Front": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      },
+      "Rear": {
+        "HasCamber": true,
+        "HasCaster": false,
+        "HasPressure": true,
+        "HasToe": true
+      }
     }
   },
   "TorqueNm": 430,

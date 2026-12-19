@@ -18,6 +18,8 @@
   "Manufacturer": "Volkswagen",
   "Model": "Volkswagen Polo",
   "PowerHp": 128,
+  "RawClass": "TSICup",
+  "ServerVehicleId": -1170240161,
   "TopSpeedKph": 190,
   "TorqueNm": 235,
   "Transmission": "6 Speed Sequential",

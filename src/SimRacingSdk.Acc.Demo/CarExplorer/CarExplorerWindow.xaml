@@ -14,6 +14,8 @@
     <Window.InputBindings>
         <KeyBinding Gesture="CTRL+SHIFT+ALT+C"
                     Command="{Binding ExportCsvCommand}" />
+        <KeyBinding Gesture="CTRL+SHIFT+ALT+J"
+                    Command="{Binding ExportLeagueJsonCommand}" />
     </Window.InputBindings>
     <Grid>
         <Grid.ColumnDefinitions>

@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": null,
   "Gears": null,
+  "LeagueClass": "Road",
   "Manufacturer": "Alfa Romeo",
   "MaxRpm": null,
   "MaxSpeedKmh": 200,

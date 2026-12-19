@@ -18,6 +18,8 @@
   "Manufacturer": "Lola",
   "Model": "Lola B2K00 Mercedes-Benz",
   "PowerHp": 895,
+  "RawClass": "F-USA_Gen3",
+  "ServerVehicleId": 1305671580,
   "TopSpeedKph": 340,
   "TorqueNm": 455,
   "Transmission": "6 Speed Sequential",

@@ -103,6 +103,7 @@
                         <Grid.RowDefinitions>
                             <RowDefinition Height="Auto" />
                             <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
                         </Grid.RowDefinitions>
 
                         <Label Grid.Row="0"
@@ -148,6 +149,14 @@
                         <TextBox Grid.Row="1"
                                  Grid.Column="5"
                                  Text="{Binding Longitude, UpdateSourceTrigger=LostFocus}" />
+
+                        <Label Grid.Row="2"
+                               Grid.Column="0"
+                               Content="Server Name" />
+                        <TextBox Grid.Row="2"
+                                 Grid.Column="1"
+                                 Text="{Binding ServerName, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                 ToolTip="The track name the Dedicated Server's events files use, when it differs from Name. Leave blank when it's the same" />
                     </Grid>
 
                     <Separator Margin="0,15,0,15" />
@@ -189,6 +198,7 @@
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="Auto" />
                                 <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
                             </Grid.RowDefinitions>
 
                             <Label Grid.Row="0"
@@ -216,6 +226,14 @@
                             <TextBox Grid.Row="1"
                                      Grid.Column="3"
                                      Text="{Binding MaxPitSlot, UpdateSourceTrigger=LostFocus}" />
+
+                            <Label Grid.Row="2"
+                                   Grid.Column="0"
+                                   Content="Server Name" />
+                            <TextBox Grid.Row="2"
+                                     Grid.Column="1"
+                                     Text="{Binding ServerName, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                     ToolTip="The layout name the Dedicated Server's events files use, when it differs from Layout Name. Leave blank when it's the same" />
                         </Grid>
                     </Grid>
 
@@ -229,6 +247,18 @@
                                   SelectedValuePath="Id"
                                   SelectedValue="{Binding RealLayoutId}"
                                   ToolTip="The real circuit layout this is, for its corner numbers and names. Blank when not linked. New real layouts appear after Generate Core Provider in the Tracks Data Manager and a rebuild" />
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal"
+                                Margin="235,10,0,0"
+                                DataContext="{Binding Editor.Layouts.SelectedItem}">
+                        <Label Content="Display Name" />
+                        <TextBox Width="420"
+                                 Text="{Binding DisplayNameOverride, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                 ToolTip="The name as the game shows it, when the default below is wrong. Leave blank to use the default" />
+                        <TextBlock Margin="10,0,0,0"
+                                   VerticalAlignment="Center"
+                                   Text="{Binding DefaultDisplayName, StringFormat='Default: {0}'}" />
                     </StackPanel>
 
                     <Separator Margin="0,15,0,15" />
@@ -255,6 +285,19 @@
                                    VerticalAlignment="Center"
                                    TextWrapping="Wrap" />
                     </StackPanel>
+
+                    <DockPanel Margin="0,8,0,0">
+                        <Button Content="Export League JSON"
+                                DockPanel.Dock="Left"
+                                VerticalAlignment="Top"
+                                Command="{Binding ExportLeagueJsonCommand}"
+                                Padding="10,4"
+                                Margin="0,0,15,0"
+                                ToolTip="Writes every track layout saved here to ace-tracks.json in Documents, for accleaguetools. Nothing is written if two layouts share an id or display name" />
+                        <TextBlock Text="{Binding LeagueExportStatusMessage}"
+                                   VerticalAlignment="Center"
+                                   TextWrapping="Wrap" />
+                    </DockPanel>
                 </StackPanel>
             </GroupBox>
         </Grid>

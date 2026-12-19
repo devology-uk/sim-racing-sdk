@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Corvette GTP",
   "PowerHp": 802,
+  "RawClass": "Group C",
+  "ServerVehicleId": 373176631,
   "TopSpeedKph": 355,
   "TorqueNm": 770,
   "Transmission": "5 Speed H-Pattern",

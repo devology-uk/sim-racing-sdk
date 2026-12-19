@@ -18,6 +18,8 @@
   "Manufacturer": "Lotus",
   "Model": "Lotus 72E",
   "PowerHp": 480,
+  "RawClass": "F-Retro_Gen1",
+  "ServerVehicleId": 435621847,
   "TopSpeedKph": 294,
   "TorqueNm": 358,
   "Transmission": "5 Speed H-Pattern",

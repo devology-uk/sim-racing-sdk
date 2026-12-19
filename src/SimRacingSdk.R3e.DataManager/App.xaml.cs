@@ -1,6 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using SimRacingSdk.DataManager.Shared;
 using SimRacingSdk.DataManager.Shared.Catalog;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Session;
 using SimRacingSdk.R3e.Core;
 using SimRacingSdk.R3e.DataManager.Cars;
@@ -34,9 +35,11 @@ public partial class App : DataManagerApplication
         services.UseCatalogRepository<CarInfo>("cars");
         services.AddSingleton<ICatalogGenerator<CarInfo>, R3eCarProviderGenerator>();
         services.AddSingleton<ICatalogImporter<CarInfo>, CarCatalogImporter>();
+        services.AddSingleton<ILeagueCatalogExporter<CarInfo>, R3eLeagueCarExporter>();
         services.UseCatalogRepository<TrackInfo>("tracks");
         services.AddSingleton<ICatalogGenerator<TrackInfo>, R3eTrackProviderGenerator>();
         services.AddSingleton<ICatalogImporter<TrackInfo>, TrackCatalogImporter>();
+        services.AddSingleton<ILeagueCatalogExporter<TrackInfo>, R3eLeagueTrackExporter>();
 
         services.AddSingleton<ISetupMapRepository, SetupMapRepository>();
         services.AddSingleton<IOwnedCarStore, OwnedCarStore>();

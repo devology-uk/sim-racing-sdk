@@ -18,6 +18,8 @@
   "Manufacturer": "Volkswagen",
   "Model": "Volkswagen Virtus",
   "PowerHp": 128,
+  "RawClass": "TSICup",
+  "ServerVehicleId": -1137512839,
   "TopSpeedKph": 190,
   "TorqueNm": 235,
   "Transmission": "6 Speed Sequential",

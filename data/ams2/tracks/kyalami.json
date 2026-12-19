@@ -13,6 +13,7 @@
       "LengthM": 4520,
       "MaxGridSize": 48,
       "Name": "Kyalami",
+      "ServerTrackId": 2018595322,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4040,
       "MaxGridSize": 26,
       "Name": "Kyalami Historic 1976",
+      "ServerTrackId": -1384297883,
       "TrackType": "Circuit"
     }
   ],

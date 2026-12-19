@@ -13,6 +13,7 @@
       "LengthM": 3160,
       "MaxGridSize": 48,
       "Name": "Long Beach",
+      "ServerTrackId": 1731699995,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3160,
       "MaxGridSize": 20,
       "Name": "Long Beach STT",
+      "ServerTrackId": -1976903313,
       "TrackType": "Circuit"
     }
   ],

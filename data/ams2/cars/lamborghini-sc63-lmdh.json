@@ -18,6 +18,8 @@
   "Manufacturer": "Lamborghini",
   "Model": "Lamborghini SC63",
   "PowerHp": 670,
+  "RawClass": "LMDh",
+  "ServerVehicleId": 1122735892,
   "TopSpeedKph": 330,
   "TorqueNm": 650,
   "Transmission": "7 Speed Sequential",

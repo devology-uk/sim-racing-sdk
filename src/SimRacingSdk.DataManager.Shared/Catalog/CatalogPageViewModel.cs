@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Session;
 using SimRacingSdk.DataManager.Shared.Storage;
 
@@ -15,6 +16,7 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
     private readonly List<TEntity> entities;
     private readonly ICatalogExporter<TEntity> exporter;
     private readonly ICatalogGenerator<TEntity> generator;
+    private readonly ILeagueCatalogExporter<TEntity> leagueExporter;
     private readonly string pageKey;
     private readonly IEntityRepository<TEntity> repository;
     private readonly ISessionStateStore sessionStateStore;
@@ -27,6 +29,9 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
 
     [ObservableProperty]
     private string generateStatusMessage = string.Empty;
+
+    [ObservableProperty]
+    private string leagueExportStatusMessage = string.Empty;
 
     [ObservableProperty]
     private string saveStatusMessage = string.Empty;
@@ -54,12 +59,25 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         ICatalogGenerator<TEntity> generator,
         ICatalogExporter<TEntity> exporter,
         ISessionStateStore sessionStateStore)
+        : this(pageKey, editor, repository, generator, exporter, NoLeagueCatalogExporter<TEntity>.Instance, sessionStateStore)
+    {
+    }
+
+    protected CatalogPageViewModel(
+        string pageKey,
+        TEditor editor,
+        IEntityRepository<TEntity> repository,
+        ICatalogGenerator<TEntity> generator,
+        ICatalogExporter<TEntity> exporter,
+        ILeagueCatalogExporter<TEntity> leagueExporter,
+        ISessionStateStore sessionStateStore)
     {
         this.pageKey = pageKey;
         this.Editor = editor;
         this.repository = repository;
         this.generator = generator;
         this.exporter = exporter;
+        this.leagueExporter = leagueExporter;
         this.sessionStateStore = sessionStateStore;
         this.entities = repository.GetAll().ToList();
     }
@@ -146,6 +164,15 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         var paths = this.exporter.Export(this.entities);
         this.ExportStatusMessage =
             $"Exported {this.entities.Count} {this.pageKey.ToLowerInvariant()} to {string.Join(" and ", paths)} at {DateTime.Now:HH:mm:ss}.";
+    }
+
+    [RelayCommand]
+    private void ExportLeagueJson()
+    {
+        var result = this.leagueExporter.Export(this.entities);
+        this.LeagueExportStatusMessage = result.IsWritten
+            ? $"Exported {result.WrittenCount} {this.pageKey.ToLowerInvariant()} to {result.Path} at {DateTime.Now:HH:mm:ss}."
+            : $"Nothing written. Fix these first: {string.Join("; ", result.Problems)}.";
     }
 
     [RelayCommand]

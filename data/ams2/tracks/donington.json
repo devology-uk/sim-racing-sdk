@@ -13,6 +13,7 @@
       "LengthM": 4020,
       "MaxGridSize": 38,
       "Name": "Donington GP",
+      "ServerTrackId": 1497365379,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3180,
       "MaxGridSize": 38,
       "Name": "Donington National",
+      "ServerTrackId": -865646115,
       "TrackType": "Circuit"
     }
   ],

@@ -18,6 +18,8 @@
   "Manufacturer": "Lamborghini",
   "Model": "Lamborghini Huracan Super Trofeo EVO2",
   "PowerHp": 620,
+  "RawClass": "Super Trofeo",
+  "ServerVehicleId": -1685046747,
   "TopSpeedKph": 284,
   "TorqueNm": 568,
   "Transmission": "6 Speed Sequential",

@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 70,
   "Gears": 6,
+  "LeagueClass": "Touring:Historic",
   "Manufacturer": "Toyota",
   "MaxRpm": 8000,
   "MaxSpeedKmh": 280,

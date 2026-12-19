@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Gol Classic FL",
   "PowerHp": 173,
+  "RawClass": "CopaClassicFL",
+  "ServerVehicleId": -45848101,
   "TopSpeedKph": 205,
   "TorqueNm": 220,
   "Transmission": "4 Speed H-Pattern",

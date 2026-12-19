@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 52,
   "Gears": 6,
+  "LeagueClass": "Touring",
   "Manufacturer": "BMW",
   "MaxRpm": null,
   "MaxSpeedKmh": 302,

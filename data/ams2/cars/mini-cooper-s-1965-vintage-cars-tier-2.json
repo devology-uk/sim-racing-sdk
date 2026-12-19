@@ -1,6 +1,6 @@
 {
   "Ams2CarId": null,
-  "Class": "Vintage Cars Tier 2",
+  "Class": "Vintage Cars - Tier 2",
   "Differential": "NA",
   "DisplacementL": 1.27,
   "DlcPack": null,
@@ -18,6 +18,8 @@
   "Manufacturer": "MINI",
   "Model": "MINI Cooper S 1965",
   "PowerHp": 108,
+  "RawClass": "TC60S2",
+  "ServerVehicleId": 1330326301,
   "TopSpeedKph": 180,
   "TorqueNm": 138,
   "Transmission": "4 Speed H-Pattern",

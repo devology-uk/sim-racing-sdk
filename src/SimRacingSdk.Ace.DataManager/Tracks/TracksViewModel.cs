@@ -1,4 +1,5 @@
 using SimRacingSdk.DataManager.Shared.Catalog;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Session;
 using SimRacingSdk.DataManager.Shared.Storage;
 
@@ -10,8 +11,10 @@ public class TracksViewModel : CatalogPageViewModel<TrackInfo, TrackEditorViewMo
         IEntityRepository<TrackInfo> trackRepository,
         ICatalogGenerator<TrackInfo> trackProviderGenerator,
         ICatalogExporter<TrackInfo> trackCsvExporter,
+        ILeagueCatalogExporter<TrackInfo> leagueTrackExporter,
         ISessionStateStore sessionStateStore)
-        : base("Tracks", new TrackEditorViewModel(), trackRepository, trackProviderGenerator, trackCsvExporter, sessionStateStore)
+        : base("Tracks", new TrackEditorViewModel(), trackRepository, trackProviderGenerator, trackCsvExporter,
+            leagueTrackExporter, sessionStateStore)
     {
         this.Initialise();
     }

@@ -87,6 +87,8 @@
                       AutoGenerateColumns="False"
                       IsReadOnly="True">
                 <DataGrid.Columns>
+                    <DataGridTextColumn Header="Display Name"
+                                        Binding="{Binding DisplayName}" />
                     <DataGridTextColumn Header="Manufacturer"
                                         Binding="{Binding Manufacturer}" />
                     <DataGridTextColumn Header="Name"
@@ -121,6 +123,21 @@
                         <TextBlock Text="{Binding SaveStatusMessage}"
                                    VerticalAlignment="Center" />
                     </StackPanel>
+
+
+                    <DockPanel DataContext="{Binding Editor}"
+                               Margin="0,0,0,10">
+                        <Label DockPanel.Dock="Left"
+                               Content="Display Name" />
+                        <TextBox DockPanel.Dock="Left"
+                                 Width="320"
+                                 Text="{Binding DisplayNameOverride, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}"
+                                 ToolTip="Only fill this in when the game shows the car differently from the default. Leave blank to follow the default, which updates as you edit the other fields" />
+                        <TextBlock Margin="10,0,0,0"
+                                   VerticalAlignment="Center"
+                                   TextWrapping="Wrap"
+                                   Text="{Binding DefaultDisplayName, StringFormat='Default: {0}'}" />
+                    </DockPanel>
 
                     <Grid DataContext="{Binding Editor}">
                         <Grid.ColumnDefinitions>

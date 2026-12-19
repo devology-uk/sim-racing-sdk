@@ -13,6 +13,7 @@
       "LengthM": 13620,
       "MaxGridSize": 60,
       "Name": "Circuit des 24 Heures du Mans",
+      "ServerTrackId": 1060182346,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 13650,
       "MaxGridSize": 48,
       "Name": "Circuit des 24 Heures du Mans Historic 2005",
+      "ServerTrackId": 999948974,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4180,
       "MaxGridSize": 32,
       "Name": "Le Mans Circuit Bugatti",
+      "ServerTrackId": 1446740417,
       "TrackType": "Circuit"
     }
   ],

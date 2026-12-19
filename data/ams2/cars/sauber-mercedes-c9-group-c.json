@@ -18,6 +18,8 @@
   "Manufacturer": "Mercedes",
   "Model": "Sauber Mercedes C9",
   "PowerHp": 850,
+  "RawClass": "Group C",
+  "ServerVehicleId": 65306143,
   "TopSpeedKph": 360,
   "TorqueNm": 1008,
   "Transmission": "5 Speed H-Pattern",

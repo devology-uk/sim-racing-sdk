@@ -5,6 +5,8 @@ namespace SimRacingSdk.R3e.Core.Models;
 public record R3eCarInfo
 {
     public string Class { get; init; }
+    // What the player sees in the game: the Data Manager's display name rule, or its override.
+    public string DisplayName { get; init; }
     // As the game shows it, e.g. "RWD".
     public string Drivetrain { get; init; }
     // The game shows the engine as "1.8L Inline-4": capacity 1.8, layout "Inline-4".

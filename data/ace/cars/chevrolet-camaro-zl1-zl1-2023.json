@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 72,
   "Gears": 6,
+  "LeagueClass": "GT",
   "Manufacturer": "Chevrolet",
   "MaxRpm": null,
   "MaxSpeedKmh": 318,

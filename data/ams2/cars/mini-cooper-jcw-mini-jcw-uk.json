@@ -1,6 +1,6 @@
 {
   "Ams2CarId": null,
-  "Class": "MINI JCW UK",
+  "Class": "Mini JCW UK",
   "Differential": "NA",
   "DisplacementL": 2,
   "DlcPack": null,
@@ -18,6 +18,8 @@
   "Manufacturer": "MINI",
   "Model": "MINI Cooper JCW",
   "PowerHp": 278,
+  "RawClass": "MiniChallenge",
+  "ServerVehicleId": 1818602836,
   "TopSpeedKph": 260,
   "TorqueNm": 351,
   "Transmission": "6 Speed Sequential",

@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 49,
   "Gears": 5,
+  "LeagueClass": "Touring:Historic",
   "Manufacturer": "Alfa Romeo",
   "MaxRpm": null,
   "MaxSpeedKmh": 225,

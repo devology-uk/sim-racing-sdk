@@ -18,6 +18,8 @@
   "Manufacturer": "Caterham",
   "Model": "Caterham Academy",
   "PowerHp": 121,
+  "RawClass": "Cat_Academy",
+  "ServerVehicleId": -950775810,
   "TopSpeedKph": 188,
   "TorqueNm": 158,
   "Transmission": "5 Speed Sequential",

@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 90,
   "Gears": 5,
+  "LeagueClass": "Touring:Historic",
   "Manufacturer": "Peugeot",
   "MaxRpm": null,
   "MaxSpeedKmh": 210,

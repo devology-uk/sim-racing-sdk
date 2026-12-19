@@ -18,6 +18,8 @@
   "Manufacturer": "Mercedes",
   "Model": "Mercedes-AMG GT3 Evo",
   "PowerHp": 541,
+  "RawClass": "GT3_Gen2",
+  "ServerVehicleId": 160008140,
   "TopSpeedKph": 300,
   "TorqueNm": 671,
   "Transmission": "6 Speed Sequential",

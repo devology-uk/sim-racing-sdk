@@ -18,6 +18,8 @@
   "Manufacturer": "Spyker",
   "Model": "Spyker C8 Spyder GT2-R",
   "PowerHp": 459,
+  "RawClass": "GT2_05",
+  "ServerVehicleId": -1609635929,
   "TopSpeedKph": 300,
   "TorqueNm": 445,
   "Transmission": "6 Speed Sequential",

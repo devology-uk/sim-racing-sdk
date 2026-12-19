@@ -18,6 +18,8 @@
   "Manufacturer": "Reynard",
   "Model": "Reynard 2Ki Ford-Cosworth",
   "PowerHp": 910,
+  "RawClass": "F-USA_Gen3",
+  "ServerVehicleId": 990042821,
   "TopSpeedKph": 340,
   "TorqueNm": 465,
   "Transmission": "6 Speed Sequential",

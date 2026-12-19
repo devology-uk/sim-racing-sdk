@@ -13,6 +13,7 @@
       "LengthM": 4900,
       "MaxGridSize": 48,
       "Name": "Imola",
+      "ServerTrackId": 731129913,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4930,
       "MaxGridSize": 26,
       "Name": "Imola Historic 2005",
+      "ServerTrackId": 533874158,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4930,
       "MaxGridSize": 26,
       "Name": "Imola Historic 2001",
+      "ServerTrackId": -29732804,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 5040,
       "MaxGridSize": 26,
       "Name": "Imola Historic 1988",
+      "ServerTrackId": 1544603199,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 5010,
       "MaxGridSize": 26,
       "Name": "Imola Historic 1972",
+      "ServerTrackId": 1003427592,
       "TrackType": "Circuit"
     }
   ],

@@ -18,6 +18,8 @@
   "Manufacturer": "Brabham",
   "Model": "Brabham Alfa Romeo BT46B",
   "PowerHp": 510,
+  "RawClass": "F-Retro_Gen2",
+  "ServerVehicleId": 476615325,
   "TopSpeedKph": 295,
   "TorqueNm": 419,
   "Transmission": "6 Speed H-Pattern",

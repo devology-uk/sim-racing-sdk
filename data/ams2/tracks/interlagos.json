@@ -13,6 +13,7 @@
       "LengthM": 4290,
       "MaxGridSize": 48,
       "Name": "Interlagos GP",
+      "ServerTrackId": -1478712571,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4290,
       "MaxGridSize": 48,
       "Name": "Interlagos Stock Car Brasil",
+      "ServerTrackId": 420324528,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4320,
       "MaxGridSize": 32,
       "Name": "Interlagos Historic 1993",
+      "ServerTrackId": 1641699173,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 4320,
       "MaxGridSize": 32,
       "Name": "Interlagos Historic 1991",
+      "ServerTrackId": 930258290,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 7920,
       "MaxGridSize": 32,
       "Name": "Interlagos Historic 1976",
+      "ServerTrackId": 1312214486,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 3230,
       "MaxGridSize": 32,
       "Name": "Interlagos Historic 1978 Outer",
+      "ServerTrackId": -1704124105,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 1120,
       "MaxGridSize": 38,
       "Name": "Interlagos Kart One",
+      "ServerTrackId": 228315736,
       "TrackType": "Kart"
     },
     {
@@ -83,6 +90,7 @@
       "LengthM": 1120,
       "MaxGridSize": 38,
       "Name": "Interlagos Kart Two",
+      "ServerTrackId": 870961348,
       "TrackType": "Kart"
     },
     {
@@ -93,6 +101,7 @@
       "LengthM": 690,
       "MaxGridSize": 38,
       "Name": "Interlagos Kart Three",
+      "ServerTrackId": 1869056157,
       "TrackType": "Kart"
     }
   ],

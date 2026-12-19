@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 45,
   "Gears": 6,
+  "LeagueClass": "Cup",
   "Manufacturer": "Mazda",
   "MaxRpm": 7500,
   "MaxSpeedKmh": 240,

@@ -18,6 +18,8 @@
   "Manufacturer": "Ligier",
   "Model": "Ligier JS2 R",
   "PowerHp": 352,
+  "RawClass": "LES_2025",
+  "ServerVehicleId": 1561601348,
   "TopSpeedKph": 260,
   "TorqueNm": 444,
   "Transmission": "6 Speed Sequential",

@@ -13,6 +13,7 @@
       "LengthM": 4310,
       "MaxGridSize": 32,
       "Name": "Spielberg",
+      "ServerTrackId": 735562025,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 2330,
       "MaxGridSize": 32,
       "Name": "Spielberg Short",
+      "ServerTrackId": 1819432538,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 2330,
       "MaxGridSize": 20,
       "Name": "Spielberg STT",
+      "ServerTrackId": 1524591075,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 5890,
       "MaxGridSize": 26,
       "Name": "Spielberg Historic 1974",
+      "ServerTrackId": -213305159,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 4310,
       "MaxGridSize": 26,
       "Name": "Spielberg Historic 2001",
+      "ServerTrackId": -407158417,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 5910,
       "MaxGridSize": 34,
       "Name": "Spielberg Historic 1977",
+      "ServerTrackId": -100668052,
       "TrackType": "Circuit"
     }
   ],

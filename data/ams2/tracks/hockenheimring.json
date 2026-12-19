@@ -13,6 +13,7 @@
       "LengthM": 4570,
       "MaxGridSize": 48,
       "Name": "Hockenheim",
+      "ServerTrackId": -435924753,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 1120,
       "MaxGridSize": 8,
       "Name": "Hockenheim Rallycross",
+      "ServerTrackId": 761864750,
       "TrackType": "Rallycross"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 3690,
       "MaxGridSize": 30,
       "Name": "Hockenheim National",
+      "ServerTrackId": -327427534,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 2630,
       "MaxGridSize": 30,
       "Name": "Hockenheim Short A",
+      "ServerTrackId": 239659483,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 2600,
       "MaxGridSize": 30,
       "Name": "Hockenheim Short B",
+      "ServerTrackId": 230784137,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 6820,
       "MaxGridSize": 30,
       "Name": "Hockenheim Historic 2001",
+      "ServerTrackId": -108270200,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 2630,
       "MaxGridSize": 20,
       "Name": "Hockenheim STT",
+      "ServerTrackId": -1567974516,
       "TrackType": "Circuit"
     },
     {
@@ -83,6 +90,7 @@
       "LengthM": 6790,
       "MaxGridSize": 36,
       "Name": "Hockenheim Historic 1988",
+      "ServerTrackId": 534374248,
       "TrackType": "Circuit"
     },
     {
@@ -93,6 +101,7 @@
       "LengthM": 2630,
       "MaxGridSize": 36,
       "Name": "Hockenheim Historic 1988 Short",
+      "ServerTrackId": -543681041,
       "TrackType": "Circuit"
     },
     {
@@ -103,6 +112,7 @@
       "LengthM": 6780,
       "MaxGridSize": 36,
       "Name": "Hockenheim Historic 1977",
+      "ServerTrackId": 473366003,
       "TrackType": "Circuit"
     }
   ],

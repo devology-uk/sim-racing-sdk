@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 911 GT1-98",
   "PowerHp": 554,
+  "RawClass": "GT1",
+  "ServerVehicleId": 1076438091,
   "TopSpeedKph": 295,
   "TorqueNm": 604,
   "Transmission": "6 Speed Sequential",

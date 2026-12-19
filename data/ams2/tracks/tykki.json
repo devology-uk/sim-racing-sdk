@@ -13,6 +13,7 @@
       "LengthM": 1010,
       "MaxGridSize": 8,
       "Name": "Tykki RX",
+      "ServerTrackId": 1637229097,
       "TrackType": "Rallycross"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 750,
       "MaxGridSize": 16,
       "Name": "Tykki Tarmac",
+      "ServerTrackId": -1627472795,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 910,
       "MaxGridSize": 16,
       "Name": "Tykki Dirt 1",
+      "ServerTrackId": 779269607,
       "TrackType": "Rallycross"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 1680,
       "MaxGridSize": 16,
       "Name": "Tykki Dirt 2",
+      "ServerTrackId": -1929604728,
       "TrackType": "Rallycross"
     }
   ],

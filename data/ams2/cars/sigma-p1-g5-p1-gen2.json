@@ -18,6 +18,8 @@
   "Manufacturer": "Sigma",
   "Model": "Sigma P1 G5",
   "PowerHp": 593,
+  "RawClass": "P1Gen2",
+  "ServerVehicleId": -1720554236,
   "TopSpeedKph": 317,
   "TorqueNm": 697,
   "Transmission": "6 Speed Sequential",

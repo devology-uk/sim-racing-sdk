@@ -18,6 +18,8 @@
   "Manufacturer": "Cadillac",
   "Model": "Cadillac V-Series.R",
   "PowerHp": 670,
+  "RawClass": "LMDh",
+  "ServerVehicleId": 16119375,
   "TopSpeedKph": 330,
   "TorqueNm": 610,
   "Transmission": "7 Speed Sequential",

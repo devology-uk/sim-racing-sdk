@@ -4,6 +4,10 @@ namespace SimRacingSdk.R3e.DataManager.Tracks;
 
 public record TrackLayoutInfo
 {
+    // Set only when the game shows the layout differently from its default display name.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? DisplayNameOverride { get; init; }
+
     // Owned by the game's r3e-data.json and refreshed by Import From Game. GameId is what shared
     // memory reports as LayoutId; GridSize is the layout's MaxNumberOfVehicles.
     public required int GameId { get; init; }

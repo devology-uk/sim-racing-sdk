@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Passat Hot Cars",
   "PowerHp": 165,
+  "RawClass": "Hot Cars",
+  "ServerVehicleId": 390318757,
   "TopSpeedKph": 210,
   "TorqueNm": 211,
   "Transmission": "4 Speed H-Pattern",

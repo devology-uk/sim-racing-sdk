@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 992 GT3 R",
   "PowerHp": 544,
+  "RawClass": "GT3_Gen2",
+  "ServerVehicleId": -519566358,
   "TopSpeedKph": 302,
   "TorqueNm": 508,
   "Transmission": "6 Speed Sequential",

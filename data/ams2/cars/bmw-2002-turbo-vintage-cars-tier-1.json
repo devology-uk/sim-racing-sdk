@@ -1,6 +1,6 @@
 {
   "Ams2CarId": null,
-  "Class": "Vintage Cars Tier 1",
+  "Class": "Vintage Cars - Tier 1",
   "Differential": "NA",
   "DisplacementL": 1.99,
   "DlcPack": null,
@@ -18,6 +18,8 @@
   "Manufacturer": "BMW",
   "Model": "BMW 2002 Turbo",
   "PowerHp": 190,
+  "RawClass": "TC60S",
+  "ServerVehicleId": 143364290,
   "TopSpeedKph": 220,
   "TorqueNm": 252,
   "Transmission": "5 Speed H-Pattern",

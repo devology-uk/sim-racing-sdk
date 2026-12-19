@@ -18,6 +18,8 @@
   "Manufacturer": "Panoz",
   "Model": "Panoz Esperante GTR-1",
   "PowerHp": 597,
+  "RawClass": "GT1",
+  "ServerVehicleId": -871253931,
   "TopSpeedKph": 295,
   "TorqueNm": 673,
   "Transmission": "6 Speed Sequential",

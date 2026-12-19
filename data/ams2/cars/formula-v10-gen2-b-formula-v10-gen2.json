@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula V10 Gen2 (B)",
   "PowerHp": 816,
+  "RawClass": "F-V10_Gen2",
+  "ServerVehicleId": 523915852,
   "TopSpeedKph": 340,
   "TorqueNm": 331,
   "Transmission": "7 Speed Sequential",

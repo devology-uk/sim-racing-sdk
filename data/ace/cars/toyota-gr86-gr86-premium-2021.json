@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 50,
   "Gears": 6,
+  "LeagueClass": "GT",
   "Manufacturer": "Toyota",
   "MaxRpm": 7400,
   "MaxSpeedKmh": 225,

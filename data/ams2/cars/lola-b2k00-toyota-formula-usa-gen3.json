@@ -18,6 +18,8 @@
   "Manufacturer": "Lola",
   "Model": "Lola B2K00 Toyota",
   "PowerHp": 917,
+  "RawClass": "F-USA_Gen3",
+  "ServerVehicleId": -1883533152,
   "TopSpeedKph": 340,
   "TorqueNm": 465,
   "Transmission": "6 Speed Sequential",

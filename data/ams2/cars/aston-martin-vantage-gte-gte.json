@@ -18,6 +18,8 @@
   "Manufacturer": "Aston Martin",
   "Model": "Aston Martin Vantage GTE",
   "PowerHp": 548,
+  "RawClass": "GTE",
+  "ServerVehicleId": 1401532035,
   "TopSpeedKph": 288,
   "TorqueNm": 622,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "Caterham",
   "Model": "Caterham Superlight",
   "PowerHp": 177,
+  "RawClass": "Cat_Superlight",
+  "ServerVehicleId": -1660644383,
   "TopSpeedKph": 215,
   "TorqueNm": 175,
   "Transmission": "6 Speed Sequential",

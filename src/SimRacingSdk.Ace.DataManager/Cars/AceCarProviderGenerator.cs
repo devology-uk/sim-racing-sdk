@@ -41,6 +41,7 @@ public class AceCarProviderGenerator : ICatalogGenerator<CarInfo>
                + $"Categories = {Text(car.Categories)}, "
                + $"Cylinders = {NullableNumber(car.Cylinders)}, "
                + $"DisplacementL = {NullableNumber(car.DisplacementL)}, "
+               + $"DisplayName = {Text(car.DisplayName)}, "
                + $"DriveLayout = {Text(car.DriveLayout)}, "
                + $"Engine = {Text(car.Engine)}, "
                + $"EngineLayout = {Text(car.EngineLayout)}, "
@@ -194,6 +195,10 @@ public class AceCarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string Categories { get; init; }
                    public int? Cylinders { get; init; }
                    public double? DisplacementL { get; init; }
+
+                   // What the player sees in the game: the Data Manager's display name rule, or its override.
+                   public string DisplayName { get; init; }
+
                    public string DriveLayout { get; init; }
                    public string Engine { get; init; }
                    public string EngineLayout { get; init; }
@@ -218,11 +223,6 @@ public class AceCarProviderGenerator : ICatalogGenerator<CarInfo>
                    public int WeightKg { get; init; }
                    public int Year { get; init; }
                    public double ZeroToOneHundredKmh { get; init; }
-
-                   public string DisplayName =>
-                       string.IsNullOrEmpty(this.Variant)
-                           ? $"{this.Manufacturer} {this.Name}"
-                           : $"{this.Manufacturer} {this.Name} - {this.Variant}";
 
                    // The name the player sees, without the Variant.
                    public string ModelName => $"{this.Manufacturer} {this.Name}";

@@ -10,6 +10,10 @@ public record CarInfo : ICatalogEntity
     // every car since the game only ships its own content so far, but PMR supports mods.
     public required string Author { get; init; }
 
+    // Set only when the game shows the car differently from DefaultDisplayName.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? DisplayNameOverride { get; init; }
+
     public required double EngineDisplacementLitres { get; init; }
 
     // Rear/Front/Mid Engine - separate from PowertrainLayout since the game's own car screen shows
@@ -49,8 +53,12 @@ public record CarInfo : ICatalogEntity
     public required double WeightKg { get; init; }
     public required int Year { get; init; }
 
+    // PMR shows Manufacturer + Name.
     [JsonIgnore]
-    public string DisplayName => $"{this.Manufacturer} {this.Name}";
+    public string DefaultDisplayName => $"{this.Manufacturer} {this.Name}";
+
+    [JsonIgnore]
+    public string DisplayName => this.DisplayNameOverride ?? this.DefaultDisplayName;
 
     // The JSON file's name, derived from Manufacturer + Name + Year - includes Year because the old
     // PmrCarInfoProvider catalog already has two cars sharing a Manufacturer + Name (the 2024 and

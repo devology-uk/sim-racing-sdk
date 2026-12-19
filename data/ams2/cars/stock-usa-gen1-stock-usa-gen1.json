@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Stock USA Gen1",
   "PowerHp": 655,
+  "RawClass": "Stock_USA_Gen1",
+  "ServerVehicleId": 506087870,
   "TopSpeedKph": 393,
   "TorqueNm": 670,
   "Transmission": "4 Speed H-Pattern",

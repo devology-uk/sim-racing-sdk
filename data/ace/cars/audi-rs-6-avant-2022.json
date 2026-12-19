@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 73,
   "Gears": 8,
+  "LeagueClass": "Touring",
   "Manufacturer": "Audi",
   "MaxRpm": null,
   "MaxSpeedKmh": 250,

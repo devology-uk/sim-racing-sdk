@@ -18,6 +18,8 @@
   "Manufacturer": "Mercedes",
   "Model": "Mercedes-Benz CLK LM",
   "PowerHp": 597,
+  "RawClass": "GT1",
+  "ServerVehicleId": 1979398129,
   "TopSpeedKph": 300,
   "TorqueNm": 683,
   "Transmission": "6 Speed Sequential",

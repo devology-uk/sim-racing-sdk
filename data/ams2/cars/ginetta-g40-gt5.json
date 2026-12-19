@@ -18,6 +18,8 @@
   "Manufacturer": "Ginetta",
   "Model": "Ginetta G40",
   "PowerHp": 159,
+  "RawClass": "GT5",
+  "ServerVehicleId": 310900789,
   "TopSpeedKph": 215,
   "TorqueNm": 188,
   "Transmission": "6 Speed Sequential",

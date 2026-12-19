@@ -18,6 +18,8 @@
   "Manufacturer": "Ginetta",
   "Model": "Ginetta G58 Gen2",
   "PowerHp": 564,
+  "RawClass": "P1Gen2",
+  "ServerVehicleId": 1989434463,
   "TopSpeedKph": 282,
   "TorqueNm": 663,
   "Transmission": "6 Speed Sequential",

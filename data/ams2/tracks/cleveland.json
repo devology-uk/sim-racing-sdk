@@ -13,6 +13,7 @@
       "LengthM": 3380,
       "MaxGridSize": 32,
       "Name": "Cleveland GP",
+      "ServerTrackId": -2123543761,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3380,
       "MaxGridSize": 20,
       "Name": "Cleveland STT",
+      "ServerTrackId": 706432470,
       "TrackType": "Circuit"
     }
   ],

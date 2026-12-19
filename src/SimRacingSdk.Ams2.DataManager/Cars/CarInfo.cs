@@ -13,6 +13,10 @@ public record CarInfo : ICatalogEntity
     public required string Differential { get; init; }
     public required double DisplacementL { get; init; }
 
+    // Set only when the game shows the car differently from DefaultDisplayName.
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? DisplayNameOverride { get; init; }
+
     // Null for base-game cars.
     public string? DlcPack { get; init; }
 
@@ -34,6 +38,15 @@ public record CarInfo : ICatalogEntity
     public required string Model { get; init; }
 
     public required double PowerHp { get; init; }
+
+    // AMS2's internal class name, as shared memory and the dedicated server report it (e.g. "GT3_Gen2").
+    // Class holds the dedicated server's translated name; the game itself shows classes only as logos.
+    public string? RawClass { get; init; }
+
+    // The dedicated server's numeric vehicle id (its /api/list/vehicles), which results files and league tools use.
+    // Unique per car, unlike Model: the LMP2 Gen 1 and Gen 2 cars share a Model but not this id. Null until captured.
+    public int? ServerVehicleId { get; init; }
+
     public required int TopSpeedKph { get; init; }
     public required double TorqueNm { get; init; }
     public required string Transmission { get; init; }
@@ -44,8 +57,12 @@ public record CarInfo : ICatalogEntity
     public required double WeightKg { get; init; }
     public required double WheelBaseM { get; init; }
 
+    // AMS2 shows the Model once a class is picked.
     [JsonIgnore]
-    public string DisplayName => this.Model;
+    public string DefaultDisplayName => this.Model;
+
+    [JsonIgnore]
+    public string DisplayName => this.DisplayNameOverride ?? this.DefaultDisplayName;
 
     // Includes Class because some cars appear in two classes (e.g. Oreca 07 in LMP2 Gen 1 and Gen 2).
     [JsonIgnore]

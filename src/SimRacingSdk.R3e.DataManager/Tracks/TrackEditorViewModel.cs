@@ -1,3 +1,4 @@
+using System.Collections.Specialized;
 using CommunityToolkit.Mvvm.ComponentModel;
 using SimRacingSdk.DataManager.Shared.Catalog;
 
@@ -26,6 +27,11 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
     [ObservableProperty]
     private bool notInGameSelector;
 
+    public TrackEditorViewModel()
+    {
+        this.Layouts.Items.CollectionChanged += this.OnLayoutsChanged;
+    }
+
     public EditableCollection<TrackLayoutEditorViewModel> Layouts { get; } = new();
 
     public void LoadFrom(TrackInfo? track)
@@ -37,7 +43,7 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
         this.Longitude = track?.Longitude;
         this.Name = track?.Name ?? string.Empty;
         this.NotInGameSelector = track?.NotInGameSelector ?? false;
-        this.Layouts.Replace(track?.Layouts.Select(TrackLayoutEditorViewModel.From) ?? []);
+        this.Layouts.Replace(track?.Layouts.Select(layout => TrackLayoutEditorViewModel.From(layout, this.Name)) ?? []);
     }
 
     public void StartInGroup(string group)
@@ -58,5 +64,21 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
             Name = this.Name,
             NotInGameSelector = this.NotInGameSelector
         };
+    }
+
+    partial void OnNameChanged(string value)
+    {
+        foreach(var layout in this.Layouts.Items)
+        {
+            layout.TrackName = value;
+        }
+    }
+
+    private void OnLayoutsChanged(object? sender, NotifyCollectionChangedEventArgs e)
+    {
+        foreach(var layout in e.NewItems?.OfType<TrackLayoutEditorViewModel>() ?? [])
+        {
+            layout.TrackName = this.Name;
+        }
     }
 }

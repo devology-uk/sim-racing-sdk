@@ -36,6 +36,7 @@ public class R3eCarProviderGenerator : ICatalogGenerator<CarInfo>
     {
         return "        new() { "
                + $"Class = {Text(car.Class)}, "
+               + $"DisplayName = {Text(car.DisplayName)}, "
                + $"Drivetrain = {Text(car.Drivetrain)}, "
                + $"EngineCapacityLitres = {NullableNumber(car.EngineCapacityLitres)}, "
                + $"EngineLayout = {Text(car.EngineLayout)}, "
@@ -83,6 +84,8 @@ public class R3eCarProviderGenerator : ICatalogGenerator<CarInfo>
                public record R3eCarInfo
                {
                    public string Class { get; init; }
+                   // What the player sees in the game: the Data Manager's display name rule, or its override.
+                   public string DisplayName { get; init; }
                    // As the game shows it, e.g. "RWD".
                    public string Drivetrain { get; init; }
                    // The game shows the engine as "1.8L Inline-4": capacity 1.8, layout "Inline-4".

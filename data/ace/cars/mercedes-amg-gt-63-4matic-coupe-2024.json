@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 85,
   "Gears": 9,
+  "LeagueClass": "GT",
   "Manufacturer": "Mercedes-AMG",
   "MaxRpm": null,
   "MaxSpeedKmh": 315,

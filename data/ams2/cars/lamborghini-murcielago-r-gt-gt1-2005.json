@@ -18,6 +18,8 @@
   "Manufacturer": "Lamborghini",
   "Model": "Lamborghini Murcielago R-GT",
   "PowerHp": 593,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": 1380008006,
   "TopSpeedKph": 307,
   "TorqueNm": 705,
   "Transmission": "6 Speed Sequential",

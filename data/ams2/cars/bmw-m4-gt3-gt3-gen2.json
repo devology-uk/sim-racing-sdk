@@ -18,6 +18,8 @@
   "Manufacturer": "BMW",
   "Model": "BMW M4 GT3",
   "PowerHp": 549,
+  "RawClass": "GT3_Gen2",
+  "ServerVehicleId": 1311912387,
   "TopSpeedKph": 297,
   "TorqueNm": 636,
   "Transmission": "6 Speed Sequential",

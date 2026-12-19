@@ -13,6 +13,7 @@
       "LengthM": 4310,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.6 S",
+      "ServerTrackId": -44643975,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4250,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.6",
+      "ServerTrackId": -1914387303,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 2600,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.7",
+      "ServerTrackId": -1297377774,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 3320,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.8",
+      "ServerTrackId": -444279793,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 3330,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.9",
+      "ServerTrackId": 325651039,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 5650,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.12",
+      "ServerTrackId": 799677855,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 5940,
       "MaxGridSize": 32,
       "Name": "Buenos Aires Circuito No.15",
+      "ServerTrackId": -430748509,
       "TrackType": "Circuit"
     }
   ],

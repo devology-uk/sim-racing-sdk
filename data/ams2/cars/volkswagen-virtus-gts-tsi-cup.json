@@ -18,6 +18,8 @@
   "Manufacturer": "Volkswagen",
   "Model": "Volkswagen Virtus GTS",
   "PowerHp": 148,
+  "RawClass": "TSICup",
+  "ServerVehicleId": -1310963279,
   "TopSpeedKph": 200,
   "TorqueNm": 255,
   "Transmission": "6 Speed Sequential",

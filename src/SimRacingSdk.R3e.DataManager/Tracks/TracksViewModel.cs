@@ -3,6 +3,7 @@ using System.Text.Json;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.DataManager.Shared.Catalog;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Session;
 using SimRacingSdk.DataManager.Shared.Storage;
 using SimRacingSdk.R3e.DataManager.GameData;
@@ -25,8 +26,10 @@ public partial class TracksViewModel : CatalogPageViewModel<TrackInfo, TrackEdit
         IEntityRepository<TrackInfo> trackRepository,
         ICatalogGenerator<TrackInfo> trackProviderGenerator,
         ICatalogImporter<TrackInfo> trackImporter,
+        ILeagueCatalogExporter<TrackInfo> leagueTrackExporter,
         ISessionStateStore sessionStateStore)
-        : base("Tracks", new TrackEditorViewModel(), trackRepository, trackProviderGenerator, sessionStateStore)
+        : base("Tracks", new TrackEditorViewModel(), trackRepository, trackProviderGenerator, NoCatalogExporter<TrackInfo>.Instance,
+            leagueTrackExporter, sessionStateStore)
     {
         this.trackImporter = trackImporter;
         this.Initialise();

@@ -18,6 +18,8 @@
   "Manufacturer": "Ligier",
   "Model": "Ligier JS P4",
   "PowerHp": 392,
+  "RawClass": "LES_2025",
+  "ServerVehicleId": 478471898,
   "TopSpeedKph": 280,
   "TorqueNm": 443,
   "Transmission": "6 Speed H-Pattern",

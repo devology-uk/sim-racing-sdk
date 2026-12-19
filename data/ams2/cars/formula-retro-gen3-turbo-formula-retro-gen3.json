@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Retro Gen3 Turbo",
   "PowerHp": 830,
+  "RawClass": "F-Retro_Gen3",
+  "ServerVehicleId": 1408558396,
   "TopSpeedKph": 355,
   "TorqueNm": 565,
   "Transmission": "5 Speed H-Pattern",

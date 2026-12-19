@@ -18,6 +18,8 @@
   "Manufacturer": "BMW",
   "Model": "BMW M8 GTE",
   "PowerHp": 551,
+  "RawClass": "GTE",
+  "ServerVehicleId": 901145560,
   "TopSpeedKph": 285,
   "TorqueNm": 693,
   "Transmission": "6 Speed Sequential",

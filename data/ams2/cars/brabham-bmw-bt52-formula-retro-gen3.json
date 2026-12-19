@@ -18,6 +18,8 @@
   "Manufacturer": "Brabham",
   "Model": "Brabham BMW BT52",
   "PowerHp": 910,
+  "RawClass": "F-Retro_Gen3",
+  "ServerVehicleId": 280856873,
   "TopSpeedKph": 345,
   "TorqueNm": 780,
   "Transmission": "5 Speed H-Pattern",

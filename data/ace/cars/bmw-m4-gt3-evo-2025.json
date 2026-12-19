@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 120,
   "Gears": 6,
+  "LeagueClass": "GT3",
   "Manufacturer": "BMW",
   "MaxRpm": null,
   "MaxSpeedKmh": 300,

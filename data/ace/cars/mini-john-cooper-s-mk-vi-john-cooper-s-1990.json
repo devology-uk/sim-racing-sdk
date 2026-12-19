@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 34,
   "Gears": 4,
+  "LeagueClass": "Touring:Historic",
   "Manufacturer": "Mini",
   "MaxRpm": null,
   "MaxSpeedKmh": 163,

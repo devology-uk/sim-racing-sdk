@@ -18,6 +18,8 @@
   "Manufacturer": "MetalMoro",
   "Model": "MetalMoro AJR Gen2 Honda",
   "PowerHp": 575,
+  "RawClass": "P1Gen2",
+  "ServerVehicleId": 995681332,
   "TopSpeedKph": 305,
   "TorqueNm": 658,
   "Transmission": "6 Speed Sequential",

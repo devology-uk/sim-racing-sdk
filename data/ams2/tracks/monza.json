@@ -13,6 +13,7 @@
       "LengthM": 5790,
       "MaxGridSize": 48,
       "Name": "Monza Historic 2005",
+      "ServerTrackId": 421674434,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 5790,
       "MaxGridSize": 48,
       "Name": "Monza",
+      "ServerTrackId": -1257095693,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 2400,
       "MaxGridSize": 32,
       "Name": "Monza Junior",
+      "ServerTrackId": -2098177408,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 5800,
       "MaxGridSize": 32,
       "Name": "Monza Historic 1991",
+      "ServerTrackId": 1003665316,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 5750,
       "MaxGridSize": 26,
       "Name": "Monza Historic 1971",
+      "ServerTrackId": -332593300,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 2400,
       "MaxGridSize": 26,
       "Name": "Monza Historic 1971 Junior",
+      "ServerTrackId": -1956398437,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 10100,
       "MaxGridSize": 26,
       "Name": "Monza Historic 1971 10K",
+      "ServerTrackId": -2054918047,
       "TrackType": "Circuit"
     },
     {
@@ -83,6 +90,7 @@
       "LengthM": 10000,
       "MaxGridSize": 26,
       "Name": "Monza Historic 1971 10K (no chicane)",
+      "ServerTrackId": 612695202,
       "TrackType": "Circuit"
     },
     {
@@ -93,6 +101,7 @@
       "LengthM": 2040,
       "MaxGridSize": 20,
       "Name": "Monza STT",
+      "ServerTrackId": 256298636,
       "TrackType": "Circuit"
     }
   ],

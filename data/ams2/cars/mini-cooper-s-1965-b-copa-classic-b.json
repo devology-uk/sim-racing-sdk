@@ -18,6 +18,8 @@
   "Manufacturer": "MINI",
   "Model": "MINI Cooper S 1965 B",
   "PowerHp": 117,
+  "RawClass": "CopaClassicB",
+  "ServerVehicleId": -1075591999,
   "TopSpeedKph": 180,
   "TorqueNm": 149,
   "Transmission": "4 Speed H-Pattern",

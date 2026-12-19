@@ -18,6 +18,8 @@
   "Manufacturer": "Brabham",
   "Model": "Brabham BT26A",
   "PowerHp": 417,
+  "RawClass": "F-Vintage_Gen2",
+  "ServerVehicleId": -1201605905,
   "TopSpeedKph": 310,
   "TorqueNm": 326,
   "Transmission": "5 Speed H-Pattern",

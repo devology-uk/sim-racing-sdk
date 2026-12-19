@@ -18,6 +18,8 @@
   "Manufacturer": "Renault",
   "Model": "Renault R25",
   "PowerHp": 879,
+  "RawClass": "F-V10_Gen3",
+  "ServerVehicleId": -1611902643,
   "TopSpeedKph": 340,
   "TorqueNm": 342,
   "Transmission": "6 Speed Sequential",

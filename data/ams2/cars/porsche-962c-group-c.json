@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 962C",
   "PowerHp": 710,
+  "RawClass": "Group C",
+  "ServerVehicleId": 957632269,
   "TopSpeedKph": 345,
   "TorqueNm": 677,
   "Transmission": "5 Speed H-Pattern",

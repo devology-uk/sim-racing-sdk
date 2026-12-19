@@ -15,6 +15,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SimRacingSdk.DataManager.Shared\SimRacingSdk.DataManager.Shared.csproj" />
+    <!-- Referenced directly because App.xaml names one of its converters; the XAML compiler doesn't resolve it transitively. -->
+    <ProjectReference Include="..\SimRacingSdk.Wpf.Shared\SimRacingSdk.Wpf.Shared.csproj" />
   </ItemGroup>
 
   <ItemGroup>

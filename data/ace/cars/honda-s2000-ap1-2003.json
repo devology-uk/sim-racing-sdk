@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 50,
   "Gears": 6,
+  "LeagueClass": "Sport",
   "Manufacturer": "Honda",
   "MaxRpm": null,
   "MaxSpeedKmh": 240,

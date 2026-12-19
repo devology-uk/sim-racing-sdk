@@ -9,6 +9,7 @@
   "EngineLayout": "Rear",
   "FuelTankL": 120,
   "Gears": 7,
+  "LeagueClass": "GT2",
   "Manufacturer": "Porsche",
   "MaxRpm": 7200,
   "MaxSpeedKmh": 300,

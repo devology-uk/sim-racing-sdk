@@ -13,6 +13,7 @@
       "LengthM": 3080,
       "MaxGridSize": 40,
       "Name": "Guaporé",
+      "ServerTrackId": 2058166835,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3080,
       "MaxGridSize": 20,
       "Name": "Guaporé STT",
+      "ServerTrackId": -1949748308,
       "TrackType": "Circuit"
     }
   ],

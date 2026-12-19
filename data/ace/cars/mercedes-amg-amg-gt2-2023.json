@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 120,
   "Gears": 6,
+  "LeagueClass": "GT2",
   "Manufacturer": "Mercedes-AMG",
   "MaxRpm": null,
   "MaxSpeedKmh": 300,

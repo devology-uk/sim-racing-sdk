@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 150,
   "Gears": 7,
+  "LeagueClass": "Formula",
   "Manufacturer": "Ferrari",
   "MaxRpm": null,
   "MaxSpeedKmh": 350,

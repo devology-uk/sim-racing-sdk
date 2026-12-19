@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 68,
   "Gears": 8,
+  "LeagueClass": "Supercar",
   "Manufacturer": "Lamborghini",
   "MaxRpm": null,
   "MaxSpeedKmh": 343,
@@ -17,6 +18,7 @@
   "PerformanceRating": 15.6,
   "PowerPs": 920,
   "RacingClass": "",
+  "RawCarModel": "",
   "SetupSchema": {
     "Aero": {
       "Enabled": false,

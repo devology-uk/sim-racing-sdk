@@ -13,6 +13,7 @@
       "LengthM": 6510,
       "MaxGridSize": 48,
       "Name": "Road America",
+      "ServerTrackId": -398562049,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 6510,
       "MaxGridSize": 48,
       "Name": "Road America (Bend)",
+      "ServerTrackId": 372107672,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 6510,
       "MaxGridSize": 20,
       "Name": "Road America STT",
+      "ServerTrackId": 1508125921,
       "TrackType": "Circuit"
     }
   ],

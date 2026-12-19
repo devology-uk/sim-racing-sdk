@@ -9,6 +9,7 @@
   "EngineLayout": "Rear",
   "FuelTankL": 92,
   "Gears": 5,
+  "LeagueClass": "GT:Historic",
   "Manufacturer": "Porsche",
   "MaxRpm": null,
   "MaxSpeedKmh": 280,

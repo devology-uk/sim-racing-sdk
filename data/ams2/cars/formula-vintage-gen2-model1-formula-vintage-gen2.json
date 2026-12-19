@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Vintage Gen2 Model1",
   "PowerHp": 417,
+  "RawClass": "F-Vintage_Gen2",
+  "ServerVehicleId": -1988395354,
   "TopSpeedKph": 300,
   "TorqueNm": 326,
   "Transmission": "5 Speed H-Pattern",

@@ -18,6 +18,8 @@
   "Manufacturer": "Lister",
   "Model": "Lister Storm GTM",
   "PowerHp": 591,
+  "RawClass": "GT1_05",
+  "ServerVehicleId": -1064971214,
   "TopSpeedKph": 307,
   "TorqueNm": 774,
   "Transmission": "6 Speed Sequential",

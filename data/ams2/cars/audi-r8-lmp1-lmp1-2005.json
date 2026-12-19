@@ -18,6 +18,8 @@
   "Manufacturer": "Audi",
   "Model": "Audi R8 LMP1",
   "PowerHp": 548,
+  "RawClass": "LMP1_05",
+  "ServerVehicleId": 1466312296,
   "TopSpeedKph": 349,
   "TorqueNm": 675,
   "Transmission": "6 Speed Sequential",

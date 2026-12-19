@@ -1,14 +1,17 @@
 ﻿using System.Collections.ObjectModel;
 using System.IO;
+using System.Windows;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.Acc.Core.Abstractions;
 using SimRacingSdk.Acc.Core.Models;
+using SimRacingSdk.DataManager.Shared.League;
 
 namespace SimRacingSdk.Acc.Demo.TrackExplorer;
 
 public partial class TrackExplorerViewModel : ObservableObject
 {
+    private readonly ILeagueCatalogExporter<AccTrackInfo> leagueTrackExporter;
     private readonly IAccTrackInfoProvider trackInfoProvider;
 
     [ObservableProperty]
@@ -17,9 +20,10 @@ public partial class TrackExplorerViewModel : ObservableObject
     [ObservableProperty]
     private string selectedTrackName = string.Empty;
 
-    public TrackExplorerViewModel(IAccTrackInfoProvider trackInfoProvider)
+    public TrackExplorerViewModel(IAccTrackInfoProvider trackInfoProvider, ILeagueCatalogExporter<AccTrackInfo> leagueTrackExporter)
     {
         this.trackInfoProvider = trackInfoProvider;
+        this.leagueTrackExporter = leagueTrackExporter;
     }
 
     public ObservableCollection<string> TrackNames { get; } = [];
@@ -45,6 +49,16 @@ public partial class TrackExplorerViewModel : ObservableObject
             tracksStreamWriter.WriteLine(trackInfo);
             tracksStreamWriter.Flush();
         }
+    }
+
+    [RelayCommand]
+    private void ExportLeagueJson()
+    {
+        var result = this.leagueTrackExporter.Export(this.trackInfoProvider.GetTrackInfos());
+        var message = result.IsWritten
+            ? $"Exported {result.WrittenCount} tracks to {result.Path}"
+            : $"Nothing written. Fix these first:\n{string.Join("\n", result.Problems)}";
+        MessageBox.Show(message, "League JSON Export");
     }
 
     public void Init()

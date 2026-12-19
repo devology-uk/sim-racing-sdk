@@ -13,6 +13,7 @@
       "LengthM": 5260,
       "MaxGridSize": 48,
       "Name": "Watkins Glen GP",
+      "ServerTrackId": -875185854,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 5550,
       "MaxGridSize": 48,
       "Name": "Watkins Glen GP (Inner Loop)",
+      "ServerTrackId": -191952188,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 3900,
       "MaxGridSize": 48,
       "Name": "Watkins Glen Short",
+      "ServerTrackId": 2035789624,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 3940,
       "MaxGridSize": 48,
       "Name": "Watkins Glen Short (Inner Loop)",
+      "ServerTrackId": -619438500,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 3940,
       "MaxGridSize": 20,
       "Name": "Watkins Glen STT",
+      "ServerTrackId": 1836425306,
       "TrackType": "Circuit"
     }
   ],

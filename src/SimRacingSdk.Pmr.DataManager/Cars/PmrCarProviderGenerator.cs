@@ -42,6 +42,7 @@ public class PmrCarProviderGenerator : ICatalogGenerator<CarInfo>
         var id = Regex.Replace($"{car.Manufacturer} {car.Name} {car.Year}".Trim(), @"\s+", "_");
 
         return "        new() { "
+               + $"DisplayName = {CsString(car.DisplayName)}, "
                + $"EngineDisplacementLitres = {CsNumber(car.EngineDisplacementLitres)}, "
                + $"EngineLayout = {CsString(car.EngineLayout)}, "
                + $"EngineType = {CsString(car.EngineType)}, "
@@ -89,6 +90,9 @@ public class PmrCarProviderGenerator : ICatalogGenerator<CarInfo>
 
                public record PmrCarInfo
                {
+                   // What the player sees in the game: the Data Manager's display name rule, or its override.
+                   public string DisplayName { get; init; }
+
                    public double EngineDisplacementLitres { get; init; }
 
                    // Front/Mid/Rear Engine - separate from PowertrainLayout (the drivetrain) since the game's
@@ -129,8 +133,6 @@ public class PmrCarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string VehicleClass { get; init; }
                    public double WeightKg { get; init; }
                    public int Year { get; init; }
-
-                   public string DisplayName => $"{this.Manufacturer} {this.Name}";
                }
 
                """;

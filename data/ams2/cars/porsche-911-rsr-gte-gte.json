@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche 911 RSR GTE",
   "PowerHp": 545,
+  "RawClass": "GTE",
+  "ServerVehicleId": 24108228,
   "TopSpeedKph": 290,
   "TorqueNm": 545,
   "Transmission": "6 Speed Sequential",

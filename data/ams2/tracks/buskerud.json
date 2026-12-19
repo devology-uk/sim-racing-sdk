@@ -13,6 +13,7 @@
       "LengthM": 1530,
       "MaxGridSize": 32,
       "Name": "Buskerud Kart Long",
+      "ServerTrackId": -1786068114,
       "TrackType": "Kart"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 950,
       "MaxGridSize": 24,
       "Name": "Buskerud Kart Short",
+      "ServerTrackId": 2097280990,
       "TrackType": "Kart"
     }
   ],

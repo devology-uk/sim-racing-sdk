@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 50,
   "Gears": 5,
+  "LeagueClass": "Touring:Historic",
   "Manufacturer": "Renault",
   "MaxRpm": null,
   "MaxSpeedKmh": 204,

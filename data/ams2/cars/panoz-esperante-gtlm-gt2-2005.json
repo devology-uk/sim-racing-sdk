@@ -18,6 +18,8 @@
   "Manufacturer": "Panoz",
   "Model": "Panoz Esperante GTLM",
   "PowerHp": 471,
+  "RawClass": "GT2_05",
+  "ServerVehicleId": 2134184300,
   "TopSpeedKph": 300,
   "TorqueNm": 579,
   "Transmission": "6 Speed Sequential",

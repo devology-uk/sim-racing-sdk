@@ -29,7 +29,20 @@
                  ItemsSource="{Binding CarClasses}"
                  HorizontalAlignment="Left"
                  VerticalAlignment="Stretch"
-                 SelectedItem="{Binding SelectedClass, Mode=TwoWay}" />
+                 SelectedItem="{Binding SelectedClass, Mode=TwoWay}">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="{Binding RawClass, Converter={StaticResource Ams2ClassImageSourceConverter}}"
+                               Width="60"
+                               Height="24"
+                               Margin="0,2,8,2" />
+                        <TextBlock Text="{Binding Name}"
+                                   VerticalAlignment="Center" />
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
 
         <DataGrid Grid.Column="1"
                   Grid.Row="0"
@@ -92,11 +105,17 @@
                        Height="64" />
                 <Label Grid.Column="1"
                        Grid.Row="0"
-                       Grid.ColumnSpan="6"
+                       Grid.ColumnSpan="5"
                        FontWeight="Bold"
                        FontSize="16"
                        Content="{Binding Model}"
                        VerticalAlignment="Center" />
+                <Image Grid.Column="6"
+                       Grid.Row="0"
+                       Source="{Binding RawClass, Converter={StaticResource Ams2ClassImageSourceConverter}}"
+                       ToolTip="{Binding Class}"
+                       Height="48"
+                       Margin="10,0,0,0" />
 
                 <Label Grid.Column="0"
                        Grid.Row="1"

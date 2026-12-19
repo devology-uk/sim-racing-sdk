@@ -18,6 +18,8 @@
   "Manufacturer": "Reynard",
   "Model": "Reynard 2Ki Mercedes-Benz",
   "PowerHp": 895,
+  "RawClass": "F-USA_Gen3",
+  "ServerVehicleId": 290327508,
   "TopSpeedKph": 340,
   "TorqueNm": 455,
   "Transmission": "6 Speed Sequential",

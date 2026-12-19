@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Milano GT36",
   "PowerHp": 471,
+  "RawClass": "GT2_05",
+  "ServerVehicleId": -1941368649,
   "TopSpeedKph": 300,
   "TorqueNm": 409,
   "Transmission": "6 Speed Sequential",

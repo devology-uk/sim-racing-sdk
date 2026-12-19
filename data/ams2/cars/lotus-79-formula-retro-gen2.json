@@ -18,6 +18,8 @@
   "Manufacturer": "Lotus",
   "Model": "Lotus 79",
   "PowerHp": 501,
+  "RawClass": "F-Retro_Gen2",
+  "ServerVehicleId": 1439296671,
   "TopSpeedKph": 300,
   "TorqueNm": 373,
   "Transmission": "5 Speed H-Pattern",

@@ -13,6 +13,7 @@
       "LengthM": 4410,
       "MaxGridSize": 42,
       "Name": "Jerez Moto",
+      "ServerTrackId": -1602971785,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 4420,
       "MaxGridSize": 40,
       "Name": "Jerez Chicane",
+      "ServerTrackId": 1406264747,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 4210,
       "MaxGridSize": 32,
       "Name": "Jerez Historic 1988",
+      "ServerTrackId": -1548942089,
       "TrackType": "Circuit"
     }
   ],

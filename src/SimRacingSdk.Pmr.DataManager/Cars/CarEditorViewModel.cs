@@ -15,6 +15,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string author = string.Empty;
 
     [ObservableProperty]
+    private string? displayNameOverride;
+
+    [ObservableProperty]
     private double engineDisplacementLitres;
 
     [ObservableProperty]
@@ -33,9 +36,11 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string iconFileName = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string manufacturer = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string name = string.Empty;
 
     [ObservableProperty]
@@ -59,8 +64,11 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     [ObservableProperty]
     private int year;
 
+    public string DefaultDisplayName => $"{this.Manufacturer} {this.Name}";
+
     public void LoadFrom(CarInfo? car)
     {
+        this.DisplayNameOverride = car?.DisplayNameOverride;
         this.Author = car?.Author ?? string.Empty;
         this.EngineDisplacementLitres = car?.EngineDisplacementLitres ?? 0;
         this.EngineLayout = car?.EngineLayout ?? string.Empty;
@@ -88,6 +96,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     {
         return new CarInfo
         {
+            DisplayNameOverride = this.DisplayNameOverrideOrNull(),
             Author = this.Author,
             EngineDisplacementLitres = this.EngineDisplacementLitres,
             EngineLayout = this.EngineLayout,
@@ -119,5 +128,12 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private static string DefaultIconFileName(string manufacturer)
     {
         return manufacturer.Replace(' ', '-').ToLowerInvariant();
+    }
+
+    // Blank, or the same as the default, means no override, so later edits to the fields still change the name.
+    private string? DisplayNameOverrideOrNull()
+    {
+        var trimmed = this.DisplayNameOverride?.Trim();
+        return string.IsNullOrEmpty(trimmed) || trimmed == this.DefaultDisplayName ? null : trimmed;
     }
 }

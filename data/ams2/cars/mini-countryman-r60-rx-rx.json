@@ -18,6 +18,8 @@
   "Manufacturer": "MINI",
   "Model": "MINI Countryman R60 RX",
   "PowerHp": 595,
+  "RawClass": "RX",
+  "ServerVehicleId": -69155277,
   "TopSpeedKph": 220,
   "TorqueNm": 920,
   "Transmission": "6 Speed Sequential",

@@ -13,6 +13,7 @@
       "LengthM": 1500,
       "MaxGridSize": 30,
       "Name": "Ortona Kart One",
+      "ServerTrackId": 809214670,
       "TrackType": "Kart"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 1550,
       "MaxGridSize": 30,
       "Name": "Ortona Kart TWo",
+      "ServerTrackId": 1549441566,
       "TrackType": "Kart"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 1330,
       "MaxGridSize": 30,
       "Name": "Ortona Kart Three",
+      "ServerTrackId": -1213903939,
       "TrackType": "Kart"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 960,
       "MaxGridSize": 30,
       "Name": "Ortona Kart Four",
+      "ServerTrackId": 59749392,
       "TrackType": "Kart"
     }
   ],

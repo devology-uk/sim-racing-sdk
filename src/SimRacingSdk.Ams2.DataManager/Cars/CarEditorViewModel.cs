@@ -18,6 +18,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private double displacementL;
 
     [ObservableProperty]
+    private string? displayNameOverride;
+
+    [ObservableProperty]
     private string? dlcPack;
 
     [ObservableProperty]
@@ -57,10 +60,17 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private string manufacturer = string.Empty;
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string model = string.Empty;
 
     [ObservableProperty]
     private double powerHp;
+
+    [ObservableProperty]
+    private string? rawClass;
+
+    [ObservableProperty]
+    private int? serverVehicleId;
 
     [ObservableProperty]
     private int topSpeedKph;
@@ -80,8 +90,11 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     [ObservableProperty]
     private double wheelBaseM;
 
+    public string DefaultDisplayName => this.Model;
+
     public void LoadFrom(CarInfo? car)
     {
+        this.DisplayNameOverride = car?.DisplayNameOverride;
         this.Ams2CarId = car?.Ams2CarId;
         this.CarClass = car?.Class ?? string.Empty;
         this.Differential = car?.Differential ?? string.Empty;
@@ -101,6 +114,8 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.Manufacturer = car?.Manufacturer ?? string.Empty;
         this.Model = car?.Model ?? string.Empty;
         this.PowerHp = car?.PowerHp ?? 0;
+        this.RawClass = car?.RawClass;
+        this.ServerVehicleId = car?.ServerVehicleId;
         this.TopSpeedKph = car?.TopSpeedKph ?? 0;
         this.TorqueNm = car?.TorqueNm ?? 0;
         this.Transmission = car?.Transmission ?? string.Empty;
@@ -118,6 +133,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     {
         return new CarInfo
         {
+            DisplayNameOverride = this.DisplayNameOverrideOrNull(),
             Ams2CarId = NullIfBlank(this.Ams2CarId),
             Class = this.CarClass,
             Differential = this.Differential,
@@ -137,6 +153,8 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             Manufacturer = this.Manufacturer,
             Model = this.Model,
             PowerHp = this.PowerHp,
+            RawClass = NullIfBlank(this.RawClass),
+            ServerVehicleId = this.ServerVehicleId,
             TopSpeedKph = this.TopSpeedKph,
             TorqueNm = this.TorqueNm,
             Transmission = this.Transmission,
@@ -149,5 +167,12 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private static string? NullIfBlank(string? value)
     {
         return string.IsNullOrWhiteSpace(value) ? null : value.Trim();
+    }
+
+    // Blank, or the same as the default, means no override, so later edits to the fields still change the name.
+    private string? DisplayNameOverrideOrNull()
+    {
+        var trimmed = this.DisplayNameOverride?.Trim();
+        return string.IsNullOrEmpty(trimmed) || trimmed == this.DefaultDisplayName ? null : trimmed;
     }
 }

@@ -18,6 +18,8 @@
   "Manufacturer": "Mitsubishi",
   "Model": "Mitsubishi Lancer R",
   "PowerHp": 290,
+  "RawClass": "LancerCup",
+  "ServerVehicleId": -50694644,
   "TopSpeedKph": 245,
   "TorqueNm": 370,
   "Transmission": "5 Speed H-Pattern",

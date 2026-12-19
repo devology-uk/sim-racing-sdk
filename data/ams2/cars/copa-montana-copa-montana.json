@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Copa Montana",
   "PowerHp": 369,
+  "RawClass": "Montana",
+  "ServerVehicleId": 979672157,
   "TopSpeedKph": 245,
   "TorqueNm": 499,
   "Transmission": "5 Speed Sequential",

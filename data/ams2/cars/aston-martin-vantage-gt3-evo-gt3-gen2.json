@@ -18,6 +18,8 @@
   "Manufacturer": "Aston Martin",
   "Model": "Aston Martin Vantage GT3 Evo",
   "PowerHp": 548,
+  "RawClass": "GT3_Gen2",
+  "ServerVehicleId": 1327147786,
   "TopSpeedKph": 285,
   "TorqueNm": 622,
   "Transmission": "6 Speed Sequential",

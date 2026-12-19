@@ -18,6 +18,8 @@
   "Manufacturer": "Citroen",
   "Model": "Citroen DS3 RX",
   "PowerHp": 595,
+  "RawClass": "RX",
+  "ServerVehicleId": -983006067,
   "TopSpeedKph": 220,
   "TorqueNm": 920,
   "Transmission": "6 Speed Sequential",

@@ -18,6 +18,8 @@
   "Manufacturer": "Caterham",
   "Model": "Caterham 620R",
   "PowerHp": 300,
+  "RawClass": "Cat620R",
+  "ServerVehicleId": 1864701845,
   "TopSpeedKph": 262,
   "TorqueNm": 282,
   "Transmission": "6 Speed Sequential",

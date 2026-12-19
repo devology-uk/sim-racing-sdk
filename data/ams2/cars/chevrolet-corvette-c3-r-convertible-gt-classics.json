@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Corvette C3.R Convertible",
   "PowerHp": 504,
+  "RawClass": "TC70S",
+  "ServerVehicleId": -1050342761,
   "TopSpeedKph": 293,
   "TorqueNm": 698,
   "Transmission": "4 Speed H-Pattern",

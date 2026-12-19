@@ -18,6 +18,8 @@
   "Manufacturer": "Chevrolet",
   "Model": "Chevrolet Camaro GT4.R",
   "PowerHp": 465,
+  "RawClass": "GT4",
+  "ServerVehicleId": -2019695308,
   "TopSpeedKph": 270,
   "TorqueNm": 634,
   "Transmission": "6 Speed Sequential",

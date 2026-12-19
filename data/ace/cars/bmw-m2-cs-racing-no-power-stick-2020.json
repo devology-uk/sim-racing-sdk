@@ -9,6 +9,7 @@
   "EngineLayout": "Front",
   "FuelTankL": 120,
   "Gears": 7,
+  "LeagueClass": "Cup:TCX",
   "Manufacturer": "BMW",
   "MaxRpm": null,
   "MaxSpeedKmh": 270,

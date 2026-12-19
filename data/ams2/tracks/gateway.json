@@ -13,6 +13,7 @@
       "LengthM": 2010,
       "MaxGridSize": 32,
       "Name": "WWT Raceway Oval",
+      "ServerTrackId": 2044979547,
       "TrackType": "Oval"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 2570,
       "MaxGridSize": 32,
       "Name": "WWT Raceway Road Course (Short)",
+      "ServerTrackId": -385022794,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 3210,
       "MaxGridSize": 32,
       "Name": "WWT Raceway Road Course (Long)",
+      "ServerTrackId": 175033766,
       "TrackType": "Circuit"
     }
   ],

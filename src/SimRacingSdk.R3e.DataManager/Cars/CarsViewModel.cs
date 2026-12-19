@@ -3,6 +3,7 @@ using System.Text.Json;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using SimRacingSdk.DataManager.Shared.Catalog;
+using SimRacingSdk.DataManager.Shared.League;
 using SimRacingSdk.DataManager.Shared.Session;
 using SimRacingSdk.DataManager.Shared.Storage;
 using SimRacingSdk.R3e.DataManager.GameData;
@@ -33,8 +34,10 @@ public partial class CarsViewModel : CatalogPageViewModel<CarInfo, CarEditorView
         IEntityRepository<CarInfo> carRepository,
         ICatalogGenerator<CarInfo> carProviderGenerator,
         ICatalogImporter<CarInfo> carImporter,
+        ILeagueCatalogExporter<CarInfo> leagueCarExporter,
         ISessionStateStore sessionStateStore)
-        : base("Cars", new CarEditorViewModel(), carRepository, carProviderGenerator, sessionStateStore)
+        : base("Cars", new CarEditorViewModel(), carRepository, carProviderGenerator, NoCatalogExporter<CarInfo>.Instance,
+            leagueCarExporter, sessionStateStore)
     {
         this.carImporter = carImporter;
         this.Initialise();

@@ -9,6 +9,7 @@
   "EngineLayout": "Mid",
   "FuelTankL": 70,
   "Gears": 5,
+  "LeagueClass": "GT:Historic",
   "Manufacturer": "Honda",
   "MaxRpm": null,
   "MaxSpeedKmh": 260,

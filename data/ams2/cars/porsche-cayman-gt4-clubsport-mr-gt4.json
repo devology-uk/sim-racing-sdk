@@ -18,6 +18,8 @@
   "Manufacturer": "Porsche",
   "Model": "Porsche Cayman GT4 Clubsport MR",
   "PowerHp": 404,
+  "RawClass": "GT4",
+  "ServerVehicleId": 1464988033,
   "TopSpeedKph": 285,
   "TorqueNm": 420,
   "Transmission": "6 Speed Sequential",

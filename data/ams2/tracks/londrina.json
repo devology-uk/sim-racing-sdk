@@ -13,6 +13,7 @@
       "LengthM": 3020,
       "MaxGridSize": 48,
       "Name": "Londrina Short",
+      "ServerTrackId": -1540556268,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3140,
       "MaxGridSize": 48,
       "Name": "Londrina Long",
+      "ServerTrackId": -1959616750,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 1000,
       "MaxGridSize": 28,
       "Name": "Londrina Kart One",
+      "ServerTrackId": 1373891276,
       "TrackType": "Kart"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 860,
       "MaxGridSize": 28,
       "Name": "Londrina Kart Two",
+      "ServerTrackId": 16295271,
       "TrackType": "Kart"
     }
   ],

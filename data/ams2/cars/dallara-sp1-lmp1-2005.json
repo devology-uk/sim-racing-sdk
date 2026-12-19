@@ -18,6 +18,8 @@
   "Manufacturer": "Dallara",
   "Model": "Dallara SP1",
   "PowerHp": 599,
+  "RawClass": "LMP1_05",
+  "ServerVehicleId": -610534646,
   "TopSpeedKph": 300,
   "TorqueNm": 473,
   "Transmission": "6 Speed Sequential",

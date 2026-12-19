@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Gol Hot Cars",
   "PowerHp": 160,
+  "RawClass": "Hot Cars",
+  "ServerVehicleId": 1653755268,
   "TopSpeedKph": 210,
   "TorqueNm": 183,
   "Transmission": "4 Speed H-Pattern",

@@ -18,6 +18,8 @@
   "Manufacturer": "MCR",
   "Model": "MCR S2000",
   "PowerHp": 217,
+  "RawClass": "P4",
+  "ServerVehicleId": 95104745,
   "TopSpeedKph": 240,
   "TorqueNm": 243,
   "Transmission": "5 Speed Sequential",

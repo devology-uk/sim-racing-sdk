@@ -13,6 +13,7 @@
       "LengthM": 4780,
       "MaxGridSize": 26,
       "Name": "Snetterton 300",
+      "ServerTrackId": 987592900,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 3220,
       "MaxGridSize": 26,
       "Name": "Snetterton 200",
+      "ServerTrackId": -1338478783,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 1580,
       "MaxGridSize": 26,
       "Name": "Snetterton 100",
+      "ServerTrackId": -1470317805,
       "TrackType": "Circuit"
     }
   ],

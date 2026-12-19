@@ -18,6 +18,8 @@
   "Manufacturer": "Puma",
   "Model": "Puma GTE",
   "PowerHp": 123,
+  "RawClass": "CopaClassicB",
+  "ServerVehicleId": 1031807465,
   "TopSpeedKph": 190,
   "TorqueNm": 131,
   "Transmission": "4 Speed H-Pattern",

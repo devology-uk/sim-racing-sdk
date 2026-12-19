@@ -18,6 +18,8 @@
   "Manufacturer": "Lola",
   "Model": "Lola B05/40 V8",
   "PowerHp": 548,
+  "RawClass": "LMP2_05",
+  "ServerVehicleId": -1575210468,
   "TopSpeedKph": 300,
   "TorqueNm": 460,
   "Transmission": "6 Speed Sequential",

@@ -43,6 +43,7 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
         assignments.Add($"Class = {Text(car.Class)}");
         assignments.Add($"Differential = {Text(car.Differential)}");
         assignments.Add($"DisplacementL = {Number(car.DisplacementL)}");
+        assignments.Add($"DisplayName = {Text(car.DisplayName)}");
         if(car.DlcPack is not null)
         {
             assignments.Add($"DlcPack = {Text(car.DlcPack)}");
@@ -62,6 +63,16 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
         assignments.Add($"Manufacturer = {Text(car.Manufacturer)}");
         assignments.Add($"Model = {Text(car.Model)}");
         assignments.Add($"PowerHp = {Number(car.PowerHp)}");
+        if(car.RawClass is not null)
+        {
+            assignments.Add($"RawClass = {Text(car.RawClass)}");
+        }
+
+        if(car.ServerVehicleId is not null)
+        {
+            assignments.Add($"ServerVehicleId = {car.ServerVehicleId}");
+        }
+
         assignments.Add($"TopSpeedKph = {car.TopSpeedKph}");
         assignments.Add($"TorqueNm = {Number(car.TorqueNm)}");
         assignments.Add($"Transmission = {Text(car.Transmission)}");
@@ -112,6 +123,10 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string Class { get; set; }
                    public string Differential { get; set; }
                    public double DisplacementL { get; set; }
+
+                   // What the player sees in the game: the Data Manager's display name rule, or its override.
+                   public string DisplayName { get; set; }
+
                    public string DlcPack { get; set; }
                    public string Driveline { get; set; }
                    public string Electronics { get; set; }
@@ -127,6 +142,11 @@ public class Ams2CarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string Manufacturer { get; set; }
                    public string Model { get; set; }
                    public double PowerHp { get; set; }
+
+                   // AMS2's internal class name, as shared memory reports it (e.g. "GT3_Gen2"). Class is its display name.
+                   public string RawClass { get; set; }
+
+                   public int? ServerVehicleId { get; set; }
                    public int TopSpeedKph { get; set; }
                    public double TorqueNm { get; set; }
                    public string Transmission { get; set; }

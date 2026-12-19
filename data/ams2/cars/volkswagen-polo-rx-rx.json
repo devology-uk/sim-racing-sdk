@@ -18,6 +18,8 @@
   "Manufacturer": "Volkswagen",
   "Model": "Volkswagen Polo RX",
   "PowerHp": 595,
+  "RawClass": "RX",
+  "ServerVehicleId": 2037619631,
   "TopSpeedKph": 220,
   "TorqueNm": 920,
   "Transmission": "6 Speed Sequential",

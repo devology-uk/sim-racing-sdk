@@ -13,6 +13,7 @@
       "LengthM": 7000,
       "MaxGridSize": 48,
       "Name": "Spa-Francorchamps 2022",
+      "ServerTrackId": 775712153,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 7000,
       "MaxGridSize": 48,
       "Name": "Spa-Francorchamps 2020",
+      "ServerTrackId": -1262750090,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 890,
       "MaxGridSize": 8,
       "Name": "Spa-Francorchamps RX",
+      "ServerTrackId": -1531498465,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 6940,
       "MaxGridSize": 30,
       "Name": "Spa-Francorchamps Historic 1993",
+      "ServerTrackId": 1283905272,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 14120,
       "MaxGridSize": 32,
       "Name": "Spa-Francorchamps Historic 1970",
+      "ServerTrackId": -1736505524,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 14120,
       "MaxGridSize": 32,
       "Name": "Spa-Francorchamps Historic 1970 1000KM",
+      "ServerTrackId": 1170932587,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 6970,
       "MaxGridSize": 48,
       "Name": "Spa-Francorchamps Historic 2005 Endurance",
+      "ServerTrackId": 797987967,
       "TrackType": "Circuit"
     },
     {
@@ -83,6 +90,7 @@
       "LengthM": 6970,
       "MaxGridSize": 48,
       "Name": "Spa-Francorchamps Historic 2005",
+      "ServerTrackId": -1017131847,
       "TrackType": "Circuit"
     }
   ],

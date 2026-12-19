@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula USA 2023",
   "PowerHp": 685,
+  "RawClass": "F-USA_2023",
+  "ServerVehicleId": -360792512,
   "TopSpeedKph": 315,
   "TorqueNm": 430,
   "Transmission": "6 Speed Sequential",

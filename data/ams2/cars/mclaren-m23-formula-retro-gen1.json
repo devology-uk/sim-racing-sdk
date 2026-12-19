@@ -18,6 +18,8 @@
   "Manufacturer": "McLaren",
   "Model": "McLaren M23",
   "PowerHp": 480,
+  "RawClass": "F-Retro_Gen1",
+  "ServerVehicleId": 553963368,
   "TopSpeedKph": 290,
   "TorqueNm": 358,
   "Transmission": "5 Speed H-Pattern",

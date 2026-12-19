@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Fusca Classic FL",
   "PowerHp": 165,
+  "RawClass": "CopaClassicFL",
+  "ServerVehicleId": -815324367,
   "TopSpeedKph": 205,
   "TorqueNm": 211,
   "Transmission": "4 Speed H-Pattern",

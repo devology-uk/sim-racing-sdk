@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Formula Classic Gen1 Model1",
   "PowerHp": 1190,
+  "RawClass": "F-Classic_Gen1",
+  "ServerVehicleId": 697161929,
   "TopSpeedKph": 390,
   "TorqueNm": 780,
   "Transmission": "5 Speed H-Pattern",

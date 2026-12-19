@@ -18,6 +18,8 @@
   "Manufacturer": "Audi",
   "Model": "Audi R8 LMS GT4",
   "PowerHp": 459,
+  "RawClass": "GT4",
+  "ServerVehicleId": 1132970248,
   "TopSpeedKph": 280,
   "TorqueNm": 529,
   "Transmission": "7 Speed Sequential",

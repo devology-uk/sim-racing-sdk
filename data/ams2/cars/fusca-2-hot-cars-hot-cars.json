@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Fusca 2 Hot Cars",
   "PowerHp": 160,
+  "RawClass": "Hot Cars",
+  "ServerVehicleId": 150641251,
   "TopSpeedKph": 220,
   "TorqueNm": 183,
   "Transmission": "4 Speed H-Pattern",

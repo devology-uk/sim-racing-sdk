@@ -18,6 +18,8 @@
   "Manufacturer": "Reiza",
   "Model": "Gol Classic B",
   "PowerHp": 120,
+  "RawClass": "CopaClassicB",
+  "ServerVehicleId": -333355648,
   "TopSpeedKph": 190,
   "TorqueNm": 123,
   "Transmission": "5 Speed H-Pattern",

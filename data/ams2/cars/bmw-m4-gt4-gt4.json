@@ -18,6 +18,8 @@
   "Manufacturer": "BMW",
   "Model": "BMW M4 GT4",
   "PowerHp": 463,
+  "RawClass": "GT4",
+  "ServerVehicleId": -1966031044,
   "TopSpeedKph": 273,
   "TorqueNm": 633,
   "Transmission": "7 Speed Sequential",

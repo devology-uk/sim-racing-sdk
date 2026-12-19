@@ -1,3 +1,4 @@
+using System.Collections.Specialized;
 using CommunityToolkit.Mvvm.ComponentModel;
 using SimRacingSdk.DataManager.Shared.Catalog;
 
@@ -21,7 +22,15 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
     private string name = string.Empty;
 
     [ObservableProperty]
+    private string? serverName;
+
+    [ObservableProperty]
     private string shortName = string.Empty;
+
+    public TrackEditorViewModel()
+    {
+        this.Layouts.Items.CollectionChanged += this.OnLayoutsChanged;
+    }
 
     public EditableCollection<TrackLayoutEditorViewModel> Layouts { get; } = new();
 
@@ -32,8 +41,9 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
         this.Latitude = track?.Latitude ?? 0;
         this.Longitude = track?.Longitude ?? 0;
         this.Name = track?.Name ?? string.Empty;
+        this.ServerName = track?.ServerName;
         this.ShortName = track?.ShortName ?? string.Empty;
-        this.Layouts.Replace((track?.Layouts ?? []).Select(TrackLayoutEditorViewModel.From));
+        this.Layouts.Replace((track?.Layouts ?? []).Select(layout => TrackLayoutEditorViewModel.From(layout, this.ShortName)));
     }
 
     public void StartInGroup(string group)
@@ -51,7 +61,30 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
             Layouts = this.Layouts.Items.Select(layout => layout.ToTrackLayoutInfo()).ToList(),
             Longitude = this.Longitude,
             Name = this.Name,
+            ServerName = this.ServerNameOrNull(),
             ShortName = this.ShortName
         };
+    }
+
+    private string? ServerNameOrNull()
+    {
+        var trimmed = this.ServerName?.Trim();
+        return string.IsNullOrEmpty(trimmed) || trimmed == this.Name ? null : trimmed;
+    }
+
+    partial void OnShortNameChanged(string value)
+    {
+        foreach(var layout in this.Layouts.Items)
+        {
+            layout.TrackShortName = value;
+        }
+    }
+
+    private void OnLayoutsChanged(object? sender, NotifyCollectionChangedEventArgs e)
+    {
+        foreach(var layout in e.NewItems?.OfType<TrackLayoutEditorViewModel>() ?? [])
+        {
+            layout.TrackShortName = this.ShortName;
+        }
     }
 }

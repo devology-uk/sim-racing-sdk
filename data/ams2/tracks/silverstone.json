@@ -13,6 +13,7 @@
       "LengthM": 5890,
       "MaxGridSize": 48,
       "Name": "Silverstone",
+      "ServerTrackId": -931849903,
       "TrackType": "Circuit"
     },
     {
@@ -23,6 +24,7 @@
       "LengthM": 2970,
       "MaxGridSize": 32,
       "Name": "Silverstone International",
+      "ServerTrackId": 964004535,
       "TrackType": "Circuit"
     },
     {
@@ -33,6 +35,7 @@
       "LengthM": 2630,
       "MaxGridSize": 36,
       "Name": "Silverstone National",
+      "ServerTrackId": -1061474453,
       "TrackType": "Circuit"
     },
     {
@@ -43,6 +46,7 @@
       "LengthM": 5140,
       "MaxGridSize": 36,
       "Name": "Silverstone Historic 2001",
+      "ServerTrackId": 509991425,
       "TrackType": "Circuit"
     },
     {
@@ -53,6 +57,7 @@
       "LengthM": 3610,
       "MaxGridSize": 36,
       "Name": "Silverstone International Historic 2001",
+      "ServerTrackId": 1648317775,
       "TrackType": "Circuit"
     },
     {
@@ -63,6 +68,7 @@
       "LengthM": 2630,
       "MaxGridSize": 36,
       "Name": "Silverstone National Historic 2001",
+      "ServerTrackId": -507834810,
       "TrackType": "Circuit"
     },
     {
@@ -73,6 +79,7 @@
       "LengthM": 5220,
       "MaxGridSize": 36,
       "Name": "Silverstone Historic 1991",
+      "ServerTrackId": -797317755,
       "TrackType": "Circuit"
     },
     {
@@ -83,6 +90,7 @@
       "LengthM": 4710,
       "MaxGridSize": 36,
       "Name": "Silverstone Historic 1975",
+      "ServerTrackId": -526206945,
       "TrackType": "Circuit"
     },
     {
@@ -93,6 +101,7 @@
       "LengthM": 4710,
       "MaxGridSize": 36,
       "Name": "Silverstone Historic 1975 (no chicane)",
+      "ServerTrackId": -533867030,
       "TrackType": "Circuit"
     }
   ],
