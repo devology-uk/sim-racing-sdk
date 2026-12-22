@@ -25,6 +25,9 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
     private int gameId;
 
     [ObservableProperty]
+    private bool isFree;
+
+    [ObservableProperty]
     private string manufacturer = string.Empty;
 
     [ObservableProperty]
@@ -52,6 +55,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
         this.EngineCapacityLitres = car?.EngineCapacityLitres;
         this.EngineLayout = car?.EngineLayout ?? string.Empty;
         this.GameId = car?.GameId ?? 0;
+        this.IsFree = car?.IsFree ?? false;
         this.Manufacturer = car?.Manufacturer ?? string.Empty;
         this.Name = car?.Name ?? string.Empty;
         this.NotInGameSelector = car?.NotInGameSelector ?? false;
@@ -83,6 +87,7 @@ public partial class CarEditorViewModel : ObservableObject, ICatalogEditor<CarIn
             EngineCapacityLitres = this.EngineCapacityLitres,
             EngineLayout = this.EngineLayout.Trim(),
             GameId = this.GameId,
+            IsFree = this.IsFree,
             Manufacturer = this.Manufacturer,
             Name = this.Name,
             NotInGameSelector = this.NotInGameSelector,

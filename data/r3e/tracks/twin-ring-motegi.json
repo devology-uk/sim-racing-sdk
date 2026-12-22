@@ -23,6 +23,7 @@
   "Name": "Twin Ring Motegi",
   "Country": "Japan",
   "CountryCode": "JPN",
+  "IsFree": true,
   "Latitude": 36.53333,
   "Longitude": 140.22833,
   "NotInGameSelector": false

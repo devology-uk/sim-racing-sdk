@@ -14,6 +14,8 @@ public record R3eCarInfo
     public string EngineLayout { get; init; }
     // The game's own model id, as shared memory and results files report it.
     public int GameId { get; init; }
+    // Included with the free-to-play game, so no purchase is needed to drive it.
+    public bool IsFree { get; init; }
     public string Manufacturer { get; init; }
     public string Name { get; init; }
     // Known to the game but not offered in its car selector (esports, safety cars, retired copies).

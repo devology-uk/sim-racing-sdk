@@ -4,8 +4,9 @@
   "Manufacturer": "Aquila",
   "Name": "Aquila CR1 Sports GT",
   "Drivetrain": "RWD",
-  "EngineCapacityLitres": 4.0,
+  "EngineCapacityLitres": 4,
   "EngineLayout": "V8",
+  "IsFree": true,
   "NotInGameSelector": false,
   "PowerBhp": 299,
   "WeightWithDriverKg": 965

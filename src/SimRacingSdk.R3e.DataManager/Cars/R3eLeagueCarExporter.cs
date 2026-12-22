@@ -23,7 +23,11 @@ public class R3eLeagueCarExporter : ILeagueCatalogExporter<CarInfo>
             DisplayName = car.DisplayName,
             Manufacturer = car.Manufacturer,
             Model = car.Name,
-            Classes = [car.Class]
+            Classes = [car.Class],
+            Extras = new Dictionary<string, object?>
+            {
+                ["isFree"] = car.IsFree
+            }
         };
     }
 }

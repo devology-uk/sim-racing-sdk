@@ -20,6 +20,9 @@ public record TrackInfo : ICatalogEntity
     // ISO 3166-1 alpha-3 - matches the flag PNG names in SimRacingSdk.Wpf.Shared/Images/Flags.
     public string CountryCode { get; init; } = string.Empty;
 
+    // Included with the free-to-play game, so no purchase is needed to drive it.
+    public bool IsFree { get; init; }
+
     public double? Latitude { get; init; }
     public double? Longitude { get; init; }
 

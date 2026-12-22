@@ -5,7 +5,7 @@
       "GameId": 6010,
       "GridSize": 36,
       "Name": "Long Circuit",
-      "LengthKm": 3.0
+      "LengthKm": 3
     },
     {
       "GameId": 6167,
@@ -17,6 +17,7 @@
   "Name": "Mantorp Park",
   "Country": "Sweden",
   "CountryCode": "SWE",
+  "IsFree": true,
   "Latitude": 58.37194,
   "Longitude": 15.28278,
   "NotInGameSelector": false

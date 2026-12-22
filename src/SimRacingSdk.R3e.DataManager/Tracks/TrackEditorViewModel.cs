@@ -16,6 +16,9 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
     private int gameId;
 
     [ObservableProperty]
+    private bool isFree;
+
+    [ObservableProperty]
     private double? latitude;
 
     [ObservableProperty]
@@ -39,6 +42,7 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
         this.Country = track?.Country ?? string.Empty;
         this.CountryCode = track?.CountryCode ?? string.Empty;
         this.GameId = track?.GameId ?? 0;
+        this.IsFree = track?.IsFree ?? false;
         this.Latitude = track?.Latitude;
         this.Longitude = track?.Longitude;
         this.Name = track?.Name ?? string.Empty;
@@ -58,6 +62,7 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
             Country = this.Country,
             CountryCode = this.CountryCode,
             GameId = this.GameId,
+            IsFree = this.IsFree,
             Latitude = this.Latitude,
             Layouts = this.Layouts.Items.Select(layout => layout.ToTrackLayoutInfo()).ToList(),
             Longitude = this.Longitude,

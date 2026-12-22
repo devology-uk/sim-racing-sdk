@@ -29,6 +29,7 @@
   "Name": "Autodromo Internacional do Algarve",
   "Country": "Portugal",
   "CountryCode": "PRT",
+  "IsFree": true,
   "Latitude": 37.22694,
   "Longitude": -8.62667,
   "NotInGameSelector": false

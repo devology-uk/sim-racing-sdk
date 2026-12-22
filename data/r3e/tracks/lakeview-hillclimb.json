@@ -17,6 +17,7 @@
   "Name": "Lakeview Hillclimb",
   "Country": "Sweden",
   "CountryCode": "SWE",
+  "IsFree": true,
   "Latitude": 58.25,
   "Longitude": 13.05,
   "NotInGameSelector": false

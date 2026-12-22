@@ -41,6 +41,7 @@
   "Name": "RaceRoom Raceway",
   "Country": "France",
   "CountryCode": "FRA",
+  "IsFree": true,
   "Latitude": 45.5,
   "Longitude": 6.5,
   "NotInGameSelector": false

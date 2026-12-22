@@ -40,7 +40,8 @@ public class R3eLeagueTrackExporter : ILeagueCatalogExporter<TrackInfo>
             Extras = new Dictionary<string, object?>
             {
                 ["gameTrackId"] = track.GameId,
-                ["gridSize"] = layout.GridSize
+                ["gridSize"] = layout.GridSize,
+                ["isFree"] = track.IsFree
             }
         };
     }

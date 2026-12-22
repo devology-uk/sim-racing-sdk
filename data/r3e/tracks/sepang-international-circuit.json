@@ -23,6 +23,7 @@
   "Name": "Sepang International Circuit",
   "Country": "Malaysia",
   "CountryCode": "MYS",
+  "IsFree": true,
   "Latitude": 2.76083,
   "Longitude": 101.73806,
   "NotInGameSelector": false

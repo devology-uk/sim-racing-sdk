@@ -33,6 +33,9 @@ public record CarInfo : ICatalogEntity
     // ... and this is the Inline-4.
     public string EngineLayout { get; init; } = string.Empty;
 
+    // Included with the free-to-play game, so no purchase is needed to drive it.
+    public bool IsFree { get; init; }
+
     // In r3e-data.json but not in the game's car selector (esports, safety cars, retired copies), so it has no
     // info line to copy. Kept, not deleted: Import From Game would bring it back, and shared memory can still report it.
     public bool NotInGameSelector { get; init; }

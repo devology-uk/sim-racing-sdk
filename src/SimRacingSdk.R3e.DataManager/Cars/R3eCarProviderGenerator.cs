@@ -41,6 +41,7 @@ public class R3eCarProviderGenerator : ICatalogGenerator<CarInfo>
                + $"EngineCapacityLitres = {NullableNumber(car.EngineCapacityLitres)}, "
                + $"EngineLayout = {Text(car.EngineLayout)}, "
                + $"GameId = {car.GameId}, "
+               + $"IsFree = {(car.IsFree ? "true" : "false")}, "
                + $"Manufacturer = {Text(car.Manufacturer)}, "
                + $"Name = {Text(car.Name)}, "
                + $"NotInGameSelector = {(car.NotInGameSelector ? "true" : "false")}, "
@@ -93,6 +94,8 @@ public class R3eCarProviderGenerator : ICatalogGenerator<CarInfo>
                    public string EngineLayout { get; init; }
                    // The game's own model id, as shared memory and results files report it.
                    public int GameId { get; init; }
+                   // Included with the free-to-play game, so no purchase is needed to drive it.
+                   public bool IsFree { get; init; }
                    public string Manufacturer { get; init; }
                    public string Name { get; init; }
                    // Known to the game but not offered in its car selector (esports, safety cars, retired copies).

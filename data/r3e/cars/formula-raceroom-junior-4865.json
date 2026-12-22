@@ -6,6 +6,7 @@
   "Drivetrain": "RWD",
   "EngineCapacityLitres": null,
   "EngineLayout": "Inline-4",
+  "IsFree": true,
   "NotInGameSelector": false,
   "PowerBhp": 120,
   "WeightWithDriverKg": 500

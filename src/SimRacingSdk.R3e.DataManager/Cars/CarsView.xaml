@@ -235,6 +235,13 @@
                                   Content="Not In Game Selector"
                                   IsChecked="{Binding NotInGameSelector}"
                                   ToolTip="Tick for a car the game's car selector doesn't offer. It stays in the catalog so shared memory and results files can still name it" />
+                        <CheckBox Grid.Row="3"
+                                  Grid.Column="4"
+                                  Grid.ColumnSpan="2"
+                                  Margin="0,8,0,0"
+                                  Content="Free"
+                                  IsChecked="{Binding IsFree}"
+                                  ToolTip="Tick for a car that comes with the free-to-play game, so no purchase is needed to drive it" />
                     </Grid>
 
                     <Separator Margin="0,15,0,15" />
