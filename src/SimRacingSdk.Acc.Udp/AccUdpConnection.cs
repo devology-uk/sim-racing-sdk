@@ -20,8 +20,9 @@ public class AccUdpConnection : IAccUdpConnection
 
     private bool isConnected;
     private bool isDisposed;
-    private bool isStopped;
+    private volatile bool isStopped;
     private Task listenerTask;
+    private int shutdownCount;
     private UdpClient udpClient;
 
     public AccUdpConnection(string ipAddress,
@@ -74,6 +75,12 @@ public class AccUdpConnection : IAccUdpConnection
                 this.WaitUntilRegistered();
             }
 
+            if(this.isStopped)
+            {
+                this.Shutdown();
+                return;
+            }
+
             this.listenerTask = this.HandleMessages();
             this.accUdpMessageHandler.RequestTrackData();
         }
@@ -116,10 +123,12 @@ public class AccUdpConnection : IAccUdpConnection
         this.accUdpMessageHandler.RequestHUDPage(hudPage);
     }
 
+    // While registration is still in progress there is no client yet, so Connect shuts down once it finishes;
+    // otherwise a registration accepted after stopping would never be released.
     public void Stop()
     {
         this.isStopped = true;
-        if(this.isConnected)
+        if(this.udpClient != null)
         {
             this.Shutdown();
         }
@@ -204,6 +213,10 @@ public class AccUdpConnection : IAccUdpConnection
             using var reader = new BinaryReader(stream);
             this.accUdpMessageHandler.ProcessMessage(reader);
         }
+        catch(Exception) when(this.isStopped)
+        {
+            // Closing the client ends the pending receive with an exception.
+        }
         catch(Exception exception)
         {
             this.LogMessage(LoggingLevel.Error, $"Unexpected Error Processing Message: {exception.Message}");
@@ -213,14 +226,13 @@ public class AccUdpConnection : IAccUdpConnection
 
     private void Shutdown()
     {
-        if(this.isStopped)
+        if(Interlocked.Increment(ref this.shutdownCount) > 1)
         {
             return;
         }
 
         this.LogMessage(LoggingLevel.Information, "Disconnecting from ACC Broadcasting API...");
-        this.isStopped = true;
-        this.accUdpMessageHandler.Disconnect(true);
+        this.accUdpMessageHandler.Disconnect(this.isConnected);
         this.subscriptionSink?.Dispose();
         this.udpClient?.Close();
         this.udpClient?.Dispose();

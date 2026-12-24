@@ -86,7 +86,10 @@ internal class AccUdpMessageHandler
             {
                 using var stream = new MemoryStream();
                 using var writer = new BinaryWriter(stream);
+                // Kunos's sample leaves the connection id out, so ACC never learns which client is leaving and
+                // keeps it registered.
                 writer.Write((byte)OutboundMessageTypes.UnregisterCommandApplication);
+                writer.Write(this.ConnectionId);
                 this.DispatchMessage(stream.ToArray());
             }
             catch(Exception exception)
