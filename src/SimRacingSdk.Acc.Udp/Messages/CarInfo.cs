@@ -17,9 +17,19 @@ public class CarInfo(ushort carIndex)
 
     public string GetCurrentDriverDisplayName()
     {
-        return this.CurrentDriverIndex >= this.Drivers.Count
-                   ? "nobody(?)"
-                   : this.Drivers[this.CurrentDriverIndex].InitialAndLastName;
+        return this.HasCurrentDriver()
+                   ? this.Drivers[this.CurrentDriverIndex].InitialAndLastName
+                   : "nobody(?)";
+    }
+
+    public string GetCurrentDriverFullName()
+    {
+        return this.HasCurrentDriver()? this.Drivers[this.CurrentDriverIndex].FullName: string.Empty;
+    }
+
+    public string GetCurrentDriverLastName()
+    {
+        return this.HasCurrentDriver()? this.Drivers[this.CurrentDriverIndex].LastName: string.Empty;
     }
 
     public override string ToString()
@@ -32,5 +42,10 @@ public class CarInfo(ushort carIndex)
     internal void AddDriver(DriverInfo driverInfo)
     {
         this.Drivers.Add(driverInfo);
+    }
+
+    private bool HasCurrentDriver()
+    {
+        return this.CurrentDriverIndex < this.Drivers.Count;
     }
 }

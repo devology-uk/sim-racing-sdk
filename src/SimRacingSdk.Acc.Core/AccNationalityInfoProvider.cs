@@ -75,7 +75,7 @@ public class AccNationalityInfoProvider : IAccNationalityInfoProvider
         new((AccNationality)62, "Malaysia", "MYS"),
         new((AccNationality)63, "Nepal", "NPL"),
         new((AccNationality)64, "New Caledonia", "NCL"),
-        new((AccNationality)65, "Nigeria", "NER"),
+        new((AccNationality)65, "Nigeria", "NGA"),
         new((AccNationality)66, "Northern Ireland", "NIR"),
         new((AccNationality)67, "Papua New Guinea", "PNG"),
         new((AccNationality)68, "Philippines", "PHL"),
@@ -83,7 +83,7 @@ public class AccNationalityInfoProvider : IAccNationalityInfoProvider
         new((AccNationality)70, "Romania", "ROU"),
         new((AccNationality)71, "Scotland", "GBR-SCT"),
         new((AccNationality)72, "Serbia", "SRB"),
-        new((AccNationality)73, "Slovenia", "SVK"),
+        new((AccNationality)73, "Slovenia", "SVN"),
         new((AccNationality)74, "Taiwan", "TWN"),
         new((AccNationality)75, "Ukraine", "UKR"),
         new((AccNationality)76, "Venezuela", "VEN"),
@@ -93,8 +93,8 @@ public class AccNationalityInfoProvider : IAccNationalityInfoProvider
         new((AccNationality)80, "Zimbabwe", "ZWE"),
         new((AccNationality)81, "Chinese Taipei", "CHN"),
         new((AccNationality)82, "Chile", "CHL"),
-        new((AccNationality)83, "Uruguay", "URU"),
-        new((AccNationality)84, "Madagascar", "MAD"),
+        new((AccNationality)83, "Uruguay", "URY"),
+        new((AccNationality)84, "Madagascar", "MDG"),
         new((AccNationality)86, "England", "GBR-ENG")
     ];
 
