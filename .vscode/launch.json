@@ -6,8 +6,8 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build: Acc.Demo",
-            "program": "${workspaceFolder}/src/SimRacingSdk.Acc.Demo/bin/Debug/net9.0-windows/SimRacingSdk.Acc.Demo.exe",
-            "cwd": "${workspaceFolder}/src/SimRacingSdk.Acc.Demo/bin/Debug/net9.0-windows",
+            "program": "${workspaceFolder}/src/SimRacingSdk.Acc.Demo/bin/Debug/net10.0-windows/SimRacingSdk.Acc.Demo.exe",
+            "cwd": "${workspaceFolder}/src/SimRacingSdk.Acc.Demo/bin/Debug/net10.0-windows",
             "stopAtEntry": false
         },
         {
@@ -15,8 +15,8 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build: Ams2.Demo",
-            "program": "${workspaceFolder}/src/SimRacingSdk.Ams2.Demo/bin/Debug/net9.0-windows/SimRacingSdk.Ams2.Demo.exe",
-            "cwd": "${workspaceFolder}/src/SimRacingSdk.Ams2.Demo/bin/Debug/net9.0-windows",
+            "program": "${workspaceFolder}/src/SimRacingSdk.Ams2.Demo/bin/Debug/net10.0-windows/SimRacingSdk.Ams2.Demo.exe",
+            "cwd": "${workspaceFolder}/src/SimRacingSdk.Ams2.Demo/bin/Debug/net10.0-windows",
             "stopAtEntry": false
         },
         {
@@ -24,8 +24,8 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build: Lmu.Demo",
-            "program": "${workspaceFolder}/src/SimRacingSdk.Lmu.Demo/bin/Debug/net9.0-windows/SimRacingSdk.Lmu.Demo.exe",
-            "cwd": "${workspaceFolder}/src/SimRacingSdk.Lmu.Demo/bin/Debug/net9.0-windows",
+            "program": "${workspaceFolder}/src/SimRacingSdk.Lmu.Demo/bin/Debug/net10.0-windows/SimRacingSdk.Lmu.Demo.exe",
+            "cwd": "${workspaceFolder}/src/SimRacingSdk.Lmu.Demo/bin/Debug/net10.0-windows",
             "stopAtEntry": false
         },
         {
@@ -33,8 +33,8 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build: Ace.Demo",
-            "program": "${workspaceFolder}/src/SimRacingSdk.Ace.Demo/bin/Debug/net9.0-windows/SimRacingSdk.Ace.Demo.exe",
-            "cwd": "${workspaceFolder}/src/SimRacingSdk.Ace.Demo/bin/Debug/net9.0-windows",
+            "program": "${workspaceFolder}/src/SimRacingSdk.Ace.Demo/bin/Debug/net10.0-windows/SimRacingSdk.Ace.Demo.exe",
+            "cwd": "${workspaceFolder}/src/SimRacingSdk.Ace.Demo/bin/Debug/net10.0-windows",
             "stopAtEntry": false
         },
         {
@@ -42,8 +42,8 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build: Pmr.Demo",
-            "program": "${workspaceFolder}/src/SimRacingSdk.Pmr.Demo/bin/Debug/net9.0-windows/SimRacingSdk.Pmr.Demo.exe",
-            "cwd": "${workspaceFolder}/src/SimRacingSdk.Pmr.Demo/bin/Debug/net9.0-windows",
+            "program": "${workspaceFolder}/src/SimRacingSdk.Pmr.Demo/bin/Debug/net10.0-windows/SimRacingSdk.Pmr.Demo.exe",
+            "cwd": "${workspaceFolder}/src/SimRacingSdk.Pmr.Demo/bin/Debug/net10.0-windows",
             "stopAtEntry": false
         }
     ]
