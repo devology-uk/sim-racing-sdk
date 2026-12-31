@@ -4,7 +4,7 @@ using SimRacingSdk.DataManager.Shared.Catalog;
 
 namespace SimRacingSdk.Ace.DataManager.Tracks;
 
-public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<TrackInfo>
+public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<TrackInfo>, INestedListEditor
 {
     [ObservableProperty]
     private string continent = string.Empty;
@@ -33,6 +33,12 @@ public partial class TrackEditorViewModel : ObservableObject, ICatalogEditor<Tra
     }
 
     public EditableCollection<TrackLayoutEditorViewModel> Layouts { get; } = new();
+
+    public int SelectedNestedIndex
+    {
+        get => this.Layouts.SelectedIndex;
+        set => this.Layouts.SelectedIndex = value;
+    }
 
     public void LoadFrom(TrackInfo? track)
     {

@@ -16,7 +16,6 @@
   "HasPitSpeedLimiter": true,
   "Manufacturer": "Aston Martin",
   "Model": "Aston Martin Vantage GTE",
-  "NotOnDedicatedServer": true,
   "PowerHp": 548,
   "RawClass": "GTE",
   "ServerVehicleId": 1401532035,

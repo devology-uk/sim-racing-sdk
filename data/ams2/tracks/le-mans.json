@@ -28,6 +28,17 @@
       "TrackType": "Circuit"
     },
     {
+      "Ams2TrackId": "le_mans_24h_1971",
+      "Corners": 19,
+      "DlcPack": "Circuit du Mans 1971",
+      "Grade": "Grade 2",
+      "LengthM": 13460,
+      "MaxGridSize": 48,
+      "Name": "Le Mans 24h Historic 1971",
+      "ServerTrackId": 649302532,
+      "TrackType": "Circuit"
+    },
+    {
       "Ams2TrackId": "le_mans_bugatti",
       "Corners": 14,
       "DlcPack": "Circuit des 24 Heures du Mans",

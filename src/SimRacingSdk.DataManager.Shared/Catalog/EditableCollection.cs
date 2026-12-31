@@ -13,6 +13,19 @@ public partial class EditableCollection<TItem> : ObservableObject where TItem : 
 
     public ObservableCollection<TItem> Items { get; } = [];
 
+    // -1 when nothing is selected. An index outside the list leaves the selection alone.
+    public int SelectedIndex
+    {
+        get => this.SelectedItem is null ? -1 : this.Items.IndexOf(this.SelectedItem);
+        set
+        {
+            if(value >= 0 && value < this.Items.Count)
+            {
+                this.SelectedItem = this.Items[value];
+            }
+        }
+    }
+
     public void Replace(IEnumerable<TItem> items)
     {
         this.Items.Clear();

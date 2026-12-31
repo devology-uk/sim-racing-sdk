@@ -213,6 +213,8 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         }
 
         var originalId = this.SelectedItem?.Id;
+        var nestedListEditor = this.Editor as INestedListEditor;
+        var selectedNestedIndex = nestedListEditor?.SelectedNestedIndex ?? -1;
         this.repository.Save(entity);
 
         if(originalId is not null && originalId != entity.Id)
@@ -228,6 +230,11 @@ public abstract partial class CatalogPageViewModel<TEntity, TEditor> : Observabl
         this.SelectedGroup = this.GroupOf(entity);
         this.RefreshItems();
         this.SelectedItem = this.Items.FirstOrDefault(item => item.Id == entity.Id);
+        if(nestedListEditor is not null)
+        {
+            nestedListEditor.SelectedNestedIndex = selectedNestedIndex;
+        }
+
         this.SaveStatusMessage = $"Saved {entity.DisplayName} at {DateTime.Now:HH:mm:ss}.";
     }
 

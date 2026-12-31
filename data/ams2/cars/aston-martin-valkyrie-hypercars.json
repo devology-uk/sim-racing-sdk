@@ -16,7 +16,6 @@
   "HasPitSpeedLimiter": true,
   "Manufacturer": "Aston Martin",
   "Model": "Aston Martin Valkyrie",
-  "NotOnDedicatedServer": true,
   "PowerHp": 1000,
   "RawClass": "Hypercars",
   "ServerVehicleId": -615502661,

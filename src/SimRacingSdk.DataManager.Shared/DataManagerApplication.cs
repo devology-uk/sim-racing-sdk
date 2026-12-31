@@ -3,6 +3,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using NLog;
 using NLog.Extensions.Logging;
+using SimRacingSdk.DataManager.Shared.Controls;
 using SimRacingSdk.DataManager.Shared.Shell;
 using ILogger = Microsoft.Extensions.Logging.ILogger;
 
@@ -28,6 +29,7 @@ public abstract class DataManagerApplication : Application
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
+        ComboBoxWheelGuard.Register();
 
         var services = this.BuildServices();
         this.logger = services.GetRequiredService<ILogger<DataManagerApplication>>();
