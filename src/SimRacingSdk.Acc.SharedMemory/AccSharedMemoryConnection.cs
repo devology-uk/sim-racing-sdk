@@ -203,13 +203,27 @@ public class AccSharedMemoryConnection : IAccSharedMemoryConnection
         this.flagStateSubject.OnNext(flagState);
     }
 
+    // Starting while a session is already live means no change ever arrives to announce it.
+    private void JoinSessionInProgress(GraphicsData graphicsData, StaticData staticData)
+    {
+        this.BeginNewSession(graphicsData, staticData);
+        this.appStatusChangesSubject.OnNext(new AccAppStatusChange(AccAppStatus.Off, AccAppStatus.Live));
+    }
+
     private void UpdateSession(GraphicsData graphicsData, StaticData staticData)
     {
         if(this.lastGraphicsData!.IsSameSession(graphicsData))
         {
-            if(this.currentSession != null
-               && graphicsData.Status == AccAppStatus.Live
-               && graphicsData.SessionTimeLeft > this.lastGraphicsData.SessionTimeLeft + 60000)
+            if(graphicsData.Status != AccAppStatus.Live)
+            {
+                return;
+            }
+
+            if(this.currentSession == null)
+            {
+                this.JoinSessionInProgress(graphicsData, staticData);
+            }
+            else if(graphicsData.SessionTimeLeft > this.lastGraphicsData.SessionTimeLeft + 60000)
             {
                 this.BeginNewSession(graphicsData, staticData);
             }

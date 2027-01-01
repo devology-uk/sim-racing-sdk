@@ -51,6 +51,8 @@
     }
   ],
   "Longitude": 0.233333,
-  "RawTrackLocations": [],
+  "RawTrackLocations": [
+    "La_Sarthe"
+  ],
   "ShortName": "Le Mans"
 }
