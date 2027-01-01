@@ -16,9 +16,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     [ObservableProperty]
     private int turns;
 
-    [ObservableProperty]
-    private string? realLayoutId;
-
     public static TrackLayoutEditorViewModel From(TrackLayoutInfo layout)
     {
         return new TrackLayoutEditorViewModel
@@ -26,7 +23,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             GridSlots = layout.GridSlots,
             LengthMeters = layout.LengthMeters,
             Name = layout.Name,
-            RealLayoutId = layout.RealLayoutId,
             Turns = layout.Turns
         };
     }
@@ -38,7 +34,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             GridSlots = this.GridSlots,
             LengthMeters = this.LengthMeters,
             Name = this.Name,
-            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId,
             Turns = this.Turns
         };
     }

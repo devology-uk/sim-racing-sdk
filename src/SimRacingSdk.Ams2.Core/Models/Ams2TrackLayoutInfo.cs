@@ -14,9 +14,6 @@ public record Ams2TrackLayoutInfo
     public int MaxGridSize { get; init; }
     public string Name { get; init; }
 
-    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
-    public string RealLayoutId { get; init; }
-
     // The dedicated server's numeric track id, which results files use. Null until captured.
     public int? ServerTrackId { get; init; }
 

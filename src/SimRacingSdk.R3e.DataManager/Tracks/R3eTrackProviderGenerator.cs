@@ -2,7 +2,6 @@ using System.IO;
 using SimRacingSdk.DataManager.Shared;
 using SimRacingSdk.DataManager.Shared.Catalog;
 using SimRacingSdk.DataManager.Shared.Generation;
-using SimRacingSdk.DataManager.Shared.RealTracks;
 using SimRacingSdk.DataManager.Shared.Storage;
 using static SimRacingSdk.DataManager.Shared.Generation.CSharpLiteral;
 
@@ -41,7 +40,6 @@ public class R3eTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                                                              + $"GridSize = {layout.GridSize}, "
                                                              + $"LengthKm = {NullableNumber(layout.LengthKm)}, "
                                                              + $"Name = {Text(layout.Name)}"
-                                                             + RealLayoutLink.Assignment(layout.RealLayoutId)
                                                              + " }");
 
         return "        new() { "
@@ -95,9 +93,6 @@ public class R3eTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                    public int GridSize { get; init; }
                    public double? LengthKm { get; init; }
                    public string Name { get; init; }
-
-                   // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
-                   public string RealLayoutId { get; init; }
                }
 
                """;

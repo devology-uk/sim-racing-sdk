@@ -21,9 +21,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     private string name = string.Empty;
 
     [ObservableProperty]
-    private string? realLayoutId;
-
-    [ObservableProperty]
     private string? serverName;
 
     // Not saved with the layout: the owning track's short name, kept in step by TrackEditorViewModel.
@@ -42,7 +39,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             LengthMeters = layout.LengthMeters,
             MaxPitSlot = layout.MaxPitSlot,
             Name = layout.Name,
-            RealLayoutId = layout.RealLayoutId,
             ServerName = layout.ServerName,
             TrackShortName = trackShortName
         };
@@ -57,7 +53,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             LengthMeters = this.LengthMeters,
             MaxPitSlot = this.MaxPitSlot,
             Name = this.Name,
-            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId,
             ServerName = this.ServerNameOrNull()
         };
     }

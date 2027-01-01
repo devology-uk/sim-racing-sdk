@@ -35,9 +35,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     [ObservableProperty]
     private string trackType = string.Empty;
 
-    [ObservableProperty]
-    private string? realLayoutId;
-
     public string DefaultDisplayName => this.Name;
 
     public static TrackLayoutEditorViewModel From(TrackLayoutInfo layout)
@@ -52,7 +49,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             LengthM = layout.LengthM,
             MaxGridSize = layout.MaxGridSize,
             Name = layout.Name,
-            RealLayoutId = layout.RealLayoutId,
             ServerTrackId = layout.ServerTrackId,
             TrackType = layout.TrackType
         };
@@ -70,7 +66,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             LengthM = this.LengthM,
             MaxGridSize = this.MaxGridSize,
             Name = this.Name,
-            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId,
             ServerTrackId = this.ServerTrackId,
             TrackType = this.TrackType
         };

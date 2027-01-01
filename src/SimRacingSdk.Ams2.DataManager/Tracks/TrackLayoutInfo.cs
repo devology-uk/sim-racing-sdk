@@ -22,10 +22,6 @@ public record TrackLayoutInfo
     public required int MaxGridSize { get; init; }
     public required string Name { get; init; }
 
-    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-    public string? RealLayoutId { get; init; }
-
     // The dedicated server's numeric track id (its /api/list/tracks), which results files and league tools use. It names
     // layouts differently from shared memory (e.g. Brasilia_Full for Brasilia), so it can't be derived. Null until captured.
     public int? ServerTrackId { get; init; }

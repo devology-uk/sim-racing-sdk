@@ -20,9 +20,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
     [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
     private string name = string.Empty;
 
-    [ObservableProperty]
-    private string? realLayoutId;
-
     // Not saved with the layout: the owning track's name, kept in step by TrackEditorViewModel.
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(DefaultDisplayName))]
@@ -39,7 +36,6 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             GridSize = layout.GridSize,
             LengthKm = layout.LengthKm,
             Name = layout.Name,
-            RealLayoutId = layout.RealLayoutId,
             TrackName = trackName
         };
     }
@@ -52,8 +48,7 @@ public partial class TrackLayoutEditorViewModel : ObservableObject
             GameId = this.GameId,
             GridSize = this.GridSize,
             LengthKm = this.LengthKm,
-            Name = this.Name,
-            RealLayoutId = string.IsNullOrWhiteSpace(this.RealLayoutId) ? null : this.RealLayoutId
+            Name = this.Name
         };
     }
 

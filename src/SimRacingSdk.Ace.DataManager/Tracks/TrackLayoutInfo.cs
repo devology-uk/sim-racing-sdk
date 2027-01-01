@@ -22,8 +22,4 @@ public record TrackLayoutInfo
 
     [JsonIgnore]
     public string ServerNameOrName => this.ServerName ?? this.Name;
-
-    // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-    public string? RealLayoutId { get; init; }
 }

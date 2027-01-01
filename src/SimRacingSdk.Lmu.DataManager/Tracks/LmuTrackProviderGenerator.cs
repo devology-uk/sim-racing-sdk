@@ -2,7 +2,6 @@ using System.IO;
 using SimRacingSdk.DataManager.Shared;
 using SimRacingSdk.DataManager.Shared.Catalog;
 using SimRacingSdk.DataManager.Shared.Generation;
-using SimRacingSdk.DataManager.Shared.RealTracks;
 using SimRacingSdk.DataManager.Shared.Storage;
 using static SimRacingSdk.DataManager.Shared.Generation.CSharpLiteral;
 
@@ -41,7 +40,6 @@ public class LmuTrackProviderGenerator : ICatalogGenerator<TrackInfo>
                                                              + $"LengthM = {layout.LengthM}, "
                                                              + $"Name = {Text(layout.Name)}, "
                                                              + $"RawTrackNames = {TextArray(layout.RawTrackNames)}"
-                                                             + RealLayoutLink.Assignment(layout.RealLayoutId)
                                                              + " }");
 
         return "        new() { "
@@ -93,9 +91,6 @@ public class LmuTrackProviderGenerator : ICatalogGenerator<TrackInfo>
 
                    // The exact track names LMU reports for this layout, where known.
                    public IReadOnlyList<string> RawTrackNames { get; init; } = [];
-
-                   // The SimRacingSdk.Tracks.Core layout this one is, for its corner numbers and names. Null when not linked.
-                   public string RealLayoutId { get; init; }
                }
 
                """;
