@@ -41,7 +41,7 @@ public class Ams2SharedMemoryConnection : IAms2SharedMemoryConnection
         GC.SuppressFinalize(this);
     }
 
-    public void Start(double updateIntervalMs = 300)
+    public void Start(double updateIntervalMs = 50)
     {
         this.updateIntervalMs = updateIntervalMs;
         this.updateSubscription = Observable.Interval(TimeSpan.FromMilliseconds(updateIntervalMs))
